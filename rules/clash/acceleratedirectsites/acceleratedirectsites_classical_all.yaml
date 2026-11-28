@@ -4,7 +4,10 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (245 rules)
+  # DOMAIN (1 rules)
+  - 'DOMAIN,cn.download.nvidia.com'
+
+  # DOMAIN-SUFFIX (250 rules)
   - 'DOMAIN-SUFFIX,56.com'
   - 'DOMAIN-SUFFIX,fir.im'
   - 'DOMAIN-SUFFIX,qin.io'
@@ -80,6 +83,7 @@ payload:
   - 'DOMAIN-SUFFIX,tudou.com'
   - 'DOMAIN-SUFFIX,tuniu.com'
   - 'DOMAIN-SUFFIX,upyun.com'
+  - 'DOMAIN-SUFFIX,vemic.com'
   - 'DOMAIN-SUFFIX,womai.com'
   - 'DOMAIN-SUFFIX,xdrig.com'
   - 'DOMAIN-SUFFIX,xitek.com'
@@ -215,6 +219,7 @@ payload:
   - 'DOMAIN-SUFFIX,ksyungslb.com'
   - 'DOMAIN-SUFFIX,kuaidi100.com'
   - 'DOMAIN-SUFFIX,meilishuo.com'
+  - 'DOMAIN-SUFFIX,micstatic.com'
   - 'DOMAIN-SUFFIX,migucloud.com'
   - 'DOMAIN-SUFFIX,miguvideo.com'
   - 'DOMAIN-SUFFIX,qcloudcdn.com'
@@ -226,6 +231,7 @@ payload:
   - 'DOMAIN-SUFFIX,air-matters.io'
   - 'DOMAIN-SUFFIX,bosszhipin.com'
   - 'DOMAIN-SUFFIX,chinacache.net'
+  - 'DOMAIN-SUFFIX,focuschina.com'
   - 'DOMAIN-SUFFIX,fresh-ideas.cc'
   - 'DOMAIN-SUFFIX,jianguoyun.com'
   - 'DOMAIN-SUFFIX,jianshuapi.com'
@@ -250,3 +256,5 @@ payload:
   - 'DOMAIN-SUFFIX,coolapkmarket.com'
   - 'DOMAIN-SUFFIX,fengkongcloud.com'
   - 'DOMAIN-SUFFIX,images-amazon.com'
+  - 'DOMAIN-SUFFIX,made-in-china.com'
+  - 'DOMAIN-SUFFIX,trademessenger.com'

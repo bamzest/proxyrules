@@ -3,7 +3,8 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (3 rules)
+# DOMAIN-SUFFIX (4 rules)
 DOMAIN-SUFFIX,p-cdn.us
 DOMAIN-SUFFIX,sndcdn.com
 DOMAIN-SUFFIX,soundcloud.com
+DOMAIN-SUFFIX,soundcloud.cloud

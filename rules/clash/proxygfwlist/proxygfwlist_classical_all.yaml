@@ -28,7 +28,7 @@ payload:
   - 'DOMAIN,generativelanguage.googleapis.com'
   - 'DOMAIN,copilot-proxy.githubusercontent.com'
 
-  # DOMAIN-SUFFIX (7112 rules)
+  # DOMAIN-SUFFIX (7115 rules)
   - 'DOMAIN-SUFFIX,ca'
   - 'DOMAIN-SUFFIX,eu'
   - 'DOMAIN-SUFFIX,hk'
@@ -221,6 +221,7 @@ payload:
   - 'DOMAIN-SUFFIX,aex.com'
   - 'DOMAIN-SUFFIX,afr.com'
   - 'DOMAIN-SUFFIX,agro.hk'
+  - 'DOMAIN-SUFFIX,aicu.cc'
   - 'DOMAIN-SUFFIX,ao3.org'
   - 'DOMAIN-SUFFIX,aol.com'
   - 'DOMAIN-SUFFIX,arte.tv'
@@ -3506,6 +3507,7 @@ payload:
   - 'DOMAIN-SUFFIX,dajiyuan.com'
   - 'DOMAIN-SUFFIX,dalailama.mn'
   - 'DOMAIN-SUFFIX,dalailama.ru'
+  - 'DOMAIN-SUFFIX,danmakus.com'
   - 'DOMAIN-SUFFIX,darktech.org'
   - 'DOMAIN-SUFFIX,dashlane.com'
   - 'DOMAIN-SUFFIX,dayabook.com'
@@ -4768,6 +4770,7 @@ payload:
   - 'DOMAIN-SUFFIX,sosreader.com'
   - 'DOMAIN-SUFFIX,soul-plus.net'
   - 'DOMAIN-SUFFIX,sowers.org.hk'
+  - 'DOMAIN-SUFFIX,spacedesk.net'
   - 'DOMAIN-SUFFIX,spankbang.com'
   - 'DOMAIN-SUFFIX,spankwire.com'
   - 'DOMAIN-SUFFIX,sparkpool.com'

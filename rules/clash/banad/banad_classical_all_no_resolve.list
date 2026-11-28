@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (567 rules)
+# DOMAIN-SUFFIX (566 rules)
 DOMAIN-SUFFIX,51.la
 DOMAIN-SUFFIX,86.cc
 DOMAIN-SUFFIX,8ox.cn
@@ -254,7 +254,6 @@ DOMAIN-SUFFIX,sitetag.us
 DOMAIN-SUFFIX,smaato.com
 DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,sycbbs.com
-DOMAIN-SUFFIX,sysdig.com
 DOMAIN-SUFFIX,tapjoy.com
 DOMAIN-SUFFIX,tiqcdn.com
 DOMAIN-SUFFIX,ukeiae.com

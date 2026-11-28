@@ -53,7 +53,7 @@ DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,copilot-proxy.githubusercontent.com
 
-# DOMAIN-SUFFIX (995 rules)
+# DOMAIN-SUFFIX (994 rules)
 DOMAIN-SUFFIX,eu
 DOMAIN-SUFFIX,hk
 DOMAIN-SUFFIX,jp
@@ -921,7 +921,6 @@ DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,speakerdeck.com
 DOMAIN-SUFFIX,squarespace.com
-DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamstatic.com
 DOMAIN-SUFFIX,storage.msn.com
 DOMAIN-SUFFIX,stumbleupon.com

@@ -27,7 +27,7 @@ DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,copilot-proxy.githubusercontent.com
 
-# DOMAIN-SUFFIX (7112 rules)
+# DOMAIN-SUFFIX (7115 rules)
 DOMAIN-SUFFIX,ca
 DOMAIN-SUFFIX,eu
 DOMAIN-SUFFIX,hk
@@ -220,6 +220,7 @@ DOMAIN-SUFFIX,aei.org
 DOMAIN-SUFFIX,aex.com
 DOMAIN-SUFFIX,afr.com
 DOMAIN-SUFFIX,agro.hk
+DOMAIN-SUFFIX,aicu.cc
 DOMAIN-SUFFIX,ao3.org
 DOMAIN-SUFFIX,aol.com
 DOMAIN-SUFFIX,arte.tv
@@ -3505,6 +3506,7 @@ DOMAIN-SUFFIX,dailyview.tw
 DOMAIN-SUFFIX,dajiyuan.com
 DOMAIN-SUFFIX,dalailama.mn
 DOMAIN-SUFFIX,dalailama.ru
+DOMAIN-SUFFIX,danmakus.com
 DOMAIN-SUFFIX,darktech.org
 DOMAIN-SUFFIX,dashlane.com
 DOMAIN-SUFFIX,dayabook.com
@@ -4767,6 +4769,7 @@ DOMAIN-SUFFIX,sohfrance.org
 DOMAIN-SUFFIX,sosreader.com
 DOMAIN-SUFFIX,soul-plus.net
 DOMAIN-SUFFIX,sowers.org.hk
+DOMAIN-SUFFIX,spacedesk.net
 DOMAIN-SUFFIX,spankbang.com
 DOMAIN-SUFFIX,spankwire.com
 DOMAIN-SUFFIX,sparkpool.com

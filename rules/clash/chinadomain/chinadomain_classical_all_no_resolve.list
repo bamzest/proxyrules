@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (298 rules)
+# DOMAIN (299 rules)
 DOMAIN,a.xttv.top
 DOMAIN,c.pki.goog
 DOMAIN,gayotv.net
@@ -188,6 +188,7 @@ DOMAIN,app-measurement-cn.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN,download.jetbrains.com
 DOMAIN,download.microsoft.com
+DOMAIN,gstore.val.manlaxy.com
 DOMAIN,live.streamingfast.net
 DOMAIN,live.todaydunhuang.com
 DOMAIN,m3u8.file.leshantv.net

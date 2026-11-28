@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (12 rules)
+# DOMAIN (13 rules)
 DOMAIN,csgo.wmsj.cn
 DOMAIN,dota2.wmsj.cn
 DOMAIN,wmsjsteam.com
@@ -13,6 +13,7 @@ DOMAIN,dl.steam.clngaa.com
 DOMAIN,st.dl.bscstorage.net
 DOMAIN,xz.pphimalayanrt.com
 DOMAIN,st.dl.pinyuncloud.com
+DOMAIN,gstore.val.manlaxy.com
 DOMAIN,steamstatic.com.8686c.com
 DOMAIN,steampowered.com.8686c.com
 DOMAIN,steampipe.steamcontent.tnkjmec.com
