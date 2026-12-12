@@ -286,7 +286,8 @@ DOMAIN-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net
 # DOMAIN-KEYWORD (1 rules)
 DOMAIN-KEYWORD,github
 
-# IP-CIDR (6036 rules)
+# IP-CIDR (6043 rules)
+IP-CIDR,100.48.26.188/32,no-resolve
 IP-CIDR,100.62.132.232/32,no-resolve
 IP-CIDR,100.62.139.158/32,no-resolve
 IP-CIDR,13.107.5.93/32,no-resolve
@@ -387,7 +388,9 @@ IP-CIDR,20.87.245.2/32,no-resolve
 IP-CIDR,20.87.245.4/32,no-resolve
 IP-CIDR,20.87.245.6/32,no-resolve
 IP-CIDR,20.87.245.9/32,no-resolve
+IP-CIDR,3.218.4.48/32,no-resolve
 IP-CIDR,3.219.87.128/32,no-resolve
+IP-CIDR,32.200.197.244/32,no-resolve
 IP-CIDR,34.202.115.28/32,no-resolve
 IP-CIDR,34.202.143.207/32,no-resolve
 IP-CIDR,34.223.158.89/32,no-resolve
@@ -423,6 +426,7 @@ IP-CIDR,4.249.131.163/32,no-resolve
 IP-CIDR,4.249.131.164/32,no-resolve
 IP-CIDR,4.249.131.166/32,no-resolve
 IP-CIDR,4.249.131.167/32,no-resolve
+IP-CIDR,44.198.14.121/32,no-resolve
 IP-CIDR,44.228.147.113/32,no-resolve
 IP-CIDR,48.202.248.32/32,no-resolve
 IP-CIDR,48.202.248.34/32,no-resolve
@@ -435,15 +439,19 @@ IP-CIDR,48.204.201.5/32,no-resolve
 IP-CIDR,48.204.201.6/32,no-resolve
 IP-CIDR,48.204.201.9/32,no-resolve
 IP-CIDR,50.16.210.73/32,no-resolve
+IP-CIDR,50.19.194.180/32,no-resolve
 IP-CIDR,52.0.228.224/32,no-resolve
 IP-CIDR,52.140.63.241/32,no-resolve
 IP-CIDR,52.175.140.176/32,no-resolve
 IP-CIDR,52.200.10.122/32,no-resolve
+IP-CIDR,52.202.230.96/32,no-resolve
 IP-CIDR,52.22.155.48/32,no-resolve
 IP-CIDR,52.23.85.212/32,no-resolve
 IP-CIDR,52.35.47.185/32,no-resolve
 IP-CIDR,52.40.23.199/32,no-resolve
 IP-CIDR,52.7.11.124/32,no-resolve
+IP-CIDR,52.7.165.50/32,no-resolve
+IP-CIDR,52.73.3.220/32,no-resolve
 IP-CIDR,54.211.170.155/32,no-resolve
 IP-CIDR,54.235.15.98/32,no-resolve
 IP-CIDR,54.245.203.201/32,no-resolve
@@ -2667,7 +2675,6 @@ IP-CIDR,13.105.22.0/24,no-resolve
 IP-CIDR,13.105.24.0/24,no-resolve
 IP-CIDR,13.105.25.0/24,no-resolve
 IP-CIDR,13.105.26.0/24,no-resolve
-IP-CIDR,13.105.49.0/24,no-resolve
 IP-CIDR,13.67.152.0/24,no-resolve
 IP-CIDR,13.67.155.0/24,no-resolve
 IP-CIDR,130.107.6.0/24,no-resolve
