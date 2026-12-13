@@ -28,7 +28,7 @@ DOMAIN,openapi-trade.longbridge.cn
 DOMAIN,openapi-quote.longbridge.com
 DOMAIN,openapi-trade.longbridge.com
 
-# DOMAIN-SUFFIX (84 rules)
+# DOMAIN-SUFFIX (86 rules)
 DOMAIN-SUFFIX,futu.cn
 DOMAIN-SUFFIX,futu.com
 DOMAIN-SUFFIX,futu.link
@@ -88,6 +88,7 @@ DOMAIN-SUFFIX,longportapp.cn
 DOMAIN-SUFFIX,snowball-x.com
 DOMAIN-SUFFIX,fututrustee.com
 DOMAIN-SUFFIX,longportapp.com
+DOMAIN-SUFFIX,thinkorswim.com
 DOMAIN-SUFFIX,tigerbrokers.nz
 DOMAIN-SUFFIX,api-gl.lbkrs.com
 DOMAIN-SUFFIX,futuholdings.com
@@ -95,6 +96,7 @@ DOMAIN-SUFFIX,futuhongkong.com
 DOMAIN-SUFFIX,longbridge.cloud
 DOMAIN-SUFFIX,longbridgehk.com
 DOMAIN-SUFFIX,moomooequity.com
+DOMAIN-SUFFIX,tdameritrade.com
 DOMAIN-SUFFIX,tigerbrokers.com
 DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,tigerfintech.com
