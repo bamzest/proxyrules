@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (218 rules)
+# DOMAIN-SUFFIX (224 rules)
 DOMAIN-SUFFIX,bk.ru
 DOMAIN-SUFFIX,gb.ru
 DOMAIN-SUFFIX,ok.me
@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,uchi.ru
 DOMAIN-SUFFIX,vk.link
 DOMAIN-SUFFIX,vk.team
 DOMAIN-SUFFIX,apiok.ru
+DOMAIN-SUFFIX,cxhub.ru
 DOMAIN-SUFFIX,hrtek.ru
 DOMAIN-SUFFIX,icq.asia
 DOMAIN-SUFFIX,icq.mobi
@@ -60,6 +61,7 @@ DOMAIN-SUFFIX,ciciq.net
 DOMAIN-SUFFIX,goicq.org
 DOMAIN-SUFFIX,mradx.net
 DOMAIN-SUFFIX,mrgcdn.ru
+DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,o-uchi.ru
 DOMAIN-SUFFIX,oktech.ru
 DOMAIN-SUFFIX,sferum.ru
@@ -120,6 +122,7 @@ DOMAIN-SUFFIX,vkclips.app
 DOMAIN-SUFFIX,vkplay.live
 DOMAIN-SUFFIX,vmailru.net
 DOMAIN-SUFFIX,yclients.ru
+DOMAIN-SUFFIX,apptracer.ru
 DOMAIN-SUFFIX,attachmy.com
 DOMAIN-SUFFIX,bargipsy.com
 DOMAIN-SUFFIX,dev-my.games
@@ -138,6 +141,7 @@ DOMAIN-SUFFIX,umschool.net
 DOMAIN-SUFFIX,vkontakte.ru
 DOMAIN-SUFFIX,vkusercdn.ru
 DOMAIN-SUFFIX,yclients.com
+DOMAIN-SUFFIX,adsadvisor.io
 DOMAIN-SUFFIX,attachmail.ru
 DOMAIN-SUFFIX,code-class.ru
 DOMAIN-SUFFIX,cybersport.ru
@@ -154,6 +158,7 @@ DOMAIN-SUFFIX,mlbootcamp.ru
 DOMAIN-SUFFIX,mobileicq.com
 DOMAIN-SUFFIX,prod-my.games
 DOMAIN-SUFFIX,sferum-dev.ru
+DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,vk-records.ru
 DOMAIN-SUFFIX,vk-stadium.ru
 DOMAIN-SUFFIX,vkontakte.com
@@ -183,6 +188,7 @@ DOMAIN-SUFFIX,keyboardmen.com
 DOMAIN-SUFFIX,knightspeak.com
 DOMAIN-SUFFIX,odnoklasniki.by
 DOMAIN-SUFFIX,skillfactory.ru
+DOMAIN-SUFFIX,vk-analytics.ru
 DOMAIN-SUFFIX,vkmessenger.app
 DOMAIN-SUFFIX,vkmessenger.com
 DOMAIN-SUFFIX,vkplay-arena.ru

@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (46 rules)
+# DOMAIN-SUFFIX (47 rules)
 DOMAIN-SUFFIX,samsung
 DOMAIN-SUFFIX,yogiio.cn
 DOMAIN-SUFFIX,bixbyai.cn
@@ -38,6 +38,7 @@ DOMAIN-SUFFIX,samsungapps.com
 DOMAIN-SUFFIX,samsungiots.com
 DOMAIN-SUFFIX,samsungknox.com
 DOMAIN-SUFFIX,smartthings.com
+DOMAIN-SUFFIX,samsungadhub.com
 DOMAIN-SUFFIX,samsungcloud.com
 DOMAIN-SUFFIX,game-platform.net
 DOMAIN-SUFFIX,samsunghealth.com

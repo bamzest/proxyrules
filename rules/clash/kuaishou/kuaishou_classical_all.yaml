@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (688 rules)
+  # DOMAIN-SUFFIX (689 rules)
   - 'DOMAIN-SUFFIX,ac.fun'
   - 'DOMAIN-SUFFIX,acfun.cn'
   - 'DOMAIN-SUFFIX,acfun.tv'
@@ -50,6 +50,7 @@ payload:
   - 'DOMAIN-SUFFIX,wodeyt.com'
   - 'DOMAIN-SUFFIX,wskwai.com'
   - 'DOMAIN-SUFFIX,yximgs.com'
+  - 'DOMAIN-SUFFIX,adbkwai.com'
   - 'DOMAIN-SUFFIX,adukwai.com'
   - 'DOMAIN-SUFFIX,aievsge.com'
   - 'DOMAIN-SUFFIX,aixifan.com'

@@ -7,7 +7,7 @@
 DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
 DOMAIN,adbemdigitalmediarebootprod2.112.2o7.net
 
-# DOMAIN-SUFFIX (138 rules)
+# DOMAIN-SUFFIX (139 rules)
 DOMAIN-SUFFIX,2o7.net
 DOMAIN-SUFFIX,pdf.new
 DOMAIN-SUFFIX,adobe.io
@@ -83,6 +83,7 @@ DOMAIN-SUFFIX,edgefonts.net
 DOMAIN-SUFFIX,gostorego.com
 DOMAIN-SUFFIX,marketo.co.uk
 DOMAIN-SUFFIX,photoshop.com
+DOMAIN-SUFFIX,tubemogul.com
 DOMAIN-SUFFIX,10xfotolia.com
 DOMAIN-SUFFIX,adobejanus.com
 DOMAIN-SUFFIX,adobelogin.com

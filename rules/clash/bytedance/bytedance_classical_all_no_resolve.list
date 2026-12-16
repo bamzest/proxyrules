@@ -9,7 +9,7 @@ DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 
-# DOMAIN-SUFFIX (1041 rules)
+# DOMAIN-SUFFIX (1045 rules)
 DOMAIN-SUFFIX,okr.cn
 DOMAIN-SUFFIX,bcy.net
 DOMAIN-SUFFIX,coze.cn
@@ -582,6 +582,7 @@ DOMAIN-SUFFIX,bytespeech.com
 DOMAIN-SUFFIX,bytesyscdn.com
 DOMAIN-SUFFIX,cache4ever.com
 DOMAIN-SUFFIX,cozedeploy.com
+DOMAIN-SUFFIX,ctobsnssdk.com
 DOMAIN-SUFFIX,dbbuilding.fun
 DOMAIN-SUFFIX,dcarstatic.com
 DOMAIN-SUFFIX,doubao-dev.com
@@ -678,6 +679,7 @@ DOMAIN-SUFFIX,bdxigualive.com
 DOMAIN-SUFFIX,bdzjdsagslb.com
 DOMAIN-SUFFIX,byte-ticket.com
 DOMAIN-SUFFIX,byteacctimg.com
+DOMAIN-SUFFIX,byteadverts.com
 DOMAIN-SUFFIX,bytedeliver.com
 DOMAIN-SUFFIX,bytedsocial.com
 DOMAIN-SUFFIX,byteinspire.com
@@ -1042,6 +1044,7 @@ DOMAIN-SUFFIX,larksuite.com.ttdns1.com
 DOMAIN-SUFFIX,larksuite.com.ttdns2.com
 DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
 DOMAIN-SUFFIX,volcanoaisearchshare.com
 DOMAIN-SUFFIX,activity-zhendingtech.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
@@ -1049,6 +1052,7 @@ DOMAIN-SUFFIX,panplayable-toutiao-b.com
 DOMAIN-SUFFIX,lf-rc1.yhgfb-cn-static.com
 DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
+DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
 DOMAIN-SUFFIX,feishuopenplatformrecord.com
 DOMAIN-SUFFIX,feishu-3rd-party-services.com
 

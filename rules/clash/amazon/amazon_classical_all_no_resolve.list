@@ -19,7 +19,7 @@ DOMAIN,d25xi40x97liuc.cloudfront.net
 DOMAIN,d27xxe7juh1us6.cloudfront.net
 DOMAIN,d3196yreox78o9.cloudfront.net
 
-# DOMAIN-SUFFIX (242 rules)
+# DOMAIN-SUFFIX (243 rules)
 DOMAIN-SUFFIX,aws
 DOMAIN-SUFFIX,imdb
 DOMAIN-SUFFIX,z.cn
@@ -171,6 +171,7 @@ DOMAIN-SUFFIX,kindleoasis.org
 DOMAIN-SUFFIX,prime-video.com
 DOMAIN-SUFFIX,primeday.com.cn
 DOMAIN-SUFFIX,primevideo.info
+DOMAIN-SUFFIX,serving-sys.com
 DOMAIN-SUFFIX,aesworkshops.com
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,alexafund.com.cn

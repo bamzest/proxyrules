@@ -6,7 +6,7 @@
 # DOMAIN (1 rules)
 DOMAIN,netease.ugcvideoss.ourdvs.com
 
-# DOMAIN-SUFFIX (146 rules)
+# DOMAIN-SUFFIX (147 rules)
 DOMAIN-SUFFIX,126.am
 DOMAIN-SUFFIX,126.fm
 DOMAIN-SUFFIX,163.fm
@@ -110,6 +110,7 @@ DOMAIN-SUFFIX,music.163.com
 DOMAIN-SUFFIX,netstatic.net
 DOMAIN-SUFFIX,qiyukf.net.cn
 DOMAIN-SUFFIX,static163.net
+DOMAIN-SUFFIX,youdaoads.com
 DOMAIN-SUFFIX,yunxin163.com
 DOMAIN-SUFFIX,yunxinapi.com
 DOMAIN-SUFFIX,yunxindns.com

@@ -27,7 +27,7 @@ payload:
   - 'DOMAIN,googlesyndication-cn.com'
   - 'DOMAIN,app-analytics-services.com'
 
-  # DOMAIN-SUFFIX (1016 rules)
+  # DOMAIN-SUFFIX (1020 rules)
   - 'DOMAIN-SUFFIX,ar'
   - 'DOMAIN-SUFFIX,au'
   - 'DOMAIN-SUFFIX,bo'
@@ -683,6 +683,7 @@ payload:
   - 'DOMAIN-SUFFIX,cloudproxy.app'
   - 'DOMAIN-SUFFIX,dartsearch.net'
   - 'DOMAIN-SUFFIX,dialogflow.com'
+  - 'DOMAIN-SUFFIX,doubleclick.cn'
   - 'DOMAIN-SUFFIX,fastlane.tools'
   - 'DOMAIN-SUFFIX,feedburner.com'
   - 'DOMAIN-SUFFIX,firebaseio.com'
@@ -840,6 +841,7 @@ payload:
   - 'DOMAIN-SUFFIX,cloudrobotics.com'
   - 'DOMAIN-SUFFIX,cookiechoices.org'
   - 'DOMAIN-SUFFIX,dartsearch-cn.net'
+  - 'DOMAIN-SUFFIX,doubleclick.ne.jp'
   - 'DOMAIN-SUFFIX,google-access.net'
   - 'DOMAIN-SUFFIX,googleapis-cn.com'
   - 'DOMAIN-SUFFIX,googleapps-cn.com'
@@ -925,6 +927,7 @@ payload:
   - 'DOMAIN-SUFFIX,xn--gogl-0nd52e.com'
   - 'DOMAIN-SUFFIX,xn--gogl-1nd42e.com'
   - 'DOMAIN-SUFFIX,xn--ngstr-lra8j.com'
+  - 'DOMAIN-SUFFIX,app-ads-services.com'
   - 'DOMAIN-SUFFIX,clickserve.cc-dt.com'
   - 'DOMAIN-SUFFIX,digitalattackmap.com'
   - 'DOMAIN-SUFFIX,gerritcodereview.com'
@@ -1040,6 +1043,7 @@ payload:
   - 'DOMAIN-SUFFIX,certificate-transparency.dev'
   - 'DOMAIN-SUFFIX,certificate-transparency.org'
   - 'DOMAIN-SUFFIX,googletraveladservices-cn.com'
+  - 'DOMAIN-SUFFIX,app-analytics-services-att.com'
   - 'DOMAIN-SUFFIX,googleacquisitionmigration.com'
   - 'DOMAIN-SUFFIX,staging-controlbe.floonet.goog'
   - 'DOMAIN-SUFFIX,redirector.offline-maps.gvt1.com'
