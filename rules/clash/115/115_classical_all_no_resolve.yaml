@@ -7,7 +7,7 @@ payload:
   # DOMAIN (1 rules)
   - 'DOMAIN,fhnfile.oss-cn-shenzhen.aliyuncs.com'
 
-  # DOMAIN-SUFFIX (9 rules)
+  # DOMAIN-SUFFIX (14 rules)
   - 'DOMAIN-SUFFIX,sq.cc'
   - 'DOMAIN-SUFFIX,115.com'
   - 'DOMAIN-SUFFIX,116cd.cn'
@@ -17,3 +17,8 @@ payload:
   - 'DOMAIN-SUFFIX,115cdn.com'
   - 'DOMAIN-SUFFIX,115cdn.net'
   - 'DOMAIN-SUFFIX,115img.com'
+  - 'DOMAIN-SUFFIX,115vod.com'
+  - 'DOMAIN-SUFFIX,115cloud.cn'
+  - 'DOMAIN-SUFFIX,115meta.com'
+  - 'DOMAIN-SUFFIX,115cloud.com'
+  - 'DOMAIN-SUFFIX,115cloud.net'

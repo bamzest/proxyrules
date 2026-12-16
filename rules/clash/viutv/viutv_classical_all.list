@@ -19,6 +19,9 @@ DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net
 DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com
 DOMAIN-SUFFIX,cognito-identity.us-east-1.amazonaws.com
 
+# DOMAIN-REGEX (1 rules)
+DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
+
 # PROCESS-NAME (3 rules)
 PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone

@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (151 rules)
+  # DOMAIN-SUFFIX (152 rules)
   - 'DOMAIN-SUFFIX,cltt.org'
   - 'DOMAIN-SUFFIX,eltt.org'
   - 'DOMAIN-SUFFIX,ihou.com'
@@ -34,6 +34,7 @@ payload:
   - 'DOMAIN-SUFFIX,ciqujia.cn'
   - 'DOMAIN-SUFFIX,cogskl.com'
   - 'DOMAIN-SUFFIX,diyring.cc'
+  - 'DOMAIN-SUFFIX,ets100.com'
   - 'DOMAIN-SUFFIX,exd.design'
   - 'DOMAIN-SUFFIX,fxk.net.cn'
   - 'DOMAIN-SUFFIX,fxkedu.com'

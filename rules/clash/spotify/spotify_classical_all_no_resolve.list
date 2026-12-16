@@ -11,11 +11,12 @@ DOMAIN,heads-ak-spotify-com.akamaized.net
 DOMAIN,audio4-ak-spotify-com.akamaized.net
 DOMAIN,cdn-spotify-experiments.conductrics.com
 
-# DOMAIN-SUFFIX (20 rules)
+# DOMAIN-SUFFIX (23 rules)
 DOMAIN-SUFFIX,scdn.co
 DOMAIN-SUFFIX,pscdn.co
 DOMAIN-SUFFIX,spoti.fi
 DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,spotify.link
 DOMAIN-SUFFIX,byspotify.com
 DOMAIN-SUFFIX,tospotify.com
 DOMAIN-SUFFIX,spotify.design
@@ -25,9 +26,11 @@ DOMAIN-SUFFIX,spotilocal.com
 DOMAIN-SUFFIX,spotifyjobs.com
 DOMAIN-SUFFIX,spotify.app.link
 DOMAIN-SUFFIX,spotifycodes.com
+DOMAIN-SUFFIX,lifeatspotify.com
 DOMAIN-SUFFIX,spotifycharts.com
 DOMAIN-SUFFIX,spotifynewsroom.jp
 DOMAIN-SUFFIX,spotifyforbrands.com
+DOMAIN-SUFFIX,spotifyforvendors.com
 DOMAIN-SUFFIX,spotify-everywhere.com
 DOMAIN-SUFFIX,spotify-com.akamaized.net
 DOMAIN-SUFFIX,audio-ak-spotify-com.akamaized.net

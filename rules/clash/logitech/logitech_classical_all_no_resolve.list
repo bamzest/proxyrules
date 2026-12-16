@@ -3,13 +3,17 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (9 rules)
+# DOMAIN-SUFFIX (13 rules)
 DOMAIN-SUFFIX,logi.com
 DOMAIN-SUFFIX,logitech.fr
+DOMAIN-SUFFIX,logitech.io
 DOMAIN-SUFFIX,logitech.biz
 DOMAIN-SUFFIX,logitech.com
 DOMAIN-SUFFIX,logitechg.fr
 DOMAIN-SUFFIX,logicoolg.com
 DOMAIN-SUFFIX,logitechg.com
 DOMAIN-SUFFIX,logicool.co.jp
+DOMAIN-SUFFIX,logitech.com.cn
+DOMAIN-SUFFIX,logitechg.com.cn
+DOMAIN-SUFFIX,logitechio.com.cn
 DOMAIN-SUFFIX,worldsfastestgamer.net

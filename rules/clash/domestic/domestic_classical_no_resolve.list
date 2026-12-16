@@ -7,6 +7,12 @@
 # DOMAIN-KEYWORD (1 rules)
 DOMAIN-KEYWORD,-tiktokcdn-com
 
+# DOMAIN-REGEX (4 rules)
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+
 # IP-CIDR (320 rules)
 IP-CIDR,101.32.104.4/32,no-resolve
 IP-CIDR,101.32.104.41/32,no-resolve

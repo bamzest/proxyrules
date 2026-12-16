@@ -3,10 +3,11 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (83 rules)
+# DOMAIN-SUFFIX (93 rules)
 DOMAIN-SUFFIX,189.cn
 DOMAIN-SUFFIX,id6.me
 DOMAIN-SUFFIX,bnet.cn
+DOMAIN-SUFFIX,play.cn
 DOMAIN-SUFFIX,vnet.cn
 DOMAIN-SUFFIX,189jk.cn
 DOMAIN-SUFFIX,21cn.com
@@ -14,6 +15,7 @@ DOMAIN-SUFFIX,21cn.net
 DOMAIN-SUFFIX,ctcdn.cn
 DOMAIN-SUFFIX,ctdns.cn
 DOMAIN-SUFFIX,ctyun.cn
+DOMAIN-SUFFIX,dlife.cn
 DOMAIN-SUFFIX,ctcdn.com
 DOMAIN-SUFFIX,ctcdn.net
 DOMAIN-SUFFIX,ctcdn.org
@@ -27,8 +29,10 @@ DOMAIN-SUFFIX,ctycdn.cn
 DOMAIN-SUFFIX,ctzcdn.cn
 DOMAIN-SUFFIX,gdbnet.cn
 DOMAIN-SUFFIX,pzclub.cn
+DOMAIN-SUFFIX,tv189.com
 DOMAIN-SUFFIX,ycy100.cn
 DOMAIN-SUFFIX,189qas.com
+DOMAIN-SUFFIX,bestpay.cn
 DOMAIN-SUFFIX,chntel.com
 DOMAIN-SUFFIX,ctexcel.ca
 DOMAIN-SUFFIX,ctexcel.fr
@@ -48,6 +52,7 @@ DOMAIN-SUFFIX,ctzcdn.com
 DOMAIN-SUFFIX,ctzcdn.net
 DOMAIN-SUFFIX,iptv.gd.cn
 DOMAIN-SUFFIX,10000.gd.cn
+DOMAIN-SUFFIX,189cube.com
 DOMAIN-SUFFIX,21cnimg.com
 DOMAIN-SUFFIX,360sides.cn
 DOMAIN-SUFFIX,ctexcel.com
@@ -73,17 +78,22 @@ DOMAIN-SUFFIX,21cnsales.com
 DOMAIN-SUFFIX,ctycdn.net.cn
 DOMAIN-SUFFIX,ctyunbdcsc.cn
 DOMAIN-SUFFIX,iwuyou189.com
+DOMAIN-SUFFIX,teleai.com.cn
 DOMAIN-SUFFIX,4008100800.com
 DOMAIN-SUFFIX,8009900800.com
+DOMAIN-SUFFIX,bestpay.com.cn
 DOMAIN-SUFFIX,ctexcel.com.hk
 DOMAIN-SUFFIX,gd12349.com.cn
 DOMAIN-SUFFIX,01058511989.com
 DOMAIN-SUFFIX,21cnentmail.com
 DOMAIN-SUFFIX,chinatelecom.cn
 DOMAIN-SUFFIX,guangzhou.gd.cn
+DOMAIN-SUFFIX,189smarthome.com
 DOMAIN-SUFFIX,chinatelecom-h.com
+DOMAIN-SUFFIX,chinatelecomhk.com
 DOMAIN-SUFFIX,yichuangyun.com.cn
 DOMAIN-SUFFIX,chinatelecom.com.cn
 DOMAIN-SUFFIX,chinatelecom.net.cn
 DOMAIN-SUFFIX,chinatelecom.org.cn
 DOMAIN-SUFFIX,chinatelecomglobal.com
+DOMAIN-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org

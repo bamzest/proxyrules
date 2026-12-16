@@ -12,21 +12,25 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 
-# DOMAIN-SUFFIX (31 rules)
+# DOMAIN-SUFFIX (35 rules)
 DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,sentry.io
+DOMAIN-SUFFIX,crixet.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,algolia.net
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,identrust.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,observeit.net
+DOMAIN-SUFFIX,searchgpt.com
+DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,api.statsig.com
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,featuregates.org
@@ -47,6 +51,9 @@ DOMAIN-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 
 # DOMAIN-KEYWORD (1 rules)
 DOMAIN-KEYWORD,openai
+
+# DOMAIN-REGEX (1 rules)
+DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 
 # IP-CIDR (2 rules)
 IP-CIDR,24.199.123.28/32,no-resolve

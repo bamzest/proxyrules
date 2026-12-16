@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (12 rules)
+  # DOMAIN-SUFFIX (13 rules)
   - 'DOMAIN-SUFFIX,hupu.gg'
   - 'DOMAIN-SUFFIX,hupu.io'
   - 'DOMAIN-SUFFIX,hupu.com'
@@ -14,6 +14,7 @@ payload:
   - 'DOMAIN-SUFFIX,hupucdn.com'
   - 'DOMAIN-SUFFIX,hupujrs.com'
   - 'DOMAIN-SUFFIX,vwanjia.com'
+  - 'DOMAIN-SUFFIX,shihuocdn.cn'
   - 'DOMAIN-SUFFIX,hoopchina.com'
   - 'DOMAIN-SUFFIX,hoopchina.com.cn'
   - 'DOMAIN-SUFFIX,afpchinesesports.com'

@@ -3,11 +3,12 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (43 rules)
+# DOMAIN-SUFFIX (44 rules)
 DOMAIN-SUFFIX,ddg.co
 DOMAIN-SUFFIX,ddg.gg
 DOMAIN-SUFFIX,ddh.gg
 DOMAIN-SUFFIX,dgg.gg
+DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,duck.co
 DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,dukgo.com

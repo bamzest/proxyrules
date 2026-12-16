@@ -3,11 +3,22 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (7 rules)
+# DOMAIN-SUFFIX (18 rules)
+DOMAIN-SUFFIX,100.me
+DOMAIN-SUFFIX,ddmc.mobi
+DOMAIN-SUFFIX,ddxq.mobi
 DOMAIN-SUFFIX,mtyun.com
 DOMAIN-SUFFIX,neixin.cn
+DOMAIN-SUFFIX,51ping.com
+DOMAIN-SUFFIX,ddcorp.net
+DOMAIN-SUFFIX,ddimg.mobi
 DOMAIN-SUFFIX,maoyan.com
+DOMAIN-SUFFIX,ddfresh.net
+DOMAIN-SUFFIX,dduser.mobi
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
 DOMAIN-SUFFIX,sankuai.com
+DOMAIN-SUFFIX,ddmaicai.net
 DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,imaicai.mobi
+DOMAIN-SUFFIX,baobaoaichi.cn

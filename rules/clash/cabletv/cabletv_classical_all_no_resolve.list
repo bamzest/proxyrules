@@ -3,6 +3,8 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (2 rules)
+# DOMAIN-SUFFIX (4 rules)
+DOMAIN-SUFFIX,hoy.tv
 DOMAIN-SUFFIX,i-cable.com
+DOMAIN-SUFFIX,hkopentv.com
 DOMAIN-SUFFIX,cabletv.com.hk

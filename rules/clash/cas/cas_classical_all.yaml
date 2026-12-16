@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (43 rules)
+  # DOMAIN-SUFFIX (44 rules)
   - 'DOMAIN-SUFFIX,cjstp.cn'
   - 'DOMAIN-SUFFIX,jdis.org'
   - 'DOMAIN-SUFFIX,agklab.cn'
@@ -26,6 +26,7 @@ payload:
   - 'DOMAIN-SUFFIX,csci.net.cn'
   - 'DOMAIN-SUFFIX,csdl.net.cn'
   - 'DOMAIN-SUFFIX,csdl.org.cn'
+  - 'DOMAIN-SUFFIX,iscas.ac.cn'
   - 'DOMAIN-SUFFIX,chinaxiv.com'
   - 'DOMAIN-SUFFIX,chinaxiv.net'
   - 'DOMAIN-SUFFIX,chinaxiv.org'

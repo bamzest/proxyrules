@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (20 rules)
+# DOMAIN-SUFFIX (25 rules)
 DOMAIN-SUFFIX,sstatic.net
 DOMAIN-SUFFIX,tex-talk.net
 DOMAIN-SUFFIX,askubuntu.com
@@ -19,8 +19,13 @@ DOMAIN-SUFFIX,stackoverflow.co
 DOMAIN-SUFFIX,codeforaliving.io
 DOMAIN-SUFFIX,stackexchange.com
 DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,stackoverflow.net
 DOMAIN-SUFFIX,stacksnippets.net
 DOMAIN-SUFFIX,stackoverflow.blog
+DOMAIN-SUFFIX,stackoverflow.help
 DOMAIN-SUFFIX,stackoverflow.email
+DOMAIN-SUFFIX,stackoverflowjobs.com
+DOMAIN-SUFFIX,stackoverflowteams.com
 DOMAIN-SUFFIX,stackoverflowcareers.com
 DOMAIN-SUFFIX,stackoverflowbusiness.com
+DOMAIN-SUFFIX,stackoverflowsolutions.com

@@ -4,11 +4,19 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (4 rules)
+  # DOMAIN-SUFFIX (12 rules)
   - 'DOMAIN-SUFFIX,lg.com'
+  - 'DOMAIN-SUFFIX,lge.com'
   - 'DOMAIN-SUFFIX,kidc.net'
+  - 'DOMAIN-SUFFIX,lge.co.kr'
+  - 'DOMAIN-SUFFIX,lghvac.com'
   - 'DOMAIN-SUFFIX,dacom.co.kr'
   - 'DOMAIN-SUFFIX,uplus.co.kr'
+  - 'DOMAIN-SUFFIX,lgappstv.com'
+  - 'DOMAIN-SUFFIX,lgecareers.com'
+  - 'DOMAIN-SUFFIX,lghvacstory.com'
+  - 'DOMAIN-SUFFIX,lgsalesportal.com'
+  - 'DOMAIN-SUFFIX,lgrecyclingprogram.com'
 
   # IP-CIDR (86 rules)
   - 'IP-CIDR,106.103.189.0/24,no-resolve'

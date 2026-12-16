@@ -1,6 +1,7 @@
 payload:
   - 'd2f0395ykn6hxb.cloudfront.net'
   - '+.i234.me'
+  - '+.myds.me'
   - '+.myds.com'
   - '+.gofile.me'
   - '+.synosh.cn'
@@ -10,6 +11,9 @@ payload:
   - '+.dsmunas.com'
   - '+.dsmunas.net'
   - '+.dsmunas.org'
+  - '+.dsmynas.com'
+  - '+.dsmynas.net'
+  - '+.dsmynas.org'
   - '+.synodns.com'
   - '+.synology.cn'
   - '+.synology.me'

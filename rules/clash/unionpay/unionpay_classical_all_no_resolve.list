@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (52 rules)
+# DOMAIN-SUFFIX (53 rules)
 DOMAIN-SUFFIX,cup62.cn
 DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,95516.net
@@ -11,6 +11,7 @@ DOMAIN-SUFFIX,cup.com.cn
 DOMAIN-SUFFIX,airepay.net
 DOMAIN-SUFFIX,chinapay.cn
 DOMAIN-SUFFIX,chinapay.com
+DOMAIN-SUFFIX,chinaums.com
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpay.net
 DOMAIN-SUFFIX,unionpayintl.cn

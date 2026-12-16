@@ -7,7 +7,7 @@
 DOMAIN,d151l6v8er5bdm.cloudfront.net
 DOMAIN,d1sgwhnao7452x.cloudfront.net
 
-# DOMAIN-SUFFIX (20 rules)
+# DOMAIN-SUFFIX (23 rules)
 DOMAIN-SUFFIX,dazn.com
 DOMAIN-SUFFIX,s.yimg.jp
 DOMAIN-SUFFIX,sentry.io
@@ -15,7 +15,10 @@ DOMAIN-SUFFIX,dazndn.com
 DOMAIN-SUFFIX,indazn.com
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,dazn-api.com
+DOMAIN-SUFFIX,daznfeeds.com
 DOMAIN-SUFFIX,indaznlab.com
+DOMAIN-SUFFIX,daznplayer.com
+DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,pubby.indazn.com
 DOMAIN-SUFFIX,control.kochava.com
 DOMAIN-SUFFIX,logx.optimizely.com

@@ -3,7 +3,8 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (3 rules)
+# DOMAIN-SUFFIX (4 rules)
+DOMAIN-SUFFIX,xn--yt8h.la
 DOMAIN-SUFFIX,emojipedia.org
 DOMAIN-SUFFIX,worldemojiday.com
 DOMAIN-SUFFIX,worldemojiawards.com

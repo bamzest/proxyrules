@@ -3,7 +3,27 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (3 rules)
+# DOMAIN-SUFFIX (23 rules)
 DOMAIN-SUFFIX,dynu.com
 DOMAIN-SUFFIX,dynu.net
+DOMAIN-SUFFIX,giize.com
+DOMAIN-SUFFIX,kozow.com
+DOMAIN-SUFFIX,ooguy.com
+DOMAIN-SUFFIX,camdvr.org
+DOMAIN-SUFFIX,gleeze.com
+DOMAIN-SUFFIX,mywire.org
+DOMAIN-SUFFIX,casacam.net
+DOMAIN-SUFFIX,1cooldns.com
+DOMAIN-SUFFIX,4cloud.click
+DOMAIN-SUFFIX,ddnsfree.com
+DOMAIN-SUFFIX,ddnsgeek.com
+DOMAIN-SUFFIX,ddnsguru.com
+DOMAIN-SUFFIX,dynuddns.com
+DOMAIN-SUFFIX,dynuddns.net
 DOMAIN-SUFFIX,freeddns.org
+DOMAIN-SUFFIX,accesscam.org
+DOMAIN-SUFFIX,theworkpc.com
+DOMAIN-SUFFIX,loseyourip.com
+DOMAIN-SUFFIX,mysynology.net
+DOMAIN-SUFFIX,webredirect.org
+DOMAIN-SUFFIX,bumbleshrimp.com

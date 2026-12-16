@@ -3,10 +3,12 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (39 rules)
+# DOMAIN-SUFFIX (41 rules)
 DOMAIN-SUFFIX,battle.net
+DOMAIN-SUFFIX,diablo.com
 DOMAIN-SUFFIX,blizzard.cn
 DOMAIN-SUFFIX,diablo3.com
+DOMAIN-SUFFIX,diablo4.com
 DOMAIN-SUFFIX,blizzard.com
 DOMAIN-SUFFIX,blzstatic.cn
 DOMAIN-SUFFIX,bnet.163.com

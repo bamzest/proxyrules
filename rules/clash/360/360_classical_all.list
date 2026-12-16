@@ -3,14 +3,19 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (259 rules)
+# DOMAIN-SUFFIX (279 rules)
+DOMAIN-SUFFIX,yun
+DOMAIN-SUFFIX,n.cn
 DOMAIN-SUFFIX,360.cn
+DOMAIN-SUFFIX,anquan
+DOMAIN-SUFFIX,shouji
 DOMAIN-SUFFIX,so.com
 DOMAIN-SUFFIX,sou.cn
 DOMAIN-SUFFIX,0360.cn
 DOMAIN-SUFFIX,1360.cn
 DOMAIN-SUFFIX,3360.cn
 DOMAIN-SUFFIX,360.com
+DOMAIN-SUFFIX,360.net
 DOMAIN-SUFFIX,7360.cn
 DOMAIN-SUFFIX,sou.com
 DOMAIN-SUFFIX,1360.com
@@ -38,6 +43,7 @@ DOMAIN-SUFFIX,d78qi.cn
 DOMAIN-SUFFIX,da4bt.cn
 DOMAIN-SUFFIX,debiq.cn
 DOMAIN-SUFFIX,dgno3.cn
+DOMAIN-SUFFIX,dhsvc.cn
 DOMAIN-SUFFIX,dj3ba.cn
 DOMAIN-SUFFIX,druqq.cn
 DOMAIN-SUFFIX,du6fk.cn
@@ -70,6 +76,7 @@ DOMAIN-SUFFIX,g9hc4.cn
 DOMAIN-SUFFIX,jrurl.cn
 DOMAIN-SUFFIX,qhmsg.cn
 DOMAIN-SUFFIX,qhtui.cn
+DOMAIN-SUFFIX,qifu.com
 DOMAIN-SUFFIX,qihoo.cn
 DOMAIN-SUFFIX,qihu.com
 DOMAIN-SUFFIX,qiku.com
@@ -99,6 +106,7 @@ DOMAIN-SUFFIX,qhimg.com
 DOMAIN-SUFFIX,qhmsg.com
 DOMAIN-SUFFIX,qhres.com
 DOMAIN-SUFFIX,qhtui.com
+DOMAIN-SUFFIX,qifu.tech
 DOMAIN-SUFFIX,qihoo.com
 DOMAIN-SUFFIX,qihoo.net
 DOMAIN-SUFFIX,qikoo.com
@@ -106,6 +114,7 @@ DOMAIN-SUFFIX,useso.com
 DOMAIN-SUFFIX,wztsy.com
 DOMAIN-SUFFIX,xihuan.me
 DOMAIN-SUFFIX,yunpan.cn
+DOMAIN-SUFFIX,zhaomi.cn
 DOMAIN-SUFFIX,360-api.cn
 DOMAIN-SUFFIX,360-jr.com
 DOMAIN-SUFFIX,360chou.cn
@@ -128,6 +137,7 @@ DOMAIN-SUFFIX,haosou.com
 DOMAIN-SUFFIX,haosou.net
 DOMAIN-SUFFIX,kouxin.com
 DOMAIN-SUFFIX,kouxin.net
+DOMAIN-SUFFIX,namiso.com
 DOMAIN-SUFFIX,ncfimg.com
 DOMAIN-SUFFIX,qh-cdn.com
 DOMAIN-SUFFIX,qhimgs.com
@@ -137,6 +147,7 @@ DOMAIN-SUFFIX,qihuapi.cn
 DOMAIN-SUFFIX,qihucdn.cn
 DOMAIN-SUFFIX,qiyuns3.cn
 DOMAIN-SUFFIX,qss-lb.com
+DOMAIN-SUFFIX,warsaga.cn
 DOMAIN-SUFFIX,wggames.cn
 DOMAIN-SUFFIX,wotgame.cn
 DOMAIN-SUFFIX,youhua.com
@@ -147,13 +158,16 @@ DOMAIN-SUFFIX,360doc4.net
 DOMAIN-SUFFIX,360kuai.com
 DOMAIN-SUFFIX,360qyaq.com
 DOMAIN-SUFFIX,360safe.com
+DOMAIN-SUFFIX,360scdn.com
 DOMAIN-SUFFIX,360tpcdn.cn
+DOMAIN-SUFFIX,360tres.com
 DOMAIN-SUFFIX,360xlab.com
 DOMAIN-SUFFIX,360xlab.net
 DOMAIN-SUFFIX,360xlab.org
 DOMAIN-SUFFIX,360xyws.com
 DOMAIN-SUFFIX,360zqaq.com
 DOMAIN-SUFFIX,50union.com
+DOMAIN-SUFFIX,baomitu.com
 DOMAIN-SUFFIX,dhrest2.com
 DOMAIN-SUFFIX,gamepack.cn
 DOMAIN-SUFFIX,ics-sec.com
@@ -203,6 +217,7 @@ DOMAIN-SUFFIX,360shuke.com
 DOMAIN-SUFFIX,360tpcdn.com
 DOMAIN-SUFFIX,anquanke.com
 DOMAIN-SUFFIX,appjiagu.com
+DOMAIN-SUFFIX,beifangsl.cn
 DOMAIN-SUFFIX,i360mall.com
 DOMAIN-SUFFIX,monidata.com
 DOMAIN-SUFFIX,qhcdn-lb.com
@@ -233,6 +248,7 @@ DOMAIN-SUFFIX,syscan360.net
 DOMAIN-SUFFIX,syscan360.org
 DOMAIN-SUFFIX,vcloudgtm.com
 DOMAIN-SUFFIX,vcloudgtm.net
+DOMAIN-SUFFIX,wukongsafe.cn
 DOMAIN-SUFFIX,yunpan.com.cn
 DOMAIN-SUFFIX,360daikuan.com
 DOMAIN-SUFFIX,360huzhubao.cn
@@ -247,19 +263,23 @@ DOMAIN-SUFFIX,360huzhubao.com
 DOMAIN-SUFFIX,360webcache.com
 DOMAIN-SUFFIX,aixinhaitun.com
 DOMAIN-SUFFIX,shanghaiqihu.cn
+DOMAIN-SUFFIX,worldoftanks.cn
 DOMAIN-SUFFIX,360jrjietiao.com
 DOMAIN-SUFFIX,360xinyongka.com
 DOMAIN-SUFFIX,jrdaikuan.com.cn
 DOMAIN-SUFFIX,shanghaiqihu.com
 DOMAIN-SUFFIX,yiwanzhushou.com
 DOMAIN-SUFFIX,your360loans.com
+DOMAIN-SUFFIX,zhaomishijie.com
 DOMAIN-SUFFIX,360jiekuan.com.cn
 DOMAIN-SUFFIX,nelab-bdst.org.cn
 DOMAIN-SUFFIX,xiaoluyouxuan.com
 DOMAIN-SUFFIX,xiaoluzhidian.com
 DOMAIN-SUFFIX,360huzhubao.com.cn
 DOMAIN-SUFFIX,aixinhaitun.com.cn
+DOMAIN-SUFFIX,starworldgames.com
 DOMAIN-SUFFIX,360jrjietiao.com.cn
 DOMAIN-SUFFIX,securityinsight.com
+DOMAIN-SUFFIX,worldoftanks.com.cn
 DOMAIN-SUFFIX,360totalsecurity.com
 DOMAIN-SUFFIX,securityinsight.com.cn

@@ -3,7 +3,10 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (15 rules)
+# DOMAIN-SUFFIX (25 rules)
+DOMAIN-SUFFIX,jb.gg
+DOMAIN-SUFFIX,kotl.in
+DOMAIN-SUFFIX,ktor.io
 DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,datalore.io
 DOMAIN-SUFFIX,intellij.com
@@ -11,11 +14,18 @@ DOMAIN-SUFFIX,intellij.net
 DOMAIN-SUFFIX,intellij.org
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,jetbrains.io
+DOMAIN-SUFFIX,jetbrains.ru
 DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,jetbrains.dev
 DOMAIN-SUFFIX,jetbrains.net
 DOMAIN-SUFFIX,jetbrains.org
 DOMAIN-SUFFIX,jetbrains.team
 DOMAIN-SUFFIX,kotlinconf.com
 DOMAIN-SUFFIX,kotlinlang.org
+DOMAIN-SUFFIX,youtrack.cloud
+DOMAIN-SUFFIX,jetbrains.cloud
 DOMAIN-SUFFIX,jetbrains.space
+DOMAIN-SUFFIX,myjetbrains.com
+DOMAIN-SUFFIX,jetbrains.com.cn
+DOMAIN-SUFFIX,talkingkotlin.com
 DOMAIN-SUFFIX,grazie.aws.intellij.net

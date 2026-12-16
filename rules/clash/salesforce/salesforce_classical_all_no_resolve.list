@@ -3,17 +3,51 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (13 rules)
+# DOMAIN-SUFFIX (47 rules)
+DOMAIN-SUFFIX,attic.io
+DOMAIN-SUFFIX,data.com
+DOMAIN-SUFFIX,desk.com
+DOMAIN-SUFFIX,krux.com
+DOMAIN-SUFFIX,site.com
 DOMAIN-SUFFIX,force.com
 DOMAIN-SUFFIX,heroku.com
+DOMAIN-SUFFIX,pardot.com
+DOMAIN-SUFFIX,sforce.com
+DOMAIN-SUFFIX,social.com
+DOMAIN-SUFFIX,chatter.com
+DOMAIN-SUFFIX,metamind.io
+DOMAIN-SUFFIX,radian6.com
 DOMAIN-SUFFIX,tableau.com
+DOMAIN-SUFFIX,appcloud.com
+DOMAIN-SUFFIX,einstein.com
+DOMAIN-SUFFIX,govforce.com
 DOMAIN-SUFFIX,mulesoft.com
+DOMAIN-SUFFIX,quotable.com
+DOMAIN-SUFFIX,relateiq.com
+DOMAIN-SUFFIX,sequence.com
 DOMAIN-SUFFIX,herokuapp.com
 DOMAIN-SUFFIX,herokucdn.com
 DOMAIN-SUFFIX,trailhead.com
+DOMAIN-SUFFIX,twinprime.com
+DOMAIN-SUFFIX,beyondcore.com
+DOMAIN-SUFFIX,buddymedia.com
+DOMAIN-SUFFIX,cloudcraze.com
+DOMAIN-SUFFIX,demandware.com
+DOMAIN-SUFFIX,dreamforce.com
 DOMAIN-SUFFIX,salesforce.com
 DOMAIN-SUFFIX,salesforce.org
 DOMAIN-SUFFIX,sfdcstatic.com
+DOMAIN-SUFFIX,steelbrick.com
 DOMAIN-SUFFIX,trailblazer.me
+DOMAIN-SUFFIX,appexchange.com
+DOMAIN-SUFFIX,exacttarget.com
+DOMAIN-SUFFIX,gravitytank.com
 DOMAIN-SUFFIX,sfdcdigital.com
+DOMAIN-SUFFIX,weinvoiceit.com
+DOMAIN-SUFFIX,salesforceiq.com
+DOMAIN-SUFFIX,documentforce.com
+DOMAIN-SUFFIX,marketingcloud.com
+DOMAIN-SUFFIX,salesforce-setup.com
+DOMAIN-SUFFIX,salesforce-sites.com
 DOMAIN-SUFFIX,salesforceliveagent.com
+DOMAIN-SUFFIX,salesforcemarketingcloud.com

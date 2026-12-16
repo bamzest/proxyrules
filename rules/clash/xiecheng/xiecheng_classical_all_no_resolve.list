@@ -3,19 +3,22 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (29 rules)
+# DOMAIN-SUFFIX (37 rules)
 DOMAIN-SUFFIX,ctrip.cn
 DOMAIN-SUFFIX,ctrip.my
 DOMAIN-SUFFIX,ctrip.sg
+DOMAIN-SUFFIX,opsai.cn
 DOMAIN-SUFFIX,trip.com
 DOMAIN-SUFFIX,ctrip.com
 DOMAIN-SUFFIX,lvtds.com
 DOMAIN-SUFFIX,shuntu.cn
 DOMAIN-SUFFIX,suanya.cn
+DOMAIN-SUFFIX,qunaer.com
 DOMAIN-SUFFIX,skysea.com
 DOMAIN-SUFFIX,suanya.com
 DOMAIN-SUFFIX,tieyou.com
 DOMAIN-SUFFIX,toptown.cn
+DOMAIN-SUFFIX,tripcdn.cn
 DOMAIN-SUFFIX,vipdlt.com
 DOMAIN-SUFFIX,c-ctrip.com
 DOMAIN-SUFFIX,ctrip.co.id
@@ -26,10 +29,15 @@ DOMAIN-SUFFIX,tripcdn.com
 DOMAIN-SUFFIX,colinker.com
 DOMAIN-SUFFIX,ctrip.com.hk
 DOMAIN-SUFFIX,ctripbiz.com
+DOMAIN-SUFFIX,ctripgslb.cn
 DOMAIN-SUFFIX,easytrip.com
 DOMAIN-SUFFIX,hhtravel.com
+DOMAIN-SUFFIX,qunarcdn.com
 DOMAIN-SUFFIX,toursbms.com
+DOMAIN-SUFFIX,ctripgslb.com
+DOMAIN-SUFFIX,ctripgslb.net
 DOMAIN-SUFFIX,ctripteam.com
 DOMAIN-SUFFIX,doticloud.com
 DOMAIN-SUFFIX,izuchebao.com
 DOMAIN-SUFFIX,hhtravel.com.tw
+DOMAIN-SUFFIX,ctripgslb.com.cn

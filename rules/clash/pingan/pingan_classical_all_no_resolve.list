@@ -3,11 +3,15 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (27 rules)
+# DOMAIN-SUFFIX (35 rules)
 DOMAIN-SUFFIX,eka.cn
+DOMAIN-SUFFIX,172.com
 DOMAIN-SUFFIX,yqb.com
 DOMAIN-SUFFIX,ekapay.cn
 DOMAIN-SUFFIX,olatop.cn
+DOMAIN-SUFFIX,pacfc.com
+DOMAIN-SUFFIX,ph.com.cn
+DOMAIN-SUFFIX,pingan.cn
 DOMAIN-SUFFIX,olatop.com
 DOMAIN-SUFFIX,olatop.net
 DOMAIN-SUFFIX,pingan.com
@@ -15,19 +19,23 @@ DOMAIN-SUFFIX,yqbimg.com
 DOMAIN-SUFFIX,yqbimg.net
 DOMAIN-SUFFIX,18ebank.com
 DOMAIN-SUFFIX,1qianbao.cn
+DOMAIN-SUFFIX,yqbmall.com
 DOMAIN-SUFFIX,1qianbao.com
 DOMAIN-SUFFIX,1qianbao.net
 DOMAIN-SUFFIX,1010-0000.com
 DOMAIN-SUFFIX,4008880999.cn
 DOMAIN-SUFFIX,pingan.com.cn
 DOMAIN-SUFFIX,pingan.com.hk
+DOMAIN-SUFFIX,yiqianbao.com
 DOMAIN-SUFFIX,yiqianbao.net
 DOMAIN-SUFFIX,4008000000.com
 DOMAIN-SUFFIX,4008824365.com
 DOMAIN-SUFFIX,4008880999.com
 DOMAIN-SUFFIX,4008880999.net
+DOMAIN-SUFFIX,lujincaifu.com
 DOMAIN-SUFFIX,1qianbao.com.cn
 DOMAIN-SUFFIX,mingyuanfund.com
 DOMAIN-SUFFIX,yiqianbao.com.cn
 DOMAIN-SUFFIX,pinganventures.com
+DOMAIN-SUFFIX,pafoundation.org.cn
 DOMAIN-SUFFIX,pinganonline.com.cn

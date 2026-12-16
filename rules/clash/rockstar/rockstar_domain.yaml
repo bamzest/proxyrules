@@ -1,6 +1,8 @@
 payload:
+  - '+.rsg.ms'
   - '+.rsg.sc'
   - '+.rockstargames.com'
+  - '+.rockstarnorth.com'
   - '+.media-rockstargames-com.akamaized.net'
   - '+.videos-rockstargames-com.akamaized.net'
   - '+.gamedownloads-rockstargames-com.akamaized.net'

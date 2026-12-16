@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (118 rules)
+# DOMAIN-SUFFIX (121 rules)
 DOMAIN-SUFFIX,cisco
 DOMAIN-SUFFIX,cs.co
 DOMAIN-SUFFIX,ioe.com
@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,devm2m.com
 DOMAIN-SUFFIX,mcisco.com
 DOMAIN-SUFFIX,mearki.com
 DOMAIN-SUFFIX,mysdn.info
+DOMAIN-SUFFIX,splunk.com
 DOMAIN-SUFFIX,tail-f.com
 DOMAIN-SUFFIX,versly.com
 DOMAIN-SUFFIX,ciscotr.com
@@ -35,6 +36,7 @@ DOMAIN-SUFFIX,kscisco.com
 DOMAIN-SUFFIX,netacad.com
 DOMAIN-SUFFIX,netacad.net
 DOMAIN-SUFFIX,obsrvbl.com
+DOMAIN-SUFFIX,opendns.com
 DOMAIN-SUFFIX,webex.co.in
 DOMAIN-SUFFIX,webex.co.it
 DOMAIN-SUFFIX,webex.co.jp
@@ -48,6 +50,7 @@ DOMAIN-SUFFIX,dnaspaces.io
 DOMAIN-SUFFIX,merakigo.com
 DOMAIN-SUFFIX,mindmeld.com
 DOMAIN-SUFFIX,tandberg.com
+DOMAIN-SUFFIX,umbrella.com
 DOMAIN-SUFFIX,virtuata.com
 DOMAIN-SUFFIX,webex.com.au
 DOMAIN-SUFFIX,webex.com.br

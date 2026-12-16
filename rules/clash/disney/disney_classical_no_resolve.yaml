@@ -5,6 +5,9 @@
 # Rules are optimized and sorted for best performance
 payload:
 
+  # DOMAIN-REGEX (1 rules)
+  - 'DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$'
+
   # PROCESS-NAME (2 rules)
   - 'PROCESS-NAME,com.disney.disneyplus'
   - 'PROCESS-NAME,com.disney.datg.videoplatforms.android.abc'

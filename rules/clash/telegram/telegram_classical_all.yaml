@@ -8,10 +8,11 @@ payload:
   - 'DOMAIN,api.imem.app'
   - 'DOMAIN,api.swiftgram.app'
 
-  # DOMAIN-SUFFIX (23 rules)
+  # DOMAIN-SUFFIX (26 rules)
   - 'DOMAIN-SUFFIX,t.me'
   - 'DOMAIN-SUFFIX,tx.me'
   - 'DOMAIN-SUFFIX,tg.dev'
+  - 'DOMAIN-SUFFIX,ton.org'
   - 'DOMAIN-SUFFIX,legra.ph'
   - 'DOMAIN-SUFFIX,mbrx.app'
   - 'DOMAIN-SUFFIX,stel.com'
@@ -22,9 +23,11 @@ payload:
   - 'DOMAIN-SUFFIX,contest.com'
   - 'DOMAIN-SUFFIX,telegram.me'
   - 'DOMAIN-SUFFIX,comments.app'
+  - 'DOMAIN-SUFFIX,fragment.com'
   - 'DOMAIN-SUFFIX,tdesktop.com'
   - 'DOMAIN-SUFFIX,telegram.dog'
   - 'DOMAIN-SUFFIX,telegram.org'
+  - 'DOMAIN-SUFFIX,toncenter.com'
   - 'DOMAIN-SUFFIX,quiz.directory'
   - 'DOMAIN-SUFFIX,telegram.space'
   - 'DOMAIN-SUFFIX,usercontent.dev'

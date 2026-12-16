@@ -3,8 +3,9 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (545 rules)
+# DOMAIN-SUFFIX (549 rules)
 DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,fb.gg
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,i.org
 DOMAIN-SUFFIX,ig.me
@@ -14,8 +15,10 @@ DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,ogp.me
 DOMAIN-SUFFIX,klik.me
 DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,fb.watch
 DOMAIN-SUFFIX,fbf8.com
 DOMAIN-SUFFIX,fbidb.io
+DOMAIN-SUFFIX,fbwat.ch
 DOMAIN-SUFFIX,flow.dev
 DOMAIN-SUFFIX,flow.org
 DOMAIN-SUFFIX,hhvm.com
@@ -33,6 +36,7 @@ DOMAIN-SUFFIX,freeb.com
 DOMAIN-SUFFIX,igcdn.com
 DOMAIN-SUFFIX,parse.com
 DOMAIN-SUFFIX,react.com
+DOMAIN-SUFFIX,tfbnw.net
 DOMAIN-SUFFIX,atdmt2.com
 DOMAIN-SUFFIX,buck.build
 DOMAIN-SUFFIX,facboo.com

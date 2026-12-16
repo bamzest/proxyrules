@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (32 rules)
+# DOMAIN-SUFFIX (60 rules)
 DOMAIN-SUFFIX,sbux.com.my
 DOMAIN-SUFFIX,sbuxcard.com
 DOMAIN-SUFFIX,starbucks.ad
@@ -13,8 +13,21 @@ DOMAIN-SUFFIX,starbucks.bg
 DOMAIN-SUFFIX,starbucks.ca
 DOMAIN-SUFFIX,starbucks.ch
 DOMAIN-SUFFIX,starbucks.de
+DOMAIN-SUFFIX,starbucks.dk
+DOMAIN-SUFFIX,starbucks.es
 DOMAIN-SUFFIX,starbucks.fr
+DOMAIN-SUFFIX,starbucks.hu
 DOMAIN-SUFFIX,starbucks.ie
+DOMAIN-SUFFIX,starbucks.in
+DOMAIN-SUFFIX,starbucks.it
+DOMAIN-SUFFIX,starbucks.nl
+DOMAIN-SUFFIX,starbucks.no
+DOMAIN-SUFFIX,starbucks.pl
+DOMAIN-SUFFIX,starbucks.pt
+DOMAIN-SUFFIX,starbucks.rs
+DOMAIN-SUFFIX,starbucks.ru
+DOMAIN-SUFFIX,starbucks.se
+DOMAIN-SUFFIX,starbucks.tt
 DOMAIN-SUFFIX,starbucks.com
 DOMAIN-SUFFIX,starbucks.co.id
 DOMAIN-SUFFIX,starbucks.co.jp
@@ -33,6 +46,21 @@ DOMAIN-SUFFIX,starbucks.com.kh
 DOMAIN-SUFFIX,starbucks.com.kz
 DOMAIN-SUFFIX,starbucks.com.mx
 DOMAIN-SUFFIX,starbucks.com.my
+DOMAIN-SUFFIX,starbucksavie.ca
+DOMAIN-SUFFIX,starbuckspoq.com
+DOMAIN-SUFFIX,starbucksrtd.com
+DOMAIN-SUFFIX,starbuckscoffee.cz
 DOMAIN-SUFFIX,starbucks-stars.com
 DOMAIN-SUFFIX,starbucksathome.com
+DOMAIN-SUFFIX,starbucksforlife.ca
+DOMAIN-SUFFIX,starbucksromania.ro
+DOMAIN-SUFFIX,starbuckscardb2b.com
+DOMAIN-SUFFIX,starbucksforlife.com
 DOMAIN-SUFFIX,starbucksreserve.com
+DOMAIN-SUFFIX,starbucksslovakia.sk
+DOMAIN-SUFFIX,starbuckssummergame.ca
+DOMAIN-SUFFIX,starbuckscoffeegear.com
+DOMAIN-SUFFIX,starbuckssummergame.com
+DOMAIN-SUFFIX,starbucksrewardsstarland.ca
+DOMAIN-SUFFIX,starbuckscoffeegearstore.com
+DOMAIN-SUFFIX,starbucksrewardsstarland.com

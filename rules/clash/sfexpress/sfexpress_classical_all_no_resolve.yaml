@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (20 rules)
+  # DOMAIN-SUFFIX (22 rules)
   - 'DOMAIN-SUFFIX,sf.cn'
   - 'DOMAIN-SUFFIX,sfcar.hk'
   - 'DOMAIN-SUFFIX,sffix.cn'
@@ -15,6 +15,7 @@ payload:
   - 'DOMAIN-SUFFIX,sfair.com'
   - 'DOMAIN-SUFFIX,sfbuy.com'
   - 'DOMAIN-SUFFIX,sf-saas.cn'
+  - 'DOMAIN-SUFFIX,ibobscs.com'
   - 'DOMAIN-SUFFIX,sf-saas.com'
   - 'DOMAIN-SUFFIX,fslinker.com'
   - 'DOMAIN-SUFFIX,rongechain.com'
@@ -25,3 +26,4 @@ payload:
   - 'DOMAIN-SUFFIX,sf-cityrush.com'
   - 'DOMAIN-SUFFIX,sf-financial.com'
   - 'DOMAIN-SUFFIX,sf-intra-city.com'
+  - 'DOMAIN-SUFFIX,sf-international.com'

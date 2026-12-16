@@ -10,12 +10,15 @@ payload:
   - 'DOMAIN,store-images.s-microsoft.com'
   - 'DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net'
 
-  # DOMAIN-SUFFIX (38 rules)
+  # DOMAIN-SUFFIX (44 rules)
+  - 'DOMAIN-SUFFIX,xbox'
   - 'DOMAIN-SUFFIX,xbx.lv'
   - 'DOMAIN-SUFFIX,xbox.co'
   - 'DOMAIN-SUFFIX,xbox.eu'
+  - 'DOMAIN-SUFFIX,doom.com'
   - 'DOMAIN-SUFFIX,xbox.com'
   - 'DOMAIN-SUFFIX,xbox.org'
+  - 'DOMAIN-SUFFIX,forza.net'
   - 'DOMAIN-SUFFIX,beth.games'
   - 'DOMAIN-SUFFIX,mojang.com'
   - 'DOMAIN-SUFFIX,xbox360.co'
@@ -38,6 +41,7 @@ payload:
   - 'DOMAIN-SUFFIX,callersbane.com'
   - 'DOMAIN-SUFFIX,xboxservice.com'
   - 'DOMAIN-SUFFIX,xboxstudios.com'
+  - 'DOMAIN-SUFFIX,elderscrolls.com'
   - 'DOMAIN-SUFFIX,xboxgamepass.com'
   - 'DOMAIN-SUFFIX,xboxservices.com'
   - 'DOMAIN-SUFFIX,minecraftshop.com'
@@ -46,6 +50,8 @@ payload:
   - 'DOMAIN-SUFFIX,forzamotorsport.net'
   - 'DOMAIN-SUFFIX,xboxgamestudios.com'
   - 'DOMAIN-SUFFIX,xboxplayanywhere.com'
+  - 'DOMAIN-SUFFIX,minecraftservices.com'
+  - 'DOMAIN-SUFFIX,minecraft-services.net'
   - 'DOMAIN-SUFFIX,renovacionxboxlive.com'
   - 'DOMAIN-SUFFIX,bethesdagamestudios.com'
   - 'DOMAIN-SUFFIX,forzaracingchampionship.com'

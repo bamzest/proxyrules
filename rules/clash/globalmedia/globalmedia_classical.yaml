@@ -38,6 +38,15 @@ payload:
   - 'DOMAIN-KEYWORD,hamivideo.cdn.hinet.net'
   - 'DOMAIN-KEYWORD,apiproxy-device-prod-nlb-'
 
+  # DOMAIN-REGEX (7 rules)
+  - 'DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$'
+  - 'DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$'
+  - 'DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$'
+  - 'DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$'
+
   # PROCESS-NAME (25 rules)
   - 'PROCESS-NAME,com.cbs.app'
   - 'PROCESS-NAME,com.viu.pad'

@@ -1,4 +1,6 @@
 payload:
+  - '+.nico'
+  - '+.nico.ms'
   - '+.nimg.jp'
   - '+.simg.jp'
   - '+.dmc.nico'
@@ -8,3 +10,4 @@ payload:
   - '+.niconico.com'
   - '+.nicoseiga.jp'
   - '+.nicovideo.jp'
+  - '+.nicochannel.jp'

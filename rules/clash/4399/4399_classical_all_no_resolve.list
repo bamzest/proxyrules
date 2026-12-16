@@ -3,17 +3,29 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (13 rules)
+# DOMAIN-SUFFIX (25 rules)
 DOMAIN-SUFFIX,4399.cn
 DOMAIN-SUFFIX,4399.com
 DOMAIN-SUFFIX,4399.net
+DOMAIN-SUFFIX,5wyxi.com
 DOMAIN-SUFFIX,qq163.com
 DOMAIN-SUFFIX,qq163.net
 DOMAIN-SUFFIX,4399pk.com
 DOMAIN-SUFFIX,4399sj.com
+DOMAIN-SUFFIX,yxhapi.com
+DOMAIN-SUFFIX,yxhimg.com
+DOMAIN-SUFFIX,3839apk.com
+DOMAIN-SUFFIX,3839img.com
+DOMAIN-SUFFIX,3839pic.com
 DOMAIN-SUFFIX,4399api.com
 DOMAIN-SUFFIX,4399dmw.com
 DOMAIN-SUFFIX,5054399.com
+DOMAIN-SUFFIX,abdf002.com
+DOMAIN-SUFFIX,buke999.com
 DOMAIN-SUFFIX,edu4399.com
 DOMAIN-SUFFIX,img4399.com
+DOMAIN-SUFFIX,4399hdhh.com
 DOMAIN-SUFFIX,funnycore.com
+DOMAIN-SUFFIX,haohaowan.net
+DOMAIN-SUFFIX,guoping123.com
+DOMAIN-SUFFIX,maindown4399.com

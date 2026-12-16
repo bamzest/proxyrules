@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (19 rules)
+# DOMAIN-SUFFIX (28 rules)
 DOMAIN-SUFFIX,2496.cn
 DOMAIN-SUFFIX,ktv.com
 DOMAIN-SUFFIX,kufm.cn
@@ -21,8 +21,17 @@ DOMAIN-SUFFIX,shuoba.me
 DOMAIN-SUFFIX,kkzhan.com
 DOMAIN-SUFFIX,shuoba.com
 DOMAIN-SUFFIX,shuoba.org
+DOMAIN-SUFFIX,kugoukid.com
 DOMAIN-SUFFIX,kugouipv6.com
+DOMAIN-SUFFIX,kugouaudio.com
+DOMAIN-SUFFIX,kugoustore.com
+DOMAIN-SUFFIX,kugouvoice.com
+DOMAIN-SUFFIX,kugouyouth.com
 DOMAIN-SUFFIX,tingkanbao.com
+DOMAIN-SUFFIX,kugousenior.com
+DOMAIN-SUFFIX,kugouliveshow.com
+DOMAIN-SUFFIX,kugouringtone.com
+DOMAIN-SUFFIX,fanxingliveshow.com
 
 # IP-CIDR (92 rules)
 IP-CIDR,1.82.220.0/24,no-resolve

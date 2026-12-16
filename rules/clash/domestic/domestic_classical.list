@@ -7,6 +7,12 @@
 # DOMAIN-KEYWORD (1 rules)
 DOMAIN-KEYWORD,-tiktokcdn-com
 
+# DOMAIN-REGEX (4 rules)
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
+DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$
+
 # PROCESS-NAME (10 rules)
 PROCESS-NAME,Thunder
 PROCESS-NAME,Thunder.exe

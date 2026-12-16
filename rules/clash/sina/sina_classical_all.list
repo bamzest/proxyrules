@@ -3,13 +3,16 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (107 rules)
+# DOMAIN-SUFFIX (112 rules)
+DOMAIN-SUFFIX,sina
 DOMAIN-SUFFIX,t.cn
+DOMAIN-SUFFIX,weibo
 DOMAIN-SUFFIX,ufc.cn
 DOMAIN-SUFFIX,7g8g.cn
 DOMAIN-SUFFIX,sina.cn
 DOMAIN-SUFFIX,wcdn.cn
 DOMAIN-SUFFIX,imark.cn
+DOMAIN-SUFFIX,krcom.cn
 DOMAIN-SUFFIX,leju.com
 DOMAIN-SUFFIX,sina.com
 DOMAIN-SUFFIX,sina.net
@@ -74,6 +77,7 @@ DOMAIN-SUFFIX,talldns.com
 DOMAIN-SUFFIX,talldns.net
 DOMAIN-SUFFIX,weibocdn.cn
 DOMAIN-SUFFIX,xhaiwai.com
+DOMAIN-SUFFIX,xn--9krt00a
 DOMAIN-SUFFIX,appchizi.com
 DOMAIN-SUFFIX,applinzi.com
 DOMAIN-SUFFIX,kanyouxi.com
@@ -87,6 +91,7 @@ DOMAIN-SUFFIX,videoself.cn
 DOMAIN-SUFFIX,wbimg.com.cn
 DOMAIN-SUFFIX,weibo.com.cn
 DOMAIN-SUFFIX,weibocdn.com
+DOMAIN-SUFFIX,weibopay.com
 DOMAIN-SUFFIX,weiboums.com
 DOMAIN-SUFFIX,sinacloud.com
 DOMAIN-SUFFIX,sinacloud.net

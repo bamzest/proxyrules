@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (17 rules)
+# DOMAIN-SUFFIX (18 rules)
 DOMAIN-SUFFIX,cnki.net
 DOMAIN-SUFFIX,chndoi.cn
 DOMAIN-SUFFIX,bbf.org.cn
@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,chndoi.net
 DOMAIN-SUFFIX,chndoi.org
 DOMAIN-SUFFIX,cnkidoi.cn
 DOMAIN-SUFFIX,bjsbnet.com
+DOMAIN-SUFFIX,cnki.com.cn
 DOMAIN-SUFFIX,cnkidoi.com
 DOMAIN-SUFFIX,cnkidoi.net
 DOMAIN-SUFFIX,cnkidoi.org

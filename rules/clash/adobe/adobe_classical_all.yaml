@@ -8,7 +8,7 @@ payload:
   - 'DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com'
   - 'DOMAIN,adbemdigitalmediarebootprod2.112.2o7.net'
 
-  # DOMAIN-SUFFIX (137 rules)
+  # DOMAIN-SUFFIX (138 rules)
   - 'DOMAIN-SUFFIX,2o7.net'
   - 'DOMAIN-SUFFIX,pdf.new'
   - 'DOMAIN-SUFFIX,adobe.io'
@@ -78,6 +78,7 @@ payload:
   - 'DOMAIN-SUFFIX,adobedemo.com'
   - 'DOMAIN-SUFFIX,adobeoobe.com'
   - 'DOMAIN-SUFFIX,adobesign.com'
+  - 'DOMAIN-SUFFIX,adobestats.io'
   - 'DOMAIN-SUFFIX,authorxml.com'
   - 'DOMAIN-SUFFIX,edgefonts.net'
   - 'DOMAIN-SUFFIX,gostorego.com'

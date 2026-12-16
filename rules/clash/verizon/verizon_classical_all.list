@@ -3,12 +3,16 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (183 rules)
+# DOMAIN-SUFFIX (199 rules)
+DOMAIN-SUFFIX,yahoo
 DOMAIN-SUFFIX,aol.de
 DOMAIN-SUFFIX,aol.fr
+DOMAIN-SUFFIX,flickr
 DOMAIN-SUFFIX,xo.com
 DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,flic.kr
 DOMAIN-SUFFIX,vzw.com
+DOMAIN-SUFFIX,yho.com
 DOMAIN-SUFFIX,yimg.jp
 DOMAIN-SUFFIX,oath.com
 DOMAIN-SUFFIX,yahoo.ae
@@ -51,6 +55,7 @@ DOMAIN-SUFFIX,yahoo.hr
 DOMAIN-SUFFIX,yahoo.hu
 DOMAIN-SUFFIX,yahoo.ie
 DOMAIN-SUFFIX,yahoo.im
+DOMAIN-SUFFIX,yahoo.in
 DOMAIN-SUFFIX,yahoo.is
 DOMAIN-SUFFIX,yahoo.it
 DOMAIN-SUFFIX,yahoo.je
@@ -94,6 +99,7 @@ DOMAIN-SUFFIX,aol.co.uk
 DOMAIN-SUFFIX,yahoo.cat
 DOMAIN-SUFFIX,yahoo.com
 DOMAIN-SUFFIX,yahoo.net
+DOMAIN-SUFFIX,ymail.com
 DOMAIN-SUFFIX,aolcdn.com
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flickr.net
@@ -102,6 +108,7 @@ DOMAIN-SUFFIX,myguide.hk
 DOMAIN-SUFFIX,oath.cloud
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,vidible.tv
+DOMAIN-SUFFIX,maktoob.com
 DOMAIN-SUFFIX,ouroath.com
 DOMAIN-SUFFIX,verizon.com
 DOMAIN-SUFFIX,verizon.net
@@ -126,6 +133,7 @@ DOMAIN-SUFFIX,yahoo.co.za
 DOMAIN-SUFFIX,autoblog.com
 DOMAIN-SUFFIX,engadget.com
 DOMAIN-SUFFIX,huffpost.com
+DOMAIN-SUFFIX,ouryahoo.com
 DOMAIN-SUFFIX,yahoo.com.af
 DOMAIN-SUFFIX,yahoo.com.ag
 DOMAIN-SUFFIX,yahoo.com.ai
@@ -134,10 +142,12 @@ DOMAIN-SUFFIX,yahoo.com.bd
 DOMAIN-SUFFIX,yahoo.com.bo
 DOMAIN-SUFFIX,yahoo.com.br
 DOMAIN-SUFFIX,yahoo.com.bz
+DOMAIN-SUFFIX,yahoo.com.cn
 DOMAIN-SUFFIX,yahoo.com.co
 DOMAIN-SUFFIX,yahoo.com.do
 DOMAIN-SUFFIX,yahoo.com.ec
 DOMAIN-SUFFIX,yahoo.com.eg
+DOMAIN-SUFFIX,yahoo.com.es
 DOMAIN-SUFFIX,yahoo.com.fj
 DOMAIN-SUFFIX,yahoo.com.gi
 DOMAIN-SUFFIX,yahoo.com.gt
@@ -169,20 +179,26 @@ DOMAIN-SUFFIX,yahoo.com.uy
 DOMAIN-SUFFIX,yahoo.com.vc
 DOMAIN-SUFFIX,yahoo.com.vn
 DOMAIN-SUFFIX,yahoodns.net
+DOMAIN-SUFFIX,yahooinc.com
 DOMAIN-SUFFIX,intheknow.com
 DOMAIN-SUFFIX,yahooapis.com
 DOMAIN-SUFFIX,techcrunch.com
+DOMAIN-SUFFIX,yahoomusic.com
 DOMAIN-SUFFIX,advertising.com
 DOMAIN-SUFFIX,engagedaily.org
 DOMAIN-SUFFIX,verizonfios.com
+DOMAIN-SUFFIX,yahoohealth.com
 DOMAIN-SUFFIX,staticflickr.com
 DOMAIN-SUFFIX,verizonmedia.com
+DOMAIN-SUFFIX,yahoofinance.com
 DOMAIN-SUFFIX,yahoosandbox.com
+DOMAIN-SUFFIX,yusercontent.com
 DOMAIN-SUFFIX,yahoo-news.com.hk
 DOMAIN-SUFFIX,huffingtonpost.com
 DOMAIN-SUFFIX,static-verizon.com
 DOMAIN-SUFFIX,verizonbusiness.com
 DOMAIN-SUFFIX,verizonwireless.com
+DOMAIN-SUFFIX,yahoosportsbook.com
 DOMAIN-SUFFIX,verizonenterprise.com
 DOMAIN-SUFFIX,verizonbusinessfios.com
 DOMAIN-SUFFIX,verizondigitalmedia.com

@@ -3,7 +3,8 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (53 rules)
+# DOMAIN-SUFFIX (58 rules)
+DOMAIN-SUFFIX,sohu
 DOMAIN-SUFFIX,sg.cn
 DOMAIN-SUFFIX,itc.cn
 DOMAIN-SUFFIX,k.sohu
@@ -43,8 +44,12 @@ DOMAIN-SUFFIX,sohurdc.com
 DOMAIN-SUFFIX,sohusce.com
 DOMAIN-SUFFIX,soso.com.cn
 DOMAIN-SUFFIX,yeyousg.com
+DOMAIN-SUFFIX,17173cdn.com
+DOMAIN-SUFFIX,changyou.com
+DOMAIN-SUFFIX,focus-img.cn
 DOMAIN-SUFFIX,gfeel.com.cn
 DOMAIN-SUFFIX,imancheng.cn
+DOMAIN-SUFFIX,playcool.com
 DOMAIN-SUFFIX,sogou-op.org
 DOMAIN-SUFFIX,sogou.com.cn
 DOMAIN-SUFFIX,sogoucdn.com

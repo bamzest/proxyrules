@@ -20,3 +20,6 @@ DOMAIN-SUFFIX,vimeo-staging.com
 DOMAIN-SUFFIX,vimeobusiness.com
 DOMAIN-SUFFIX,vimeoondemand.com
 DOMAIN-SUFFIX,vimeo-staging2.com
+
+# DOMAIN-REGEX (1 rules)
+DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$

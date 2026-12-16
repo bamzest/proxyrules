@@ -7,7 +7,7 @@
 DOMAIN,yt3.ggpht.com
 DOMAIN,youtubei.googleapis.com
 
-# DOMAIN-SUFFIX (179 rules)
+# DOMAIN-SUFFIX (180 rules)
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,youtube
 DOMAIN-SUFFIX,ggpht.cn
@@ -181,6 +181,7 @@ DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtubeeducation.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube.googleapis.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtubei.googleapis.com

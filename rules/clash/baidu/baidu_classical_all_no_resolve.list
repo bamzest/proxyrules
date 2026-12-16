@@ -3,7 +3,8 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (265 rules)
+# DOMAIN-SUFFIX (285 rules)
+DOMAIN-SUFFIX,baidu
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,dwz.cn
 DOMAIN-SUFFIX,sg.work
@@ -37,6 +38,7 @@ DOMAIN-SUFFIX,nuomi.com
 DOMAIN-SUFFIX,qxllq.com
 DOMAIN-SUFFIX,taihe.com
 DOMAIN-SUFFIX,tieba.com
+DOMAIN-SUFFIX,xdrtc.com
 DOMAIN-SUFFIX,好123.cn
 DOMAIN-SUFFIX,17swan.com
 DOMAIN-SUFFIX,37swan.com
@@ -63,6 +65,9 @@ DOMAIN-SUFFIX,clouda.com
 DOMAIN-SUFFIX,duapps.com
 DOMAIN-SUFFIX,dulife.com
 DOMAIN-SUFFIX,dumall.com
+DOMAIN-SUFFIX,dxmlcf.com
+DOMAIN-SUFFIX,dxmpay.com
+DOMAIN-SUFFIX,dxmyqh.com
 DOMAIN-SUFFIX,fhldns.com
 DOMAIN-SUFFIX,fhldns.net
 DOMAIN-SUFFIX,hao123.com
@@ -72,12 +77,15 @@ DOMAIN-SUFFIX,hao222.net
 DOMAIN-SUFFIX,haokan.com
 DOMAIN-SUFFIX,jomocdn.cn
 DOMAIN-SUFFIX,jomodns.cn
+DOMAIN-SUFFIX,jomoxc.com
 DOMAIN-SUFFIX,mipcdn.com
 DOMAIN-SUFFIX,nhmuni.com
+DOMAIN-SUFFIX,paydxm.com
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,vplay8.com
 DOMAIN-SUFFIX,xinzhi.com
 DOMAIN-SUFFIX,yjsops.com
+DOMAIN-SUFFIX,yoojia.com
 DOMAIN-SUFFIX,youyou.com
 DOMAIN-SUFFIX,zybang.com
 DOMAIN-SUFFIX,aiqicha.com
@@ -96,6 +104,9 @@ DOMAIN-SUFFIX,bdtjrcv.com
 DOMAIN-SUFFIX,bdysite.com
 DOMAIN-SUFFIX,chuanke.com
 DOMAIN-SUFFIX,dnsproxy.cn
+DOMAIN-SUFFIX,dxm-cdn.com
+DOMAIN-SUFFIX,dxm-int.com
+DOMAIN-SUFFIX,dxmjinr.com
 DOMAIN-SUFFIX,jingling.cn
 DOMAIN-SUFFIX,jomocdn.net
 DOMAIN-SUFFIX,jomodns.com
@@ -132,6 +143,7 @@ DOMAIN-SUFFIX,bdeceimg.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bdysites.com
 DOMAIN-SUFFIX,cloudajs.org
+DOMAIN-SUFFIX,combofin.com
 DOMAIN-SUFFIX,dmhmusic.com
 DOMAIN-SUFFIX,dushifen.com
 DOMAIN-SUFFIX,duxuetang.cn
@@ -178,7 +190,9 @@ DOMAIN-SUFFIX,baihangdai.cn
 DOMAIN-SUFFIX,baijincdn.com
 DOMAIN-SUFFIX,bakshifen.com
 DOMAIN-SUFFIX,duxiaomai.net
+DOMAIN-SUFFIX,duxiaoman.com
 DOMAIN-SUFFIX,duxuetang.com
+DOMAIN-SUFFIX,dxmstatic.com
 DOMAIN-SUFFIX,eyoubaidu.com
 DOMAIN-SUFFIX,fhldns.com.cn
 DOMAIN-SUFFIX,hao123img.com
@@ -203,6 +217,7 @@ DOMAIN-SUFFIX,baihangdai.com
 DOMAIN-SUFFIX,bdcloudapi.com
 DOMAIN-SUFFIX,du-xiaomai.com
 DOMAIN-SUFFIX,dulightapp.com
+DOMAIN-SUFFIX,dxmbaoxian.com
 DOMAIN-SUFFIX,searchcraft.cn
 DOMAIN-SUFFIX,baidubce.com.cn
 DOMAIN-SUFFIX,baidubce.net.cn
@@ -236,6 +251,7 @@ DOMAIN-SUFFIX,baiduwebgame.com
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,bfe-networks.com
 DOMAIN-SUFFIX,bfe-networks.net
+DOMAIN-SUFFIX,dxmlcfintech.com
 DOMAIN-SUFFIX,hongmeiti.com.cn
 DOMAIN-SUFFIX,kanduoduo.com.cn
 DOMAIN-SUFFIX,yunjiasu-cdn.com
@@ -248,6 +264,9 @@ DOMAIN-SUFFIX,好123.网络.cn
 DOMAIN-SUFFIX,baiducloudapi.com
 DOMAIN-SUFFIX,cloud-control.top
 DOMAIN-SUFFIX,duapp-preview.com
+DOMAIN-SUFFIX,duxiaoman-int.com
+DOMAIN-SUFFIX,duxiaomanfund.com
+DOMAIN-SUFFIX,duxiaomantech.com
 DOMAIN-SUFFIX,huoyanyunying.com
 DOMAIN-SUFFIX,oasesalliance.com
 DOMAIN-SUFFIX,yunjiasu-test.com
@@ -261,6 +280,7 @@ DOMAIN-SUFFIX,yunjiasupreview.com
 DOMAIN-SUFFIX,百度公司.网络
 DOMAIN-SUFFIX,百度网站.中国
 DOMAIN-SUFFIX,网址之家.中国
+DOMAIN-SUFFIX,duxiaomanfintech.com
 DOMAIN-SUFFIX,openintelliedge.tech
 DOMAIN-SUFFIX,micro-game-client.com
 DOMAIN-SUFFIX,百度公司.公司.cn

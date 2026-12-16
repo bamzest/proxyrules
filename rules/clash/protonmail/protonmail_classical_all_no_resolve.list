@@ -3,9 +3,12 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (5 rules)
+# DOMAIN-SUFFIX (8 rules)
 DOMAIN-SUFFIX,pm.me
 DOMAIN-SUFFIX,proton.me
+DOMAIN-SUFFIX,protonvpn.ch
 DOMAIN-SUFFIX,protonmail.ch
+DOMAIN-SUFFIX,protontech.ch
+DOMAIN-SUFFIX,protonweb.com
 DOMAIN-SUFFIX,protonmail.com
 DOMAIN-SUFFIX,protonstatus.com

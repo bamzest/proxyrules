@@ -3,11 +3,19 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (7 rules)
+# DOMAIN-SUFFIX (15 rules)
+DOMAIN-SUFFIX,aoc.cat
+DOMAIN-SUFFIX,oemssl.cn
+DOMAIN-SUFFIX,catcert.cat
 DOMAIN-SUFFIX,sectigo.com
+DOMAIN-SUFFIX,netsolssl.com
 DOMAIN-SUFFIX,usertrust.com
 DOMAIN-SUFFIX,instantssl.com
 DOMAIN-SUFFIX,optimumssl.com
 DOMAIN-SUFFIX,positivessl.com
+DOMAIN-SUFFIX,incommon-rsa.org
+DOMAIN-SUFFIX,sectigochina.com
 DOMAIN-SUFFIX,enterprisessl.com
+DOMAIN-SUFFIX,trust-provider.cn
 DOMAIN-SUFFIX,hackerguardian.com
+DOMAIN-SUFFIX,trust-provider.com

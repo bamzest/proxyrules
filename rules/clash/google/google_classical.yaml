@@ -12,6 +12,10 @@ payload:
   - 'DOMAIN-KEYWORD,blogspot'
   - 'DOMAIN-KEYWORD,recaptcha'
 
+  # DOMAIN-REGEX (2 rules)
+  - 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$'
+  - 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$'
+
   # PROCESS-NAME (8 rules)
   - 'PROCESS-NAME,BackupandSync'
   - 'PROCESS-NAME,GoogleDriveFS.exe'

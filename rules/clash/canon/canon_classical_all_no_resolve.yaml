@@ -4,7 +4,8 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (70 rules)
+  # DOMAIN-SUFFIX (71 rules)
+  - 'DOMAIN-SUFFIX,canon'
   - 'DOMAIN-SUFFIX,c-ij.com'
   - 'DOMAIN-SUFFIX,canon.am'
   - 'DOMAIN-SUFFIX,canon.at'

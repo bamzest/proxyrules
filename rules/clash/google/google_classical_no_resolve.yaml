@@ -12,6 +12,10 @@ payload:
   - 'DOMAIN-KEYWORD,blogspot'
   - 'DOMAIN-KEYWORD,recaptcha'
 
+  # DOMAIN-REGEX (2 rules)
+  - 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$'
+  - 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$'
+
   # IP-CIDR (4 rules)
   - 'IP-CIDR,172.110.32.0/21,no-resolve'
   - 'IP-CIDR,216.73.80.0/20,no-resolve'

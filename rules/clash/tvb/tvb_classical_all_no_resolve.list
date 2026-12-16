@@ -8,10 +8,11 @@ DOMAIN,edge.api.brightcove.com
 DOMAIN,bcbolt446c5271-a.akamaihd.net
 DOMAIN,tvbtracking.azurewebsites.net
 
-# DOMAIN-SUFFIX (18 rules)
+# DOMAIN-SUFFIX (19 rules)
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,tvb.com.au
 DOMAIN-SUFFIX,tvbusa.com
+DOMAIN-SUFFIX,neigbuy.com
 DOMAIN-SUFFIX,tvbc.com.cn
 DOMAIN-SUFFIX,encoretvb.com
 DOMAIN-SUFFIX,mytvsuper.com

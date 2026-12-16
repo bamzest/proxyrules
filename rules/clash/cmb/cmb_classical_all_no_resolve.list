@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (38 rules)
+# DOMAIN-SUFFIX (39 rules)
 DOMAIN-SUFFIX,cmbt.cn
 DOMAIN-SUFFIX,cmf.biz
 DOMAIN-SUFFIX,cmf.ltd
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,cmbimg.com
 DOMAIN-SUFFIX,cmbuat.com
 DOMAIN-SUFFIX,cmfunds.cn
 DOMAIN-SUFFIX,cnkidoi.cn
+DOMAIN-SUFFIX,joying.com
 DOMAIN-SUFFIX,bjsbnet.com
 DOMAIN-SUFFIX,cmbchina.cn
 DOMAIN-SUFFIX,cmbi.com.hk

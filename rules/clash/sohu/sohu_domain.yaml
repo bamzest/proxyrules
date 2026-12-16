@@ -1,4 +1,5 @@
 payload:
+  - '+.sohu'
   - '+.sg.cn'
   - '+.itc.cn'
   - '+.k.sohu'
@@ -38,8 +39,12 @@ payload:
   - '+.sohusce.com'
   - '+.soso.com.cn'
   - '+.yeyousg.com'
+  - '+.17173cdn.com'
+  - '+.changyou.com'
+  - '+.focus-img.cn'
   - '+.gfeel.com.cn'
   - '+.imancheng.cn'
+  - '+.playcool.com'
   - '+.sogou-op.org'
   - '+.sogou.com.cn'
   - '+.sogoucdn.com'

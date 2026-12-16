@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (59 rules)
+# DOMAIN-SUFFIX (60 rules)
 DOMAIN-SUFFIX,bainsx.cn
 DOMAIN-SUFFIX,bscdns.cn
 DOMAIN-SUFFIX,bsgslb.cn
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,eccdnx.com
 DOMAIN-SUFFIX,edgefn.net
 DOMAIN-SUFFIX,fnedge.net
 DOMAIN-SUFFIX,ldgslb.com
+DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,solocdn.cn
 DOMAIN-SUFFIX,trpcdn.com
 DOMAIN-SUFFIX,trpcdn.net

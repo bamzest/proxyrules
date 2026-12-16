@@ -11,7 +11,7 @@ payload:
   - 'DOMAIN,linear-abematv.akamaized.net'
   - 'DOMAIN,ds-linear-abematv.akamaized.net'
 
-  # DOMAIN-SUFFIX (22 rules)
+  # DOMAIN-SUFFIX (23 rules)
   - 'DOMAIN-SUFFIX,abema.io'
   - 'DOMAIN-SUFFIX,abema.tv'
   - 'DOMAIN-SUFFIX,ameba.jp'
@@ -23,6 +23,7 @@ payload:
   - 'DOMAIN-SUFFIX,bucketeer.jp'
   - 'DOMAIN-SUFFIX,hayabusa.dev'
   - 'DOMAIN-SUFFIX,winticket.jp'
+  - 'DOMAIN-SUFFIX,abematv.co.jp'
   - 'DOMAIN-SUFFIX,amebaownd.com'
   - 'DOMAIN-SUFFIX,hayabusa.media'
   - 'DOMAIN-SUFFIX,amebaowndme.com'

@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (22 rules)
+  # DOMAIN-SUFFIX (23 rules)
   - 'DOMAIN-SUFFIX,csdn.com'
   - 'DOMAIN-SUFFIX,csdn.net'
   - 'DOMAIN-SUFFIX,csto.com'
@@ -13,6 +13,7 @@ payload:
   - 'DOMAIN-SUFFIX,datasea.cn'
   - 'DOMAIN-SUFFIX,gitbook.cn'
   - 'DOMAIN-SUFFIX,gitchat.cn'
+  - 'DOMAIN-SUFFIX,atomgit.com'
   - 'DOMAIN-SUFFIX,csdn.net.cn'
   - 'DOMAIN-SUFFIX,gitcode.com'
   - 'DOMAIN-SUFFIX,gitcode.net'

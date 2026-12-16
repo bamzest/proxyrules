@@ -3,8 +3,9 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (9 rules)
+# DOMAIN (11 rules)
 DOMAIN,login.live.com
+DOMAIN,lv.queniujq.cn
 DOMAIN,gog.salesmanago.com
 DOMAIN,logincdn.msauth.net
 DOMAIN,xz.pphimalayanrt.com
@@ -12,12 +13,15 @@ DOMAIN,eaasserts-a.akamaihd.net
 DOMAIN,originasserts.akamaized.net
 DOMAIN,store-images.s-microsoft.com
 DOMAIN,cloudsync-prod.s3.amazonaws.com
+DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
 
-# DOMAIN-SUFFIX (566 rules)
+# DOMAIN-SUFFIX (585 rules)
+DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,op.gg
 DOMAIN-SUFFIX,ea.com
 DOMAIN-SUFFIX,pvp.tv
+DOMAIN-SUFFIX,rsg.ms
 DOMAIN-SUFFIX,rsg.sc
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,uo.com
@@ -31,6 +35,7 @@ DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,xbox.co
 DOMAIN-SUFFIX,xbox.eu
 DOMAIN-SUFFIX,daoc.net
+DOMAIN-SUFFIX,doom.com
 DOMAIN-SUFFIX,pogo.com
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot.com
@@ -43,6 +48,7 @@ DOMAIN-SUFFIX,xbox.com
 DOMAIN-SUFFIX,xbox.org
 DOMAIN-SUFFIX,crysis.jp
 DOMAIN-SUFFIX,dota2.com
+DOMAIN-SUFFIX,forza.net
 DOMAIN-SUFFIX,garena.my
 DOMAIN-SUFFIX,garena.ph
 DOMAIN-SUFFIX,garena.sg
@@ -63,6 +69,7 @@ DOMAIN-SUFFIX,wiivc.net
 DOMAIN-SUFFIX,amiibo.com
 DOMAIN-SUFFIX,battle.net
 DOMAIN-SUFFIX,beth.games
+DOMAIN-SUFFIX,diablo.com
 DOMAIN-SUFFIX,dialga.com
 DOMAIN-SUFFIX,dicela.com
 DOMAIN-SUFFIX,dicela.net
@@ -89,6 +96,7 @@ DOMAIN-SUFFIX,yogify.com
 DOMAIN-SUFFIX,bioware.com
 DOMAIN-SUFFIX,blizzard.cn
 DOMAIN-SUFFIX,diablo3.com
+DOMAIN-SUFFIX,diablo4.com
 DOMAIN-SUFFIX,eac-cdn.com
 DOMAIN-SUFFIX,easports.jp
 DOMAIN-SUFFIX,eastore.com
@@ -137,6 +145,7 @@ DOMAIN-SUFFIX,blzstatic.cn
 DOMAIN-SUFFIX,bnet.163.com
 DOMAIN-SUFFIX,csgo.wmsj.cn
 DOMAIN-SUFFIX,dawngate.com
+DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,eaaccess.com
 DOMAIN-SUFFIX,eamobile.com
 DOMAIN-SUFFIX,eamythic.com
@@ -148,6 +157,7 @@ DOMAIN-SUFFIX,gamepass.com
 DOMAIN-SUFFIX,garena.co.id
 DOMAIN-SUFFIX,garena.co.th
 DOMAIN-SUFFIX,giratina.com
+DOMAIN-SUFFIX,gogalaxy.com
 DOMAIN-SUFFIX,lcsmerch.com
 DOMAIN-SUFFIX,lolespor.com
 DOMAIN-SUFFIX,mariokart.cn
@@ -203,6 +213,7 @@ DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,steam-api.com
 DOMAIN-SUFFIX,steamdeck.com
+DOMAIN-SUFFIX,steamos.cloud
 DOMAIN-SUFFIX,supremacy.com
 DOMAIN-SUFFIX,supremacy.net
 DOMAIN-SUFFIX,titanfall.com
@@ -292,6 +303,8 @@ DOMAIN-SUFFIX,capitalgames.com
 DOMAIN-SUFFIX,dungeonkeeper.cn
 DOMAIN-SUFFIX,ea-anz-press.com
 DOMAIN-SUFFIX,ea.tt.omtrdc.net
+DOMAIN-SUFFIX,elderscrolls.com
+DOMAIN-SUFFIX,gog-services.com
 DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,leaguesharp.info
 DOMAIN-SUFFIX,legendofzelda.cn
@@ -351,6 +364,7 @@ DOMAIN-SUFFIX,nintendoswitch.cn
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playwarcraft3.com
 DOMAIN-SUFFIX,rockstargames.com
+DOMAIN-SUFFIX,rockstarnorth.com
 DOMAIN-SUFFIX,sc2.nosdn.127.net
 DOMAIN-SUFFIX,seaofsolitude.com
 DOMAIN-SUFFIX,shadowcomplex.com
@@ -394,9 +408,11 @@ DOMAIN-SUFFIX,nintendoswitch.com
 DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,pokemonpicross.com
 DOMAIN-SUFFIX,pokemonsunmoon.com
+DOMAIN-SUFFIX,priconne-redive.jp
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,steam.cdn.webra.ru
 DOMAIN-SUFFIX,steamcommunity.com
+DOMAIN-SUFFIX,ubisoftconnect.com
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,battlefield1943.com
 DOMAIN-SUFFIX,diddykongracing.com
@@ -451,6 +467,7 @@ DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,diablo3.nosdn.127.net
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,leagueoflegends.co.kr
+DOMAIN-SUFFIX,minecraftservices.com
 DOMAIN-SUFFIX,needforspeedboost.com
 DOMAIN-SUFFIX,nintendoswitch.com.cn
 DOMAIN-SUFFIX,omotenashi.cygames.jp
@@ -473,14 +490,17 @@ DOMAIN-SUFFIX,dawngatechronicles.com
 DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
 DOMAIN-SUFFIX,fire-emblem-heroes.com
 DOMAIN-SUFFIX,firesidegatherings.com
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,heroes.nos.netease.com
 DOMAIN-SUFFIX,maddenchampionship.com
 DOMAIN-SUFFIX,mariosupersluggers.com
 DOMAIN-SUFFIX,masseffectarchives.com
+DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,needforspeedproven.com
 DOMAIN-SUFFIX,needforspeedtherun.com
 DOMAIN-SUFFIX,newsupermariobrosu.com
 DOMAIN-SUFFIX,playstationnetwork.com
+DOMAIN-SUFFIX,pokemon-unitepgame.com
 DOMAIN-SUFFIX,pokemonletsgoeevee.com
 DOMAIN-SUFFIX,pokemonswordshield.com
 DOMAIN-SUFFIX,renovacionxboxlive.com
@@ -537,6 +557,7 @@ DOMAIN-SUFFIX,steamvideo-a.akamaihd.net
 DOMAIN-SUFFIX,battlefieldbadcompany2.com
 DOMAIN-SUFFIX,blzddistkr1-a.akamaihd.net
 DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net
+DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,gateway-sy.catmjstudio.com
 DOMAIN-SUFFIX,leagueoflegendsscripts.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com

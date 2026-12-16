@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (256 rules)
+# DOMAIN-SUFFIX (264 rules)
 DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,35go.cn
 DOMAIN-SUFFIX,coh5.cn
@@ -16,6 +16,7 @@ DOMAIN-SUFFIX,3r5y.com
 DOMAIN-SUFFIX,9724.com
 DOMAIN-SUFFIX,beike.cn
 DOMAIN-SUFFIX,bk3r.com
+DOMAIN-SUFFIX,cbjq.com
 DOMAIN-SUFFIX,cmcm.com
 DOMAIN-SUFFIX,cmdev.cn
 DOMAIN-SUFFIX,conew.cn
@@ -59,6 +60,8 @@ DOMAIN-SUFFIX,hkd82.com
 DOMAIN-SUFFIX,iciba.com
 DOMAIN-SUFFIX,iciba.net
 DOMAIN-SUFFIX,j6n29.com
+DOMAIN-SUFFIX,keniu.com
+DOMAIN-SUFFIX,kimxz.com
 DOMAIN-SUFFIX,kingmb.cn
 DOMAIN-SUFFIX,kmail.com
 DOMAIN-SUFFIX,ksops.com
@@ -212,10 +215,13 @@ DOMAIN-SUFFIX,ksyungslb.com
 DOMAIN-SUFFIX,liebao.org.cn
 DOMAIN-SUFFIX,liebaopay.com
 DOMAIN-SUFFIX,q-supreme.com
+DOMAIN-SUFFIX,seasunwbl.com
 DOMAIN-SUFFIX,shoujikong.cn
 DOMAIN-SUFFIX,showshell.com
 DOMAIN-SUFFIX,skidstorm.com
 DOMAIN-SUFFIX,xindexuexi.cn
+DOMAIN-SUFFIX,zhhainiao.com
+DOMAIN-SUFFIX,cheetahfun.com
 DOMAIN-SUFFIX,cleanmaster.cn
 DOMAIN-SUFFIX,idaasksyun.com
 DOMAIN-SUFFIX,kscloudapi.com
@@ -223,9 +229,11 @@ DOMAIN-SUFFIX,ksyuncdnv6.com
 DOMAIN-SUFFIX,ksyungslb2.com
 DOMAIN-SUFFIX,myfiles.com.cn
 DOMAIN-SUFFIX,seasungame.com
+DOMAIN-SUFFIX,seasungames.cn
 DOMAIN-SUFFIX,wakaligong.com
 DOMAIN-SUFFIX,xindexuexi.com
 DOMAIN-SUFFIX,yingyongso.com
+DOMAIN-SUFFIX,yuanqidesk.com
 DOMAIN-SUFFIX,zhishifanli.cn
 DOMAIN-SUFFIX,znstartups.com
 DOMAIN-SUFFIX,firefallgame.cn

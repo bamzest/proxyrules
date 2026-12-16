@@ -20,7 +20,7 @@ DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
 DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,vod-thumb-uk-live.bbcfmt.hs.llnwd.net
 
-# DOMAIN-SUFFIX (15 rules)
+# DOMAIN-SUFFIX (17 rules)
 DOMAIN-SUFFIX,bbc
 DOMAIN-SUFFIX,bbc.co
 DOMAIN-SUFFIX,bbc.in
@@ -33,9 +33,11 @@ DOMAIN-SUFFIX,bidi.net.uk
 DOMAIN-SUFFIX,bbcchinese.com
 DOMAIN-SUFFIX,bbcmedia.co.uk
 DOMAIN-SUFFIX,bbcpersian.com
+DOMAIN-SUFFIX,bbc.mp-pxcdn.com
 DOMAIN-SUFFIX,bbcverticals.com
 DOMAIN-SUFFIX,bbcfmt.s.llnwi.net
 DOMAIN-SUFFIX,bbcfmt.hs.llnwd.net
+DOMAIN-SUFFIX,bbc-reporting-api.app
 
 # DOMAIN-KEYWORD (2 rules)
 DOMAIN-KEYWORD,bbcfmt

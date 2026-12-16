@@ -3,9 +3,10 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (86 rules)
+# DOMAIN-SUFFIX (92 rules)
 DOMAIN-SUFFIX,yfd.xyz
 DOMAIN-SUFFIX,52ml.net
+DOMAIN-SUFFIX,fenbi.com
 DOMAIN-SUFFIX,ze-mp.com
 DOMAIN-SUFFIX,ze-wx.com
 DOMAIN-SUFFIX,zm-mp.com
@@ -15,7 +16,10 @@ DOMAIN-SUFFIX,bme-wx.com
 DOMAIN-SUFFIX,bmm-mp.com
 DOMAIN-SUFFIX,bmm-wx.com
 DOMAIN-SUFFIX,fdzzjs.com
+DOMAIN-SUFFIX,fenbike.cn
 DOMAIN-SUFFIX,yfdurl.com
+DOMAIN-SUFFIX,fbstatic.cn
+DOMAIN-SUFFIX,fenbike.com
 DOMAIN-SUFFIX,ybc1024.com
 DOMAIN-SUFFIX,ybccode.com
 DOMAIN-SUFFIX,yfdurl0.com
@@ -70,6 +74,7 @@ DOMAIN-SUFFIX,oatenglish.com
 DOMAIN-SUFFIX,zhenguanyu.com
 DOMAIN-SUFFIX,banmasusuan.com
 DOMAIN-SUFFIX,banmayingyu.com
+DOMAIN-SUFFIX,fenbilantian.cn
 DOMAIN-SUFFIX,nanguakexue.biz
 DOMAIN-SUFFIX,nanguakexue.com
 DOMAIN-SUFFIX,ze-assemble.com
@@ -77,6 +82,7 @@ DOMAIN-SUFFIX,zm-assemble.com
 DOMAIN-SUFFIX,banmadayuwen.com
 DOMAIN-SUFFIX,bme-assemble.com
 DOMAIN-SUFFIX,bmm-assemble.com
+DOMAIN-SUFFIX,fenbilantian.com
 DOMAIN-SUFFIX,top100school.com
 DOMAIN-SUFFIX,yanmaiyingyu.com
 DOMAIN-SUFFIX,ze-introduce.com

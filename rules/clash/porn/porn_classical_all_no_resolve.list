@@ -3,7 +3,10 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (4918 rules)
+# DOMAIN (1 rules)
+DOMAIN,widgets.stripst.com
+
+# DOMAIN-SUFFIX (4970 rules)
 DOMAIN-SUFFIX,porn
 DOMAIN-SUFFIX,adult
 DOMAIN-SUFFIX,2ch.hk
@@ -350,6 +353,7 @@ DOMAIN-SUFFIX,cambb.xxx
 DOMAIN-SUFFIX,cambro.tv
 DOMAIN-SUFFIX,camcam.cc
 DOMAIN-SUFFIX,ccav69.me
+DOMAIN-SUFFIX,cdnuc.vip
 DOMAIN-SUFFIX,cfake.com
 DOMAIN-SUFFIX,chla3.com
 DOMAIN-SUFFIX,chobit.cc
@@ -446,6 +450,7 @@ DOMAIN-SUFFIX,javsex.to
 DOMAIN-SUFFIX,javsin.tv
 DOMAIN-SUFFIX,jdavsp.pw
 DOMAIN-SUFFIX,jgg18.xyz
+DOMAIN-SUFFIX,jm365.xyz
 DOMAIN-SUFFIX,jpg4.info
 DOMAIN-SUFFIX,kaob3.xyz
 DOMAIN-SUFFIX,kimchi.tv
@@ -702,6 +707,7 @@ DOMAIN-SUFFIX,buzzav.com
 DOMAIN-SUFFIX,cableav.tv
 DOMAIN-SUFFIX,camfox.com
 DOMAIN-SUFFIX,cc18tv.com
+DOMAIN-SUFFIX,cdnmhws.cc
 DOMAIN-SUFFIX,cenkei.com
 DOMAIN-SUFFIX,cerdas.com
 DOMAIN-SUFFIX,chedteb.eu
@@ -816,6 +822,7 @@ DOMAIN-SUFFIX,javwide.tv
 DOMAIN-SUFFIX,javzoo.com
 DOMAIN-SUFFIX,jilhub.com
 DOMAIN-SUFFIX,jizzle.com
+DOMAIN-SUFFIX,jm365.work
 DOMAIN-SUFFIX,jmcomic.me
 DOMAIN-SUFFIX,johren.net
 DOMAIN-SUFFIX,joyclub.de
@@ -876,6 +883,7 @@ DOMAIN-SUFFIX,myavok.com
 DOMAIN-SUFFIX,mycams.com
 DOMAIN-SUFFIX,mylust.com
 DOMAIN-SUFFIX,myporno.cz
+DOMAIN-SUFFIX,netxh.blog
 DOMAIN-SUFFIX,nhentai.io
 DOMAIN-SUFFIX,nhentai.to
 DOMAIN-SUFFIX,nijie.info
@@ -1029,6 +1037,7 @@ DOMAIN-SUFFIX,xacmbq.xyz
 DOMAIN-SUFFIX,xbooru.com
 DOMAIN-SUFFIX,xcg123.com
 DOMAIN-SUFFIX,xchina.fun
+DOMAIN-SUFFIX,xhapp.live
 DOMAIN-SUFFIX,xinfhw.com
 DOMAIN-SUFFIX,xiuren.org
 DOMAIN-SUFFIX,xmalay.com
@@ -1070,6 +1079,7 @@ DOMAIN-SUFFIX,zzycdz.com
 DOMAIN-SUFFIX,0plkijj.vip
 DOMAIN-SUFFIX,110xnxx.com
 DOMAIN-SUFFIX,17mimei.com
+DOMAIN-SUFFIX,18comic.ink
 DOMAIN-SUFFIX,18comic.org
 DOMAIN-SUFFIX,18comic.vip
 DOMAIN-SUFFIX,18exgfs.com
@@ -1215,6 +1225,8 @@ DOMAIN-SUFFIX,flexsig.com
 DOMAIN-SUFFIX,flipfap.com
 DOMAIN-SUFFIX,foxtube.com
 DOMAIN-SUFFIX,free-avx.jp
+DOMAIN-SUFFIX,freexh.blog
+DOMAIN-SUFFIX,freexh.live
 DOMAIN-SUFFIX,freexxx.win
 DOMAIN-SUFFIX,fritchy.com
 DOMAIN-SUFFIX,fulanax.com
@@ -1326,6 +1338,7 @@ DOMAIN-SUFFIX,jjaaxyz.com
 DOMAIN-SUFFIX,jjdong7.com
 DOMAIN-SUFFIX,jjgirls.com
 DOMAIN-SUFFIX,jkforum.net
+DOMAIN-SUFFIX,jmcomic.ltd
 DOMAIN-SUFFIX,jmcomic.moe
 DOMAIN-SUFFIX,jmcomic1.me
 DOMAIN-SUFFIX,joiasmr.com
@@ -1553,6 +1566,8 @@ DOMAIN-SUFFIX,xfreehd.com
 DOMAIN-SUFFIX,xgaytube.tv
 DOMAIN-SUFFIX,xgroovy.com
 DOMAIN-SUFFIX,xh-porn.com
+DOMAIN-SUFFIX,xhnews.live
+DOMAIN-SUFFIX,xhreal5.com
 DOMAIN-SUFFIX,xkorean.cam
 DOMAIN-SUFFIX,xlgirls.com
 DOMAIN-SUFFIX,xnalgas.com
@@ -1863,6 +1878,8 @@ DOMAIN-SUFFIX,jiuse904.com
 DOMAIN-SUFFIX,jiuse905.com
 DOMAIN-SUFFIX,jiyou520.com
 DOMAIN-SUFFIX,jizzboom.com
+DOMAIN-SUFFIX,jm-comic2.cc
+DOMAIN-SUFFIX,jm18c-bbm.cc
 DOMAIN-SUFFIX,jmcomic.mobi
 DOMAIN-SUFFIX,jmcomic2.moe
 DOMAIN-SUFFIX,johren.games
@@ -2278,6 +2295,7 @@ DOMAIN-SUFFIX,camonster.com
 DOMAIN-SUFFIX,camrabbit.com
 DOMAIN-SUFFIX,camstreams.tv
 DOMAIN-SUFFIX,cartoon18.com
+DOMAIN-SUFFIX,cdnmhwscc.vip
 DOMAIN-SUFFIX,celebforum.co
 DOMAIN-SUFFIX,ceskeporno.cz
 DOMAIN-SUFFIX,cherrypai.com
@@ -2433,6 +2451,13 @@ DOMAIN-SUFFIX,javtorrent.me
 DOMAIN-SUFFIX,javtorrent.tk
 DOMAIN-SUFFIX,jdbstatic.com
 DOMAIN-SUFFIX,jerk-porn.com
+DOMAIN-SUFFIX,jm18c-bbm.net
+DOMAIN-SUFFIX,jm18c-uoi.net
+DOMAIN-SUFFIX,jmapinode.biz
+DOMAIN-SUFFIX,jmapinode.vip
+DOMAIN-SUFFIX,jmapinode.xyz
+DOMAIN-SUFFIX,jmcomic.group
+DOMAIN-SUFFIX,jmcomic.rocks
 DOMAIN-SUFFIX,jmcomic1.city
 DOMAIN-SUFFIX,jmcomic1.mobi
 DOMAIN-SUFFIX,jokerlu1.info
@@ -2674,6 +2699,9 @@ DOMAIN-SUFFIX,xanimeporn.tv
 DOMAIN-SUFFIX,xbeegtube.com
 DOMAIN-SUFFIX,xgirls.webcam
 DOMAIN-SUFFIX,xhamster.desi
+DOMAIN-SUFFIX,xhamster2.com
+DOMAIN-SUFFIX,xhamster3.com
+DOMAIN-SUFFIX,xhpingcdn.com
 DOMAIN-SUFFIX,xiaogirls.com
 DOMAIN-SUFFIX,xiaoyaoge.xyz
 DOMAIN-SUFFIX,xn--urs05q.jp
@@ -2721,6 +2749,7 @@ DOMAIN-SUFFIX,zoosexnet.com
 DOMAIN-SUFFIX,zzcartoon.com
 DOMAIN-SUFFIX,188channel.com
 DOMAIN-SUFFIX,18av.mm-cg.com
+DOMAIN-SUFFIX,18comic-god.cc
 DOMAIN-SUFFIX,18eighteen.com
 DOMAIN-SUFFIX,1classtube.com
 DOMAIN-SUFFIX,1watchmygf.com
@@ -2757,6 +2786,7 @@ DOMAIN-SUFFIX,ashemaletv.com
 DOMAIN-SUFFIX,asiancamly.com
 DOMAIN-SUFFIX,asianporn.rest
 DOMAIN-SUFFIX,asianporn.sexy
+DOMAIN-SUFFIX,asjmapihost.cc
 DOMAIN-SUFFIX,av-channel.com
 DOMAIN-SUFFIX,axbdoll.com.tw
 DOMAIN-SUFFIX,babesource.com
@@ -2931,6 +2961,15 @@ DOMAIN-SUFFIX,javscatsex.com
 DOMAIN-SUFFIX,javscreens.com
 DOMAIN-SUFFIX,jizzbunker.com
 DOMAIN-SUFFIX,jizzonline.com
+DOMAIN-SUFFIX,jmapinode1.top
+DOMAIN-SUFFIX,jmapinode2.top
+DOMAIN-SUFFIX,jmapinode3.top
+DOMAIN-SUFFIX,jmapiproxy1.cc
+DOMAIN-SUFFIX,jmapiproxy2.cc
+DOMAIN-SUFFIX,jmapiproxy3.cc
+DOMAIN-SUFFIX,jmapiproxy4.cc
+DOMAIN-SUFFIX,jmcomic-fb.vip
+DOMAIN-SUFFIX,jmcomic1.rocks
 DOMAIN-SUFFIX,joanabliss.com
 DOMAIN-SUFFIX,joyourself.com
 DOMAIN-SUFFIX,juicytwink.com
@@ -3167,6 +3206,8 @@ DOMAIN-SUFFIX,www8.javhub.me
 DOMAIN-SUFFIX,wwwpornhub.pro
 DOMAIN-SUFFIX,x-artvideo.net
 DOMAIN-SUFFIX,xanimeporn.com
+DOMAIN-SUFFIX,xhamster18.com
+DOMAIN-SUFFIX,xhamster19.com
 DOMAIN-SUFFIX,xinmeitulu.com
 DOMAIN-SUFFIX,xl-gaytube.com
 DOMAIN-SUFFIX,xnxx-teens.com
@@ -3207,6 +3248,7 @@ DOMAIN-SUFFIX,zoosexfarm.com
 DOMAIN-SUFFIX,zooyouporn.com
 DOMAIN-SUFFIX,141hongkong.com
 DOMAIN-SUFFIX,18-teen-xxx.com
+DOMAIN-SUFFIX,18comic-god.xyz
 DOMAIN-SUFFIX,18comic.company
 DOMAIN-SUFFIX,18porncomic.com
 DOMAIN-SUFFIX,30plusgirls.com
@@ -3376,6 +3418,11 @@ DOMAIN-SUFFIX,javhdonline.com
 DOMAIN-SUFFIX,javplatform.com
 DOMAIN-SUFFIX,javscatting.com
 DOMAIN-SUFFIX,javspanking.com
+DOMAIN-SUFFIX,jmapibranch1.cc
+DOMAIN-SUFFIX,jmapibranch2.cc
+DOMAIN-SUFFIX,jmapibranch3.cc
+DOMAIN-SUFFIX,jmcomic-zzz.one
+DOMAIN-SUFFIX,jmcomic-zzz.org
 DOMAIN-SUFFIX,jodic-forum.org
 DOMAIN-SUFFIX,johnpersons.com
 DOMAIN-SUFFIX,julesjordan.com
@@ -3572,6 +3619,7 @@ DOMAIN-SUFFIX,wetandpuffy.com
 DOMAIN-SUFFIX,wildcamporn.com
 DOMAIN-SUFFIX,wowpornlist.xyz
 DOMAIN-SUFFIX,xfuckonline.com
+DOMAIN-SUFFIX,xhamster18.desi
 DOMAIN-SUFFIX,xkeezmovies.com
 DOMAIN-SUFFIX,xnxxarabsex.com
 DOMAIN-SUFFIX,xnxxhamster.net
@@ -3603,6 +3651,7 @@ DOMAIN-SUFFIX,zoozhamster.com
 DOMAIN-SUFFIX,0cgdklr5sfwj.com
 DOMAIN-SUFFIX,101boyvideos.com
 DOMAIN-SUFFIX,18-teen-porn.com
+DOMAIN-SUFFIX,18comic-god.club
 DOMAIN-SUFFIX,18schoolgirlz.me
 DOMAIN-SUFFIX,3dadultgames.net
 DOMAIN-SUFFIX,3danimeworld.com
@@ -3670,6 +3719,7 @@ DOMAIN-SUFFIX,cartoonporno.xxx
 DOMAIN-SUFFIX,cartoonscity.com
 DOMAIN-SUFFIX,cartoonville.net
 DOMAIN-SUFFIX,catalinacruz.com
+DOMAIN-SUFFIX,cdnxxx-proxy.xyz
 DOMAIN-SUFFIX,celebritygay.com
 DOMAIN-SUFFIX,charmescorts.com
 DOMAIN-SUFFIX,chengjuanseo.com
@@ -4009,6 +4059,7 @@ DOMAIN-SUFFIX,bustyoldsluts.com
 DOMAIN-SUFFIX,camgirlvideos.org
 DOMAIN-SUFFIX,candypleasure.com
 DOMAIN-SUFFIX,cashvideotube.com
+DOMAIN-SUFFIX,cdnblackmyth.club
 DOMAIN-SUFFIX,cervical-exam.com
 DOMAIN-SUFFIX,cgkate.jinvod.com
 DOMAIN-SUFFIX,citytourgirls.com
@@ -4092,6 +4143,9 @@ DOMAIN-SUFFIX,instantfapgay.com
 DOMAIN-SUFFIX,japanxxxfilms.com
 DOMAIN-SUFFIX,jav-subtitles.com
 DOMAIN-SUFFIX,jessicaturner.com
+DOMAIN-SUFFIX,jmapinodeudzn.net
+DOMAIN-SUFFIX,jmapinodeudzn.xyz
+DOMAIN-SUFFIX,jmapiproxyxxx.vip
 DOMAIN-SUFFIX,justindianporn.me
 DOMAIN-SUFFIX,kairakudoujin.net
 DOMAIN-SUFFIX,lanasbigboobs.com
@@ -4525,6 +4579,7 @@ DOMAIN-SUFFIX,indiangirlsclub.com
 DOMAIN-SUFFIX,indianporngirls.com
 DOMAIN-SUFFIX,indianpornvideo.org
 DOMAIN-SUFFIX,jerkofftocelebs.com
+DOMAIN-SUFFIX,jmapiproxy1.monster
 DOMAIN-SUFFIX,khotruyentranhx.com
 DOMAIN-SUFFIX,ladyboypornonly.com
 DOMAIN-SUFFIX,livejasminbabes.net

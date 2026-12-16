@@ -3,13 +3,15 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (33 rules)
+# DOMAIN-SUFFIX (46 rules)
+DOMAIN-SUFFIX,samsung
 DOMAIN-SUFFIX,yogiio.cn
 DOMAIN-SUFFIX,bixbyai.cn
 DOMAIN-SUFFIX,mdc-dev.cn
 DOMAIN-SUFFIX,mdc-prd.cn
 DOMAIN-SUFFIX,mdc-stg.cn
 DOMAIN-SUFFIX,stadmin.cn
+DOMAIN-SUFFIX,xn--cg4bki
 DOMAIN-SUFFIX,knoxemm.com
 DOMAIN-SUFFIX,samsung.com
 DOMAIN-SUFFIX,srcgsre.com
@@ -19,9 +21,13 @@ DOMAIN-SUFFIX,cspserver.cn
 DOMAIN-SUFFIX,sreminder.cn
 DOMAIN-SUFFIX,anrdoezrs.net
 DOMAIN-SUFFIX,galaxyclub.cn
+DOMAIN-SUFFIX,ospserver.net
 DOMAIN-SUFFIX,samsungdm.com
+DOMAIN-SUFFIX,samsungrs.com
 DOMAIN-SUFFIX,secb2b.com.cn
 DOMAIN-SUFFIX,aibixby.com.cn
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsungosp.com
 DOMAIN-SUFFIX,samsungqbe.com
 DOMAIN-SUFFIX,srcbeijing.com
 DOMAIN-SUFFIX,bixbyllm.com.cn
@@ -29,13 +35,20 @@ DOMAIN-SUFFIX,cloudpifarms.cn
 DOMAIN-SUFFIX,coapciserver.cn
 DOMAIN-SUFFIX,galaxymobile.jp
 DOMAIN-SUFFIX,samsungapps.com
+DOMAIN-SUFFIX,samsungiots.com
 DOMAIN-SUFFIX,samsungknox.com
+DOMAIN-SUFFIX,smartthings.com
 DOMAIN-SUFFIX,samsungcloud.com
 DOMAIN-SUFFIX,game-platform.net
+DOMAIN-SUFFIX,samsunghealth.com
 DOMAIN-SUFFIX,smartthingstlm.cn
 DOMAIN-SUFFIX,bixbydevelopers.cn
 DOMAIN-SUFFIX,galaxyappstore.com
+DOMAIN-SUFFIX,samsungcloudcn.com
+DOMAIN-SUFFIX,samsungconsent.com
 DOMAIN-SUFFIX,samsungeshop.com.cn
+DOMAIN-SUFFIX,samsunghealthcn.com
+DOMAIN-SUFFIX,samsungiotcloud.com
 DOMAIN-SUFFIX,samsunggalaxyfriends.com
 
 # DOMAIN-KEYWORD (1 rules)

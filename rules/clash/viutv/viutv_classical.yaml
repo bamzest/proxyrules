@@ -5,6 +5,9 @@
 # Rules are optimized and sorted for best performance
 payload:
 
+  # DOMAIN-REGEX (1 rules)
+  - 'DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$'
+
   # PROCESS-NAME (3 rules)
   - 'PROCESS-NAME,com.viu.pad'
   - 'PROCESS-NAME,com.viu.phone'

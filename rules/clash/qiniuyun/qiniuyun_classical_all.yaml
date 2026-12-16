@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (53 rules)
+  # DOMAIN-SUFFIX (54 rules)
   - 'DOMAIN-SUFFIX,qbox.me'
   - 'DOMAIN-SUFFIX,atlab.ai'
   - 'DOMAIN-SUFFIX,qbox.net'
@@ -55,6 +55,7 @@ payload:
   - 'DOMAIN-SUFFIX,qnlinking.com'
   - 'DOMAIN-SUFFIX,fusionappl.com'
   - 'DOMAIN-SUFFIX,qiniucloud.net'
+  - 'DOMAIN-SUFFIX,staticfile.net'
   - 'DOMAIN-SUFFIX,staticfile.org'
   - 'DOMAIN-SUFFIX,qiniu-solutions.com'
   - 'DOMAIN-SUFFIX,qiniu-enterprise.com'

@@ -3,17 +3,25 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (14 rules)
+# DOMAIN-SUFFIX (22 rules)
 DOMAIN-SUFFIX,dcocsp.cn
+DOMAIN-SUFFIX,symcb.com
 DOMAIN-SUFFIX,thawte.de
 DOMAIN-SUFFIX,thawte.fr
 DOMAIN-SUFFIX,thawte.com
 DOMAIN-SUFFIX,digicert.cn
+DOMAIN-SUFFIX,digicert.eu
 DOMAIN-SUFFIX,freessl.com
 DOMAIN-SUFFIX,digicert.com
 DOMAIN-SUFFIX,geotrust.com
+DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,rapidssl.com
+DOMAIN-SUFFIX,digicert.co.jp
 DOMAIN-SUFFIX,digicert-cn.com
+DOMAIN-SUFFIX,ws.symantec.com
+DOMAIN-SUFFIX,cybertrust.co.jp
+DOMAIN-SUFFIX,cybertrust.ne.jp
+DOMAIN-SUFFIX,pki.symantec.com
 DOMAIN-SUFFIX,public-trust.com
 DOMAIN-SUFFIX,quovadisglobal.com
 DOMAIN-SUFFIX,digicert-validation.com

@@ -4,10 +4,12 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (8 rules)
+  # DOMAIN-SUFFIX (10 rules)
   - 'DOMAIN-SUFFIX,sao.cn'
   - 'DOMAIN-SUFFIX,biji.com'
+  - 'DOMAIN-SUFFIX,dedao.cn'
   - 'DOMAIN-SUFFIX,mogoo.com'
+  - 'DOMAIN-SUFFIX,umiwi.com'
   - 'DOMAIN-SUFFIX,ddmogo.com'
   - 'DOMAIN-SUFFIX,igetget.cn'
   - 'DOMAIN-SUFFIX,igetget.com'

@@ -3,7 +3,8 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (678 rules)
+# DOMAIN-SUFFIX (688 rules)
+DOMAIN-SUFFIX,ac.fun
 DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,ap4r.com
@@ -13,6 +14,7 @@ DOMAIN-SUFFIX,kwai.com
 DOMAIN-SUFFIX,kwai.net
 DOMAIN-SUFFIX,kwai.xyz
 DOMAIN-SUFFIX,acfun.com
+DOMAIN-SUFFIX,acfun.net
 DOMAIN-SUFFIX,catus.xyz
 DOMAIN-SUFFIX,etoote.cn
 DOMAIN-SUFFIX,kspkg.com
@@ -20,6 +22,7 @@ DOMAIN-SUFFIX,kwaiad.cn
 DOMAIN-SUFFIX,kwaitv.cn
 DOMAIN-SUFFIX,kwaizt.cn
 DOMAIN-SUFFIX,rawpic.cn
+DOMAIN-SUFFIX,viviv.com
 DOMAIN-SUFFIX,yxixy.com
 DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,diyiyt.com
@@ -38,11 +41,13 @@ DOMAIN-SUFFIX,kwaizt.com
 DOMAIN-SUFFIX,kwimgs.com
 DOMAIN-SUFFIX,oskwai.com
 DOMAIN-SUFFIX,oskwai.net
+DOMAIN-SUFFIX,qingque.cn
 DOMAIN-SUFFIX,shuimoo.cn
 DOMAIN-SUFFIX,ssrcdn.com
 DOMAIN-SUFFIX,ssscdn.com
 DOMAIN-SUFFIX,woaiyt.com
 DOMAIN-SUFFIX,wodeyt.com
+DOMAIN-SUFFIX,wskwai.com
 DOMAIN-SUFFIX,yximgs.com
 DOMAIN-SUFFIX,adukwai.com
 DOMAIN-SUFFIX,aievsge.com
@@ -54,6 +59,7 @@ DOMAIN-SUFFIX,ceawgez.com
 DOMAIN-SUFFIX,cswqvzh.com
 DOMAIN-SUFFIX,cvpyqih.com
 DOMAIN-SUFFIX,dianmiao.cn
+DOMAIN-SUFFIX,ecukwai.com
 DOMAIN-SUFFIX,egpctiz.com
 DOMAIN-SUFFIX,egqkxzd.com
 DOMAIN-SUFFIX,ercoabv.com
@@ -85,6 +91,7 @@ DOMAIN-SUFFIX,kwaishou.cn
 DOMAIN-SUFFIX,kwaitalk.cn
 DOMAIN-SUFFIX,kwaiying.cn
 DOMAIN-SUFFIX,mezamca.com
+DOMAIN-SUFFIX,mojidoc.com
 DOMAIN-SUFFIX,mtgmcim.com
 DOMAIN-SUFFIX,mytqwpe.com
 DOMAIN-SUFFIX,ogsoyxg.com
@@ -112,6 +119,7 @@ DOMAIN-SUFFIX,vkrtzzc.com
 DOMAIN-SUFFIX,waxsivk.com
 DOMAIN-SUFFIX,wqszwhf.com
 DOMAIN-SUFFIX,wseqtza.com
+DOMAIN-SUFFIX,wsukwai.com
 DOMAIN-SUFFIX,wvmrczc.com
 DOMAIN-SUFFIX,xkaczxv.com
 DOMAIN-SUFFIX,xogekfb.com
@@ -208,6 +216,7 @@ DOMAIN-SUFFIX,kwaiadapp.cn
 DOMAIN-SUFFIX,kwaicdnx.com
 DOMAIN-SUFFIX,kwailala.com
 DOMAIN-SUFFIX,kwailine.com
+DOMAIN-SUFFIX,kwaishop.com
 DOMAIN-SUFFIX,kwaitalk.com
 DOMAIN-SUFFIX,kwaiying.com
 DOMAIN-SUFFIX,kwxpobrw.com
@@ -598,6 +607,7 @@ DOMAIN-SUFFIX,kuaishouapps.com
 DOMAIN-SUFFIX,kuaizhaogong.com
 DOMAIN-SUFFIX,kv6om4zs5i47.com
 DOMAIN-SUFFIX,kwaibusiness.com
+DOMAIN-SUFFIX,kwaixiaodian.com
 DOMAIN-SUFFIX,kxstykrgx8z3.com
 DOMAIN-SUFFIX,m9c7ayme59tp.com
 DOMAIN-SUFFIX,mok8uptsmk19.com

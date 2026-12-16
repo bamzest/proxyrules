@@ -4,11 +4,13 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (111 rules)
+  # DOMAIN-SUFFIX (117 rules)
+  - 'DOMAIN-SUFFIX,wink.cn'
   - 'DOMAIN-SUFFIX,bee3d.cn'
   - 'DOMAIN-SUFFIX,meipu.cn'
   - 'DOMAIN-SUFFIX,meiui.cn'
   - 'DOMAIN-SUFFIX,o2cam.cn'
+  - 'DOMAIN-SUFFIX,whee.com'
   - 'DOMAIN-SUFFIX,52hxw.com'
   - 'DOMAIN-SUFFIX,bee3d.com'
   - 'DOMAIN-SUFFIX,meiba.com'
@@ -16,6 +18,7 @@ payload:
   - 'DOMAIN-SUFFIX,meitu.net'
   - 'DOMAIN-SUFFIX,meiyin.cn'
   - 'DOMAIN-SUFFIX,xmmtu.com'
+  - 'DOMAIN-SUFFIX,kaipai.com'
   - 'DOMAIN-SUFFIX,meipai.com'
   - 'DOMAIN-SUFFIX,meitie.com'
   - 'DOMAIN-SUFFIX,meiyan.com'
@@ -36,7 +39,9 @@ payload:
   - 'DOMAIN-SUFFIX,meituyun.cn'
   - 'DOMAIN-SUFFIX,meixinl.com'
   - 'DOMAIN-SUFFIX,mtfamily.cn'
+  - 'DOMAIN-SUFFIX,roboneo.com'
   - 'DOMAIN-SUFFIX,weituya.com'
+  - 'DOMAIN-SUFFIX,designkit.cn'
   - 'DOMAIN-SUFFIX,dl-meitu.com'
   - 'DOMAIN-SUFFIX,meikeclub.cn'
   - 'DOMAIN-SUFFIX,meipuapp.com'
@@ -56,6 +61,7 @@ payload:
   - 'DOMAIN-SUFFIX,partynow.com'
   - 'DOMAIN-SUFFIX,pixocial.com'
   - 'DOMAIN-SUFFIX,weicogif.com'
+  - 'DOMAIN-SUFFIX,zcool.com.cn'
   - 'DOMAIN-SUFFIX,airvidapp.com'
   - 'DOMAIN-SUFFIX,appairvid.com'
   - 'DOMAIN-SUFFIX,meilaoshi.com'

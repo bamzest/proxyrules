@@ -17,6 +17,7 @@ rubygems.pkg.github.com
 timestamp.githubapp.com
 npm-proxy.pkg.github.com
 containers.pkg.github.com
+github-api.arkoselabs.com
 docker-proxy.pkg.github.com
 npm-beta-proxy.pkg.github.com
 objects.githubusercontent.com
@@ -233,10 +234,13 @@ hosted-compute-request-orchestrator-prod-eus-01.githubapp.com
 hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
 hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
 hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
++.gh.io
 +.git.io
 +.atom.io
 +.ghcr.io
++.ghe.com
 +.repo.new
++.github.ai
 +.github.io
 +.npmjs.com
 +.npmjs.org
@@ -247,6 +251,7 @@ hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
 +.github.blog
 +.windows.net
 +.azureedge.net
++.github.career
 +.githubapp.com
 +.microsoft.com
 +.myoctocat.com
@@ -256,6 +261,7 @@ hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
 +.dependabot.com
 +.githubnext.com
 +.pkg.github.com
++.octocaptcha.com
 +.core.windows.net
 +.github.community
 +.githubassets.com
@@ -264,6 +270,7 @@ hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
 +.visualstudio.com
 +.githubcopilot.com
 +.githubpreview.dev
++.githubsupport.com
 +.thegithubshop.com
 +.githubuniverse.com
 +.vscode-webview.net

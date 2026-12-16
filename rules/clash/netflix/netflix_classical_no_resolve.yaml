@@ -11,6 +11,12 @@ payload:
   - 'DOMAIN-KEYWORD,dualstack.ichnaea-web-'
   - 'DOMAIN-KEYWORD,apiproxy-device-prod-nlb-'
 
+  # DOMAIN-REGEX (4 rules)
+  - 'DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$'
+  - 'DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$'
+
   # IP-CIDR (1386 rules)
   - 'IP-CIDR,13.113.244.25/32,no-resolve'
   - 'IP-CIDR,18.246.224.18/32,no-resolve'

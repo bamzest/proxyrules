@@ -3,22 +3,36 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (18 rules)
+# DOMAIN-SUFFIX (32 rules)
 DOMAIN-SUFFIX,o50.jp
 DOMAIN-SUFFIX,r10.to
 DOMAIN-SUFFIX,r10s.jp
 DOMAIN-SUFFIX,r10s.com
+DOMAIN-SUFFIX,viber.me
+DOMAIN-SUFFIX,bfads.net
+DOMAIN-SUFFIX,ebates.ca
+DOMAIN-SUFFIX,ebates.kr
+DOMAIN-SUFFIX,ecbsn.com
 DOMAIN-SUFFIX,rclon.com
+DOMAIN-SUFFIX,vbcdn.com
+DOMAIN-SUFFIX,vbcdn.net
 DOMAIN-SUFFIX,viber.com
 DOMAIN-SUFFIX,ebates.com
 DOMAIN-SUFFIX,rakuten.ca
+DOMAIN-SUFFIX,rakuten.tv
 DOMAIN-SUFFIX,rakuten.tw
 DOMAIN-SUFFIX,rebates.jp
+DOMAIN-SUFFIX,rrcbsn.com
 DOMAIN-SUFFIX,rakuten.com
 DOMAIN-SUFFIX,viber.co.jp
+DOMAIN-SUFFIX,fatwallet.com
 DOMAIN-SUFFIX,rakuten.co.jp
 DOMAIN-SUFFIX,rakuten.ne.jp
 DOMAIN-SUFFIX,infoseek.co.jp
 DOMAIN-SUFFIX,rakuten.com.tw
 DOMAIN-SUFFIX,showtime.co.jp
+DOMAIN-SUFFIX,buyservices.com
+DOMAIN-SUFFIX,ebatescanada.com
 DOMAIN-SUFFIX,rakuten-static.com
+DOMAIN-SUFFIX,rakutengiftcards.ca
+DOMAIN-SUFFIX,rakutenadvertising.com

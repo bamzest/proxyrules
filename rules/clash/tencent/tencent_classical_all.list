@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (2511 rules)
+# DOMAIN-SUFFIX (2563 rules)
 DOMAIN-SUFFIX,in.th
 DOMAIN-SUFFIX,xs.cn
 DOMAIN-SUFFIX,m1.run
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,9uma.cn
 DOMAIN-SUFFIX,cnb.run
 DOMAIN-SUFFIX,dns.pub
 DOMAIN-SUFFIX,doh.pub
+DOMAIN-SUFFIX,dot.pub
 DOMAIN-SUFFIX,g0wx.cn
 DOMAIN-SUFFIX,gtm.pub
 DOMAIN-SUFFIX,imqq.cn
@@ -338,6 +339,7 @@ DOMAIN-SUFFIX,vurl.tech
 DOMAIN-SUFFIX,vurl3.vip
 DOMAIN-SUFFIX,wechat.me
 DOMAIN-SUFFIX,weknow.io
+DOMAIN-SUFFIX,wesure.cn
 DOMAIN-SUFFIX,wetest.cn
 DOMAIN-SUFFIX,wgimg.com
 DOMAIN-SUFFIX,wisefx.cn
@@ -352,7 +354,9 @@ DOMAIN-SUFFIX,17look.com
 DOMAIN-SUFFIX,17roco.com
 DOMAIN-SUFFIX,31i9ti.com
 DOMAIN-SUFFIX,6tktrd.com
+DOMAIN-SUFFIX,97ting.com
 DOMAIN-SUFFIX,addpcn.com
+DOMAIN-SUFFIX,aireads.cn
 DOMAIN-SUFFIX,aka700.com
 DOMAIN-SUFFIX,aka700.net
 DOMAIN-SUFFIX,anxin.link
@@ -380,6 +384,7 @@ DOMAIN-SUFFIX,dbmeta.net
 DOMAIN-SUFFIX,discuz.com
 DOMAIN-SUFFIX,discuz.net
 DOMAIN-SUFFIX,discuz.org
+DOMAIN-SUFFIX,dishu3.com
 DOMAIN-SUFFIX,dnsoe1.com
 DOMAIN-SUFFIX,dnsoe2.com
 DOMAIN-SUFFIX,dnsoe3.com
@@ -476,6 +481,7 @@ DOMAIN-SUFFIX,s-tech.com
 DOMAIN-SUFFIX,safejmp.cn
 DOMAIN-SUFFIX,scescdn.cn
 DOMAIN-SUFFIX,sdaswq.com
+DOMAIN-SUFFIX,sgtmos.com
 DOMAIN-SUFFIX,shuame.com
 DOMAIN-SUFFIX,sixjoy.com
 DOMAIN-SUFFIX,srccdn.com
@@ -622,6 +628,7 @@ DOMAIN-SUFFIX,bkclouds.cc
 DOMAIN-SUFFIX,cdntips.com
 DOMAIN-SUFFIX,cdntips.net
 DOMAIN-SUFFIX,cdnv4-go.cn
+DOMAIN-SUFFIX,chattext.cn
 DOMAIN-SUFFIX,clsshare.cn
 DOMAIN-SUFFIX,coding.love
 DOMAIN-SUFFIX,comsenz.com
@@ -720,6 +727,7 @@ DOMAIN-SUFFIX,qqhaoma.net
 DOMAIN-SUFFIX,qqimage.net
 DOMAIN-SUFFIX,qqjapan.com
 DOMAIN-SUFFIX,qqmapyx.com
+DOMAIN-SUFFIX,qqmusic.com
 DOMAIN-SUFFIX,qqspark.com
 DOMAIN-SUFFIX,qqumall.com
 DOMAIN-SUFFIX,qstatic.com
@@ -731,6 +739,8 @@ DOMAIN-SUFFIX,raykite.net
 DOMAIN-SUFFIX,raykite.vip
 DOMAIN-SUFFIX,raykite.xyz
 DOMAIN-SUFFIX,ricenter.cn
+DOMAIN-SUFFIX,rumt-sg.com
+DOMAIN-SUFFIX,rumt-us.com
 DOMAIN-SUFFIX,rumt-zh.com
 DOMAIN-SUFFIX,safejmp.com
 DOMAIN-SUFFIX,safejmp.net
@@ -786,6 +796,7 @@ DOMAIN-SUFFIX,tensure.com
 DOMAIN-SUFFIX,teo-rum.com
 DOMAIN-SUFFIX,testmeet.cn
 DOMAIN-SUFFIX,testwaf.com
+DOMAIN-SUFFIX,tjstats.com
 DOMAIN-SUFFIX,tliveapi.cn
 DOMAIN-SUFFIX,tliveapp.cn
 DOMAIN-SUFFIX,tlivecdn.cn
@@ -824,6 +835,7 @@ DOMAIN-SUFFIX,websec1.net
 DOMAIN-SUFFIX,wetest.host
 DOMAIN-SUFFIX,wujicode.cn
 DOMAIN-SUFFIX,wxpayui.com
+DOMAIN-SUFFIX,xxsypro.com
 DOMAIN-SUFFIX,yxsgame.com
 DOMAIN-SUFFIX,zenvideo.cn
 DOMAIN-SUFFIX,ztnwork.com
@@ -836,6 +848,7 @@ DOMAIN-SUFFIX,bgrwgglz.com
 DOMAIN-SUFFIX,binaryai.net
 DOMAIN-SUFFIX,boombeach.cn
 DOMAIN-SUFFIX,cemodule.com
+DOMAIN-SUFFIX,chatdrama.cn
 DOMAIN-SUFFIX,chuhai.group
 DOMAIN-SUFFIX,cloudbase.cn
 DOMAIN-SUFFIX,cloudses.com
@@ -881,6 +894,7 @@ DOMAIN-SUFFIX,gslbauto.com
 DOMAIN-SUFFIX,gtimg.com.cn
 DOMAIN-SUFFIX,haiwaioo.com
 DOMAIN-SUFFIX,haydaypop.cn
+DOMAIN-SUFFIX,hdyxgame.com
 DOMAIN-SUFFIX,helmicro.com
 DOMAIN-SUFFIX,himorale.com
 DOMAIN-SUFFIX,hostacc1.com
@@ -896,6 +910,7 @@ DOMAIN-SUFFIX,ludoworld.cn
 DOMAIN-SUFFIX,mahjongai.cn
 DOMAIN-SUFFIX,mandnsv1.com
 DOMAIN-SUFFIX,mandnsv1.net
+DOMAIN-SUFFIX,midasbuy.com
 DOMAIN-SUFFIX,minishops.co
 DOMAIN-SUFFIX,mmecimage.cn
 DOMAIN-SUFFIX,mmqidian.com
@@ -913,6 +928,7 @@ DOMAIN-SUFFIX,myqcloud.net
 DOMAIN-SUFFIX,neuroxiv.com
 DOMAIN-SUFFIX,neuroxiv.net
 DOMAIN-SUFFIX,next-bei.com
+DOMAIN-SUFFIX,nikke-en.com
 DOMAIN-SUFFIX,onexmail.com
 DOMAIN-SUFFIX,peiwanlu.com
 DOMAIN-SUFFIX,pokercup.net
@@ -947,12 +963,14 @@ DOMAIN-SUFFIX,raykite.club
 DOMAIN-SUFFIX,raykite.info
 DOMAIN-SUFFIX,raynext.info
 DOMAIN-SUFFIX,rmwxgame.com
+DOMAIN-SUFFIX,robloxdev.cn
 DOMAIN-SUFFIX,sccreator.cn
 DOMAIN-SUFFIX,silvertek.cn
 DOMAIN-SUFFIX,snapplay.com
 DOMAIN-SUFFIX,spcdntip.com
 DOMAIN-SUFFIX,superfix.com
 DOMAIN-SUFFIX,surveyqq.com
+DOMAIN-SUFFIX,syxlgame.com
 DOMAIN-SUFFIX,tairos.ac.cn
 DOMAIN-SUFFIX,tamaegis.com
 DOMAIN-SUFFIX,tapd-app.com
@@ -984,6 +1002,7 @@ DOMAIN-SUFFIX,tencentwf.cn
 DOMAIN-SUFFIX,timibase.com
 DOMAIN-SUFFIX,timmerse.com
 DOMAIN-SUFFIX,tingbook.com
+DOMAIN-SUFFIX,tingmall.com
 DOMAIN-SUFFIX,tliveapi.com
 DOMAIN-SUFFIX,tliveapi2.cn
 DOMAIN-SUFFIX,tliveapp.com
@@ -1054,7 +1073,11 @@ DOMAIN-SUFFIX,yayagushi.cn
 DOMAIN-SUFFIX,yidiancun.cn
 DOMAIN-SUFFIX,yirgalab.com
 DOMAIN-SUFFIX,ymzxconf.com
+DOMAIN-SUFFIX,yxdmgame.com
+DOMAIN-SUFFIX,yxwsgame.com
 DOMAIN-SUFFIX,yxzggame.com
+DOMAIN-SUFFIX,yzyxgame.com
+DOMAIN-SUFFIX,zcjbgame.com
 DOMAIN-SUFFIX,zxgcloud.com
 DOMAIN-SUFFIX,zxgstock.com
 DOMAIN-SUFFIX,1010gamer.com
@@ -1075,6 +1098,10 @@ DOMAIN-SUFFIX,c1channel.com
 DOMAIN-SUFFIX,calatopia.com
 DOMAIN-SUFFIX,cdndoctor.com
 DOMAIN-SUFFIX,cdntipbak.com
+DOMAIN-SUFFIX,chatdrama.net
+DOMAIN-SUFFIX,chatqidian.cn
+DOMAIN-SUFFIX,chatwrite.net
+DOMAIN-SUFFIX,chatyuewen.cn
 DOMAIN-SUFFIX,cloud-rtc.com
 DOMAIN-SUFFIX,cloud-rtc.net
 DOMAIN-SUFFIX,cloudacc1.com
@@ -1196,6 +1223,8 @@ DOMAIN-SUFFIX,qqplusapp.com
 DOMAIN-SUFFIX,qutevoice.com
 DOMAIN-SUFFIX,readnovel.com
 DOMAIN-SUFFIX,rtxonline.com
+DOMAIN-SUFFIX,sccreators.cn
+DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,sogou-pdf.com
 DOMAIN-SUFFIX,spcloudhw.com
 DOMAIN-SUFFIX,spcloudhw.net
@@ -1297,6 +1326,7 @@ DOMAIN-SUFFIX,weisurvey.com
 DOMAIN-SUFFIX,weisurvey.net
 DOMAIN-SUFFIX,weixinsxy.com
 DOMAIN-SUFFIX,wesingapp.com
+DOMAIN-SUFFIX,wesure100.com
 DOMAIN-SUFFIX,wetestlab.net
 DOMAIN-SUFFIX,wxgateway.com
 DOMAIN-SUFFIX,wxlivecdn.com
@@ -1312,6 +1342,7 @@ DOMAIN-SUFFIX,box-anchor.com
 DOMAIN-SUFFIX,byodonline.com
 DOMAIN-SUFFIX,cemsurveys.com
 DOMAIN-SUFFIX,cemsurveys.net
+DOMAIN-SUFFIX,chatqidian.net
 DOMAIN-SUFFIX,chinatechie.cn
 DOMAIN-SUFFIX,clashroyale.cn
 DOMAIN-SUFFIX,cloudidaas.com
@@ -1347,6 +1378,7 @@ DOMAIN-SUFFIX,gaapqcloud.com
 DOMAIN-SUFFIX,gautomator.com
 DOMAIN-SUFFIX,gcloudsvcs.com
 DOMAIN-SUFFIX,goto-game.mobi
+DOMAIN-SUFFIX,happyhlddz.com
 DOMAIN-SUFFIX,hayday-game.cn
 DOMAIN-SUFFIX,himoral.com.cn
 DOMAIN-SUFFIX,hkgcloudcs.com
@@ -1391,7 +1423,9 @@ DOMAIN-SUFFIX,randongada.com
 DOMAIN-SUFFIX,raydataweb.com
 DOMAIN-SUFFIX,raykite.com.cn
 DOMAIN-SUFFIX,raynext.com.cn
+DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,sgrastudio.com
+DOMAIN-SUFFIX,sogoucdndl.com
 DOMAIN-SUFFIX,spark-page.com
 DOMAIN-SUFFIX,tapd-devops.cn
 DOMAIN-SUFFIX,tav-global.com
@@ -1602,6 +1636,7 @@ DOMAIN-SUFFIX,raydata-web.com
 DOMAIN-SUFFIX,raydataopen.com
 DOMAIN-SUFFIX,sogou-inner.com
 DOMAIN-SUFFIX,sogou-kantu.com
+DOMAIN-SUFFIX,sogouimecdn.com
 DOMAIN-SUFFIX,spark-page0.com
 DOMAIN-SUFFIX,spark-page1.com
 DOMAIN-SUFFIX,spark-page2.com
@@ -1788,12 +1823,14 @@ DOMAIN-SUFFIX,tencentbh.com.cn
 DOMAIN-SUFFIX,tencentci.com.cn
 DOMAIN-SUFFIX,tencentclb.cloud
 DOMAIN-SUFFIX,tencentclb.space
+DOMAIN-SUFFIX,tencentcloud.com
 DOMAIN-SUFFIX,tencentcos.cloud
 DOMAIN-SUFFIX,tencentcs.com.cn
 DOMAIN-SUFFIX,tencentdb.com.cn
 DOMAIN-SUFFIX,tencentes.com.cn
 DOMAIN-SUFFIX,tencentexpert.cn
 DOMAIN-SUFFIX,tencentfanyi.com
+DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,tencentidaas.com
 DOMAIN-SUFFIX,tencentimage.com
 DOMAIN-SUFFIX,tencentimage.net
@@ -1811,6 +1848,7 @@ DOMAIN-SUFFIX,tencentxinge.com
 DOMAIN-SUFFIX,tencentyouth.com
 DOMAIN-SUFFIX,tendbcluster.com
 DOMAIN-SUFFIX,tendbcluster.net
+DOMAIN-SUFFIX,tenpayglobal.com
 DOMAIN-SUFFIX,tianxiawuzei.org
 DOMAIN-SUFFIX,tlinkaccess2.com
 DOMAIN-SUFFIX,tlivedeliver.com
@@ -1823,6 +1861,7 @@ DOMAIN-SUFFIX,tlivestream2.com
 DOMAIN-SUFFIX,tliveupload2.com
 DOMAIN-SUFFIX,tlivewebrtc2.com
 DOMAIN-SUFFIX,uatmrrvendor.com
+DOMAIN-SUFFIX,ultimatemusic.cn
 DOMAIN-SUFFIX,vitaloffice.life
 DOMAIN-SUFFIX,vodplayvideo.com
 DOMAIN-SUFFIX,vodplayvideo.net
@@ -1842,6 +1881,7 @@ DOMAIN-SUFFIX,cd-tencentclb.com
 DOMAIN-SUFFIX,cd-tencentclb.net
 DOMAIN-SUFFIX,cfmna-tencent.com
 DOMAIN-SUFFIX,cfmseatencent.com
+DOMAIN-SUFFIX,chatxiaoxiang.com
 DOMAIN-SUFFIX,cloudsesbk.com.cn
 DOMAIN-SUFFIX,cosdnsresolve.com
 DOMAIN-SUFFIX,cq-tencentclb.com
@@ -1899,6 +1939,7 @@ DOMAIN-SUFFIX,jp-tencentclb.com
 DOMAIN-SUFFIX,jp-tencentclb.net
 DOMAIN-SUFFIX,kr-tencentclb.com
 DOMAIN-SUFFIX,kr-tencentclb.net
+DOMAIN-SUFFIX,levelinfinite.com
 DOMAIN-SUFFIX,lexiang-asset.com
 DOMAIN-SUFFIX,lexiang-asset.net
 DOMAIN-SUFFIX,lightspeed-dc.com
@@ -1911,6 +1952,7 @@ DOMAIN-SUFFIX,nj-tencentclb.com
 DOMAIN-SUFFIX,nj-tencentclb.net
 DOMAIN-SUFFIX,nokialumia.com.cn
 DOMAIN-SUFFIX,opendatacenter.cn
+DOMAIN-SUFFIX,oracle-tencent.cn
 DOMAIN-SUFFIX,projectserval.com
 DOMAIN-SUFFIX,qcloudoceanus.com
 DOMAIN-SUFFIX,qutemessenger.com
@@ -1954,6 +1996,7 @@ DOMAIN-SUFFIX,tencenticp.com.cn
 DOMAIN-SUFFIX,tencentiss.com.cn
 DOMAIN-SUFFIX,tencentmdb.com.cn
 DOMAIN-SUFFIX,tencentmfa.com.cn
+DOMAIN-SUFFIX,tencentmiying.com
 DOMAIN-SUFFIX,tencentntp.com.cn
 DOMAIN-SUFFIX,tencentrce.com.cn
 DOMAIN-SUFFIX,tencentrcpcsdk.cn
@@ -2016,6 +2059,7 @@ DOMAIN-SUFFIX,gz-tencentclb.work
 DOMAIN-SUFFIX,hk-tencentclb.work
 DOMAIN-SUFFIX,imagefuture101.com
 DOMAIN-SUFFIX,in-tencentclb.work
+DOMAIN-SUFFIX,intltencentcos.com
 DOMAIN-SUFFIX,jkt-tencentclb.com
 DOMAIN-SUFFIX,jkt-tencentclb.net
 DOMAIN-SUFFIX,jp-tencentclb.work
@@ -2025,6 +2069,7 @@ DOMAIN-SUFFIX,magicwatchface.com
 DOMAIN-SUFFIX,mgobe-webattle.com
 DOMAIN-SUFFIX,nextplayground.com
 DOMAIN-SUFFIX,nj-tencentclb.work
+DOMAIN-SUFFIX,oracle-tencent.com
 DOMAIN-SUFFIX,oracle-tencent.net
 DOMAIN-SUFFIX,oracle-tencent.org
 DOMAIN-SUFFIX,playbattleaces.com
@@ -2093,6 +2138,7 @@ DOMAIN-SUFFIX,vodpro-upload2.com
 DOMAIN-SUFFIX,wangzherongyao.com
 DOMAIN-SUFFIX,wechatauthdemo.com
 DOMAIN-SUFFIX,wechatmessenger.us
+DOMAIN-SUFFIX,xiangrikuisite.com
 DOMAIN-SUFFIX,xijingjianzhan.com
 DOMAIN-SUFFIX,zw-tencentclb.work
 DOMAIN-SUFFIX,云游明长城.cn
@@ -2283,6 +2329,8 @@ DOMAIN-SUFFIX,whec-tencentclb.work
 DOMAIN-SUFFIX,xbec-tencentclb.work
 DOMAIN-SUFFIX,xiyec-tencentclb.com
 DOMAIN-SUFFIX,xiyec-tencentclb.net
+DOMAIN-SUFFIX,xn--owtw8cc49ajfl.cn
+DOMAIN-SUFFIX,yuweikuijianzhan.com
 DOMAIN-SUFFIX,accessibilityunion.cn
 DOMAIN-SUFFIX,bjjr-tencentclb.cloud
 DOMAIN-SUFFIX,cgoec-tencentclb.work
@@ -2311,6 +2359,7 @@ DOMAIN-SUFFIX,hzec-tencentclb.cloud
 DOMAIN-SUFFIX,jnec-tencentclb.cloud
 DOMAIN-SUFFIX,nextplayground.com.cn
 DOMAIN-SUFFIX,nintendoswitch.com.cn
+DOMAIN-SUFFIX,oracle-tencent.com.cn
 DOMAIN-SUFFIX,oracle-tencent.net.cn
 DOMAIN-SUFFIX,qidian-cos-backup.com
 DOMAIN-SUFFIX,qyxa-tencentclb.cloud
@@ -2431,11 +2480,13 @@ DOMAIN-SUFFIX,tencentsmhcname.com.cn
 DOMAIN-SUFFIX,thepredictivemodel.com
 DOMAIN-SUFFIX,tlivewebrtcpushsch.com
 DOMAIN-SUFFIX,tlivewebrtcpushsch2.cn
+DOMAIN-SUFFIX,xiangrikuijianzhan.com
 DOMAIN-SUFFIX,xiyec-tencentclb.cloud
 DOMAIN-SUFFIX,xn--r70as2s.xn--fiqs8s
 DOMAIN-SUFFIX,accessibility-union.com
 DOMAIN-SUFFIX,accessibility-union.net
 DOMAIN-SUFFIX,accessibility-union.org
+DOMAIN-SUFFIX,binglianhuajianzhan.com
 DOMAIN-SUFFIX,gzlwycft-tencentclb.com
 DOMAIN-SUFFIX,gzlwycft-tencentclb.net
 DOMAIN-SUFFIX,gzopen-tencentclb.cloud
@@ -2450,6 +2501,7 @@ DOMAIN-SUFFIX,szsycft-tencentclb.work
 DOMAIN-SUFFIX,tencentcloudsandbox.com
 DOMAIN-SUFFIX,tencentelasticsearch.cn
 DOMAIN-SUFFIX,tlivewebrtcpushsch2.com
+DOMAIN-SUFFIX,wannianqingjianzhan.com
 DOMAIN-SUFFIX,gzlwycft-tencentclb.work
 DOMAIN-SUFFIX,igtm-meeting-tencent.com
 DOMAIN-SUFFIX,njxfcft-tencentclb.cloud

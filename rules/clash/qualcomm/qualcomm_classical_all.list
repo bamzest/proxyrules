@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (45 rules)
+# DOMAIN-SUFFIX (48 rules)
 DOMAIN-SUFFIX,imod.com
 DOMAIN-SUFFIX,brewmp.com
 DOMAIN-SUFFIX,iskoot.com
@@ -15,12 +15,14 @@ DOMAIN-SUFFIX,qualcomm.fr
 DOMAIN-SUFFIX,quicinc.com
 DOMAIN-SUFFIX,wipower.com
 DOMAIN-SUFFIX,cdmatech.com
+DOMAIN-SUFFIX,qcomgeo2.com
 DOMAIN-SUFFIX,qualcomm.com
 DOMAIN-SUFFIX,xtracloud.cn
 DOMAIN-SUFFIX,izatcloud.net
 DOMAIN-SUFFIX,pixtronix.com
 DOMAIN-SUFFIX,qualphone.com
 DOMAIN-SUFFIX,snapdragon.cn
+DOMAIN-SUFFIX,xtracloud.net
 DOMAIN-SUFFIX,gpsonextra.net
 DOMAIN-SUFFIX,qctconnect.com
 DOMAIN-SUFFIX,qualcomm.co.id
@@ -34,6 +36,7 @@ DOMAIN-SUFFIX,qualcomm.com.tw
 DOMAIN-SUFFIX,qualcommmea.com
 DOMAIN-SUFFIX,gobianywhere.com
 DOMAIN-SUFFIX,ipleadership.org
+DOMAIN-SUFFIX,qualcomm-inc.com
 DOMAIN-SUFFIX,qualcommhalo.com
 DOMAIN-SUFFIX,qualcommlabs.com
 DOMAIN-SUFFIX,airgonetworks.com

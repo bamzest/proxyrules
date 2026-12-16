@@ -4,7 +4,11 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (3 rules)
+  # DOMAIN-SUFFIX (7 rules)
   - 'DOMAIN-SUFFIX,yzcdn.cn'
+  - 'DOMAIN-SUFFIX,daogou.ai'
   - 'DOMAIN-SUFFIX,youzan.com'
   - 'DOMAIN-SUFFIX,youzanyun.com'
+  - 'DOMAIN-SUFFIX,koudaitong.com'
+  - 'DOMAIN-SUFFIX,quntuantuan.cn'
+  - 'DOMAIN-SUFFIX,xinlingshou.com'

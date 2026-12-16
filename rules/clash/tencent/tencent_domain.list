@@ -20,6 +20,7 @@
 +.cnb.run
 +.dns.pub
 +.doh.pub
++.dot.pub
 +.g0wx.cn
 +.gtm.pub
 +.imqq.cn
@@ -332,6 +333,7 @@
 +.vurl3.vip
 +.wechat.me
 +.weknow.io
++.wesure.cn
 +.wetest.cn
 +.wgimg.com
 +.wisefx.cn
@@ -346,7 +348,9 @@
 +.17roco.com
 +.31i9ti.com
 +.6tktrd.com
++.97ting.com
 +.addpcn.com
++.aireads.cn
 +.aka700.com
 +.aka700.net
 +.anxin.link
@@ -374,6 +378,7 @@
 +.discuz.com
 +.discuz.net
 +.discuz.org
++.dishu3.com
 +.dnsoe1.com
 +.dnsoe2.com
 +.dnsoe3.com
@@ -470,6 +475,7 @@
 +.safejmp.cn
 +.scescdn.cn
 +.sdaswq.com
++.sgtmos.com
 +.shuame.com
 +.sixjoy.com
 +.srccdn.com
@@ -616,6 +622,7 @@
 +.cdntips.com
 +.cdntips.net
 +.cdnv4-go.cn
++.chattext.cn
 +.clsshare.cn
 +.coding.love
 +.comsenz.com
@@ -714,6 +721,7 @@
 +.qqimage.net
 +.qqjapan.com
 +.qqmapyx.com
++.qqmusic.com
 +.qqspark.com
 +.qqumall.com
 +.qstatic.com
@@ -725,6 +733,8 @@
 +.raykite.vip
 +.raykite.xyz
 +.ricenter.cn
++.rumt-sg.com
++.rumt-us.com
 +.rumt-zh.com
 +.safejmp.com
 +.safejmp.net
@@ -780,6 +790,7 @@
 +.teo-rum.com
 +.testmeet.cn
 +.testwaf.com
++.tjstats.com
 +.tliveapi.cn
 +.tliveapp.cn
 +.tlivecdn.cn
@@ -818,6 +829,7 @@
 +.wetest.host
 +.wujicode.cn
 +.wxpayui.com
++.xxsypro.com
 +.yxsgame.com
 +.zenvideo.cn
 +.ztnwork.com
@@ -830,6 +842,7 @@
 +.binaryai.net
 +.boombeach.cn
 +.cemodule.com
++.chatdrama.cn
 +.chuhai.group
 +.cloudbase.cn
 +.cloudses.com
@@ -875,6 +888,7 @@
 +.gtimg.com.cn
 +.haiwaioo.com
 +.haydaypop.cn
++.hdyxgame.com
 +.helmicro.com
 +.himorale.com
 +.hostacc1.com
@@ -890,6 +904,7 @@
 +.mahjongai.cn
 +.mandnsv1.com
 +.mandnsv1.net
++.midasbuy.com
 +.minishops.co
 +.mmecimage.cn
 +.mmqidian.com
@@ -907,6 +922,7 @@
 +.neuroxiv.com
 +.neuroxiv.net
 +.next-bei.com
++.nikke-en.com
 +.onexmail.com
 +.peiwanlu.com
 +.pokercup.net
@@ -941,12 +957,14 @@
 +.raykite.info
 +.raynext.info
 +.rmwxgame.com
++.robloxdev.cn
 +.sccreator.cn
 +.silvertek.cn
 +.snapplay.com
 +.spcdntip.com
 +.superfix.com
 +.surveyqq.com
++.syxlgame.com
 +.tairos.ac.cn
 +.tamaegis.com
 +.tapd-app.com
@@ -978,6 +996,7 @@
 +.timibase.com
 +.timmerse.com
 +.tingbook.com
++.tingmall.com
 +.tliveapi.com
 +.tliveapi2.cn
 +.tliveapp.com
@@ -1048,7 +1067,11 @@
 +.yidiancun.cn
 +.yirgalab.com
 +.ymzxconf.com
++.yxdmgame.com
++.yxwsgame.com
 +.yxzggame.com
++.yzyxgame.com
++.zcjbgame.com
 +.zxgcloud.com
 +.zxgstock.com
 +.1010gamer.com
@@ -1069,6 +1092,10 @@
 +.calatopia.com
 +.cdndoctor.com
 +.cdntipbak.com
++.chatdrama.net
++.chatqidian.cn
++.chatwrite.net
++.chatyuewen.cn
 +.cloud-rtc.com
 +.cloud-rtc.net
 +.cloudacc1.com
@@ -1190,6 +1217,8 @@
 +.qutevoice.com
 +.readnovel.com
 +.rtxonline.com
++.sccreators.cn
++.skydweller.cn
 +.sogou-pdf.com
 +.spcloudhw.com
 +.spcloudhw.net
@@ -1291,6 +1320,7 @@
 +.weisurvey.net
 +.weixinsxy.com
 +.wesingapp.com
++.wesure100.com
 +.wetestlab.net
 +.wxgateway.com
 +.wxlivecdn.com
@@ -1306,6 +1336,7 @@
 +.byodonline.com
 +.cemsurveys.com
 +.cemsurveys.net
++.chatqidian.net
 +.chinatechie.cn
 +.clashroyale.cn
 +.cloudidaas.com
@@ -1341,6 +1372,7 @@
 +.gautomator.com
 +.gcloudsvcs.com
 +.goto-game.mobi
++.happyhlddz.com
 +.hayday-game.cn
 +.himoral.com.cn
 +.hkgcloudcs.com
@@ -1385,7 +1417,9 @@
 +.raydataweb.com
 +.raykite.com.cn
 +.raynext.com.cn
++.rongshuxia.com
 +.sgrastudio.com
++.sogoucdndl.com
 +.spark-page.com
 +.tapd-devops.cn
 +.tav-global.com
@@ -1596,6 +1630,7 @@
 +.raydataopen.com
 +.sogou-inner.com
 +.sogou-kantu.com
++.sogouimecdn.com
 +.spark-page0.com
 +.spark-page1.com
 +.spark-page2.com
@@ -1782,12 +1817,14 @@
 +.tencentci.com.cn
 +.tencentclb.cloud
 +.tencentclb.space
++.tencentcloud.com
 +.tencentcos.cloud
 +.tencentcs.com.cn
 +.tencentdb.com.cn
 +.tencentes.com.cn
 +.tencentexpert.cn
 +.tencentfanyi.com
++.tencentgames.com
 +.tencentidaas.com
 +.tencentimage.com
 +.tencentimage.net
@@ -1805,6 +1842,7 @@
 +.tencentyouth.com
 +.tendbcluster.com
 +.tendbcluster.net
++.tenpayglobal.com
 +.tianxiawuzei.org
 +.tlinkaccess2.com
 +.tlivedeliver.com
@@ -1817,6 +1855,7 @@
 +.tliveupload2.com
 +.tlivewebrtc2.com
 +.uatmrrvendor.com
++.ultimatemusic.cn
 +.vitaloffice.life
 +.vodplayvideo.com
 +.vodplayvideo.net
@@ -1836,6 +1875,7 @@
 +.cd-tencentclb.net
 +.cfmna-tencent.com
 +.cfmseatencent.com
++.chatxiaoxiang.com
 +.cloudsesbk.com.cn
 +.cosdnsresolve.com
 +.cq-tencentclb.com
@@ -1893,6 +1933,7 @@
 +.jp-tencentclb.net
 +.kr-tencentclb.com
 +.kr-tencentclb.net
++.levelinfinite.com
 +.lexiang-asset.com
 +.lexiang-asset.net
 +.lightspeed-dc.com
@@ -1905,6 +1946,7 @@
 +.nj-tencentclb.net
 +.nokialumia.com.cn
 +.opendatacenter.cn
++.oracle-tencent.cn
 +.projectserval.com
 +.qcloudoceanus.com
 +.qutemessenger.com
@@ -1948,6 +1990,7 @@
 +.tencentiss.com.cn
 +.tencentmdb.com.cn
 +.tencentmfa.com.cn
++.tencentmiying.com
 +.tencentntp.com.cn
 +.tencentrce.com.cn
 +.tencentrcpcsdk.cn
@@ -2010,6 +2053,7 @@
 +.hk-tencentclb.work
 +.imagefuture101.com
 +.in-tencentclb.work
++.intltencentcos.com
 +.jkt-tencentclb.com
 +.jkt-tencentclb.net
 +.jp-tencentclb.work
@@ -2019,6 +2063,7 @@
 +.mgobe-webattle.com
 +.nextplayground.com
 +.nj-tencentclb.work
++.oracle-tencent.com
 +.oracle-tencent.net
 +.oracle-tencent.org
 +.playbattleaces.com
@@ -2087,6 +2132,7 @@
 +.wangzherongyao.com
 +.wechatauthdemo.com
 +.wechatmessenger.us
++.xiangrikuisite.com
 +.xijingjianzhan.com
 +.zw-tencentclb.work
 +.云游明长城.cn
@@ -2277,6 +2323,8 @@
 +.xbec-tencentclb.work
 +.xiyec-tencentclb.com
 +.xiyec-tencentclb.net
++.xn--owtw8cc49ajfl.cn
++.yuweikuijianzhan.com
 +.accessibilityunion.cn
 +.bjjr-tencentclb.cloud
 +.cgoec-tencentclb.work
@@ -2305,6 +2353,7 @@
 +.jnec-tencentclb.cloud
 +.nextplayground.com.cn
 +.nintendoswitch.com.cn
++.oracle-tencent.com.cn
 +.oracle-tencent.net.cn
 +.qidian-cos-backup.com
 +.qyxa-tencentclb.cloud
@@ -2425,11 +2474,13 @@
 +.thepredictivemodel.com
 +.tlivewebrtcpushsch.com
 +.tlivewebrtcpushsch2.cn
++.xiangrikuijianzhan.com
 +.xiyec-tencentclb.cloud
 +.xn--r70as2s.xn--fiqs8s
 +.accessibility-union.com
 +.accessibility-union.net
 +.accessibility-union.org
++.binglianhuajianzhan.com
 +.gzlwycft-tencentclb.com
 +.gzlwycft-tencentclb.net
 +.gzopen-tencentclb.cloud
@@ -2444,6 +2495,7 @@
 +.tencentcloudsandbox.com
 +.tencentelasticsearch.cn
 +.tlivewebrtcpushsch2.com
++.wannianqingjianzhan.com
 +.gzlwycft-tencentclb.work
 +.igtm-meeting-tencent.com
 +.njxfcft-tencentclb.cloud

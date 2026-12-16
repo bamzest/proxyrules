@@ -3,7 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (256 rules)
+# DOMAIN-SUFFIX (260 rules)
 DOMAIN-SUFFIX,fox
 DOMAIN-SUFFIX,fox.tv
 DOMAIN-SUFFIX,fse.tv
@@ -13,6 +13,8 @@ DOMAIN-SUFFIX,foxd.tv
 DOMAIN-SUFFIX,kicu.tv
 DOMAIN-SUFFIX,now.com
 DOMAIN-SUFFIX,q13.com
+DOMAIN-SUFFIX,tubi.io
+DOMAIN-SUFFIX,tubi.tv
 DOMAIN-SUFFIX,wofl.tv
 DOMAIN-SUFFIX,fox10.tv
 DOMAIN-SUFFIX,fox49.tv
@@ -57,6 +59,8 @@ DOMAIN-SUFFIX,my13la.com
 DOMAIN-SUFFIX,my20dc.com
 DOMAIN-SUFFIX,my29tv.com
 DOMAIN-SUFFIX,q13fox.com
+DOMAIN-SUFFIX,tubi.video
+DOMAIN-SUFFIX,tubitv.com
 DOMAIN-SUFFIX,uplynk.com
 DOMAIN-SUFFIX,bentobox.tv
 DOMAIN-SUFFIX,fox6now.com

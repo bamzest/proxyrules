@@ -7,5 +7,8 @@
 # DOMAIN-KEYWORD (1 rules)
 DOMAIN-KEYWORD,openai
 
+# DOMAIN-REGEX (1 rules)
+DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
+
 # IP-ASN (1 rules)
 IP-ASN,20473,no-resolve
