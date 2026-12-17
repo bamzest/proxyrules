@@ -8,7 +8,7 @@ payload:
   # DOMAIN-KEYWORD (1 rules)
   - 'DOMAIN-KEYWORD,github'
 
-  # IP-CIDR (6203 rules)
+  # IP-CIDR (6206 rules)
   - 'IP-CIDR,100.48.26.188/32,no-resolve'
   - 'IP-CIDR,100.62.132.232/32,no-resolve'
   - 'IP-CIDR,100.62.139.158/32,no-resolve'
@@ -953,6 +953,7 @@ payload:
   - 'IP-CIDR,172.166.151.112/28,no-resolve'
   - 'IP-CIDR,172.166.156.160/28,no-resolve'
   - 'IP-CIDR,172.166.156.96/28,no-resolve'
+  - 'IP-CIDR,172.170.1.32/28,no-resolve'
   - 'IP-CIDR,172.170.96.144/28,no-resolve'
   - 'IP-CIDR,172.182.192.176/28,no-resolve'
   - 'IP-CIDR,172.182.192.192/28,no-resolve'
@@ -1260,6 +1261,7 @@ payload:
   - 'IP-CIDR,40.77.236.160/28,no-resolve'
   - 'IP-CIDR,40.77.236.176/28,no-resolve'
   - 'IP-CIDR,40.77.236.80/28,no-resolve'
+  - 'IP-CIDR,40.78.161.32/28,no-resolve'
   - 'IP-CIDR,40.78.208.48/28,no-resolve'
   - 'IP-CIDR,40.78.208.64/28,no-resolve'
   - 'IP-CIDR,40.79.204.32/28,no-resolve'
@@ -1470,6 +1472,7 @@ payload:
   - 'IP-CIDR,9.129.58.48/28,no-resolve'
   - 'IP-CIDR,9.129.67.128/28,no-resolve'
   - 'IP-CIDR,9.129.67.144/28,no-resolve'
+  - 'IP-CIDR,9.234.105.0/28,no-resolve'
   - 'IP-CIDR,9.234.106.48/28,no-resolve'
   - 'IP-CIDR,9.234.98.160/28,no-resolve'
   - 'IP-CIDR,9.234.98.176/28,no-resolve'
