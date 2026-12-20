@@ -3,11 +3,14 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (7 rules)
+# DOMAIN-SUFFIX (10 rules)
 DOMAIN-SUFFIX,moji.com
 DOMAIN-SUFFIX,xiaomo.cn
 DOMAIN-SUFFIX,airnut.com
 DOMAIN-SUFFIX,mojicb.com
+DOMAIN-SUFFIX,moji001.com
+DOMAIN-SUFFIX,moji002.com
+DOMAIN-SUFFIX,mojicdn.com
 DOMAIN-SUFFIX,mojitest.com
 DOMAIN-SUFFIX,mojichina.com
 DOMAIN-SUFFIX,moweather.com

@@ -3,8 +3,11 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (4 rules)
+# DOMAIN-SUFFIX (7 rules)
 DOMAIN-SUFFIX,acfun.cn
 DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,acfun.com
 DOMAIN-SUFFIX,aixifan.com
+DOMAIN-SUFFIX,acfunchina.cn
+DOMAIN-SUFFIX,acfunchina.com
+DOMAIN-SUFFIX,acfunchina.net

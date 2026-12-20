@@ -60,7 +60,7 @@ DOMAIN,0gr4uqmtt8y41hcjzgazdrpbz.ourdvsss.com
 DOMAIN,0gr4uqmtt8y41hcjzgazdrpjt.ourdvsss.com
 DOMAIN,0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com
 
-# DOMAIN-SUFFIX (62 rules)
+# DOMAIN-SUFFIX (66 rules)
 DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,b23.tv
 DOMAIN-SUFFIX,baka.im
@@ -73,11 +73,13 @@ DOMAIN-SUFFIX,bili33.cn
 DOMAIN-SUFFIX,hdslb.com
 DOMAIN-SUFFIX,hdslb.net
 DOMAIN-SUFFIX,hdslb.org
+DOMAIN-SUFFIX,maoer.com
 DOMAIN-SUFFIX,mcbbs.net
 DOMAIN-SUFFIX,anitama.cn
 DOMAIN-SUFFIX,biligo.com
 DOMAIN-SUFFIX,corari.com
 DOMAIN-SUFFIX,mincdn.com
+DOMAIN-SUFFIX,updream.cn
 DOMAIN-SUFFIX,anitama.net
 DOMAIN-SUFFIX,bili2233.cn
 DOMAIN-SUFFIX,biliapi.com
@@ -90,6 +92,7 @@ DOMAIN-SUFFIX,biligame.cn
 DOMAIN-SUFFIX,biligame.co
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,biliintl.co
+DOMAIN-SUFFIX,huasheng.cn
 DOMAIN-SUFFIX,smtcdns.net
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,bigfunapp.cn
@@ -108,6 +111,7 @@ DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,dreamcast.hk
 DOMAIN-SUFFIX,dyhgames.com
 DOMAIN-SUFFIX,maoercdn.com
+DOMAIN-SUFFIX,bilicomic.com
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
 DOMAIN-SUFFIX,bilibilipay.cn

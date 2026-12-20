@@ -3,21 +3,26 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (55 rules)
+# DOMAIN-SUFFIX (76 rules)
 DOMAIN-SUFFIX,pvp.tv
 DOMAIN-SUFFIX,pvp.net
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot.net
 DOMAIN-SUFFIX,ulol.com
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,lolpcs.com
 DOMAIN-SUFFIX,lpl.com.cn
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,lolclub.org
+DOMAIN-SUFFIX,riotcdn.com
 DOMAIN-SUFFIX,riotcdn.net
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,rstatic.net
 DOMAIN-SUFFIX,lcsmerch.com
 DOMAIN-SUFFIX,lolespor.com
+DOMAIN-SUFFIX,rdatasrv.net
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.tv
 DOMAIN-SUFFIX,lolfanart.net
@@ -27,19 +32,30 @@ DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,supremacy.com
 DOMAIN-SUFFIX,supremacy.net
+DOMAIN-SUFFIX,bandletale.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,lol-europe.com
 DOMAIN-SUFFIX,lolesports.com
 DOMAIN-SUFFIX,molesports.com
 DOMAIN-SUFFIX,riot-games.com
 DOMAIN-SUFFIX,riotgames.info
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,ruinedking.com
+DOMAIN-SUFFIX,songofnunu.com
+DOMAIN-SUFFIX,tellstones.com
+DOMAIN-SUFFIX,riotesports.com
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,leaguesharp.info
 DOMAIN-SUFFIX,playvalorant.com
+DOMAIN-SUFFIX,riot-store.co.kr
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,historyofdota.com
 DOMAIN-SUFFIX,historyofdota.net
 DOMAIN-SUFFIX,historyofdota.org
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,convrgencegame.com
 DOMAIN-SUFFIX,instituteofwar.org
 DOMAIN-SUFFIX,leagueoflegends.ca
@@ -52,10 +68,15 @@ DOMAIN-SUFFIX,leagueoflegends.com
 DOMAIN-SUFFIX,leagueoflegends.net
 DOMAIN-SUFFIX,leagueoflegends.org
 DOMAIN-SUFFIX,learnwithleague.com
+DOMAIN-SUFFIX,riotesportsdata.com
+DOMAIN-SUFFIX,valorantesports.com
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,leaguehighschool.com
 DOMAIN-SUFFIX,leagueoflegends.info
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,leagueoflegends.co.kr
 DOMAIN-SUFFIX,riotgames.zendesk.com
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,lolstatic-a.akamaihd.net
 DOMAIN-SUFFIX,leagueoflegendsscripts.com
 DOMAIN-SUFFIX,championshipseriesleague.com

@@ -1,4 +1,5 @@
 payload:
+  - '+.gitlab.io'
   - '+.gitter.im'
   - '+.gitlab.com'
   - '+.gitlab.net'

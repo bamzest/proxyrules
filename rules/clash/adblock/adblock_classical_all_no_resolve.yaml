@@ -27294,7 +27294,7 @@ payload:
   - 'DOMAIN,huq-query-loggers-california-3cec807da3e9dc0d.elb.us-west-1.amazonaws.com'
   - 'DOMAIN,huq-query-loggers-europe-west1-32ef7f4bbf54ce27.elb.eu-west-1.amazonaws.com'
 
-  # DOMAIN-SUFFIX (295559 rules)
+  # DOMAIN-SUFFIX (295560 rules)
   - 'DOMAIN-SUFFIX,a.ki'
   - 'DOMAIN-SUFFIX,4o.cc'
   - 'DOMAIN-SUFFIX,4u.pl'
@@ -154067,6 +154067,7 @@ payload:
   - 'DOMAIN-SUFFIX,kumkuminfang.help'
   - 'DOMAIN-SUFFIX,kumpulblogger.com'
   - 'DOMAIN-SUFFIX,kupharlutetia.com'
+  - 'DOMAIN-SUFFIX,kurogames-ads.com'
   - 'DOMAIN-SUFFIX,kurtasdemarch.com'
   - 'DOMAIN-SUFFIX,kussens.stoov.com'
   - 'DOMAIN-SUFFIX,kvarnerfeast.qpon'

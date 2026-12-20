@@ -3,13 +3,14 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (38 rules)
+# DOMAIN-SUFFIX (39 rules)
 DOMAIN-SUFFIX,uc.cn
 DOMAIN-SUFFIX,yun.cn
 DOMAIN-SUFFIX,hdyzx.cn
 DOMAIN-SUFFIX,quark.cn
 DOMAIN-SUFFIX,u-mob.cn
 DOMAIN-SUFFIX,ucweb.cn
+DOMAIN-SUFFIX,uczzd.cn
 DOMAIN-SUFFIX,zjbuc.cn
 DOMAIN-SUFFIX,tinya1.cn
 DOMAIN-SUFFIX,uc123.com
