@@ -9,7 +9,7 @@ DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 
-# DOMAIN-SUFFIX (1045 rules)
+# DOMAIN-SUFFIX (1067 rules)
 DOMAIN-SUFFIX,okr.cn
 DOMAIN-SUFFIX,bcy.net
 DOMAIN-SUFFIX,coze.cn
@@ -170,7 +170,10 @@ DOMAIN-SUFFIX,rsproxy.cn
 DOMAIN-SUFFIX,sinflb.net
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokv.eu
 DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,tiktokw.eu
+DOMAIN-SUFFIX,tiktokw.us
 DOMAIN-SUFFIX,tlbapm.com
 DOMAIN-SUFFIX,toscdn.com
 DOMAIN-SUFFIX,ttbyte.com
@@ -279,6 +282,8 @@ DOMAIN-SUFFIX,qznovel.com
 DOMAIN-SUFFIX,samasty.com
 DOMAIN-SUFFIX,semi.design
 DOMAIN-SUFFIX,slbauto.com
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokd.org
 DOMAIN-SUFFIX,tiktokv.com
 DOMAIN-SUFFIX,toutiao.com
 DOMAIN-SUFFIX,tr-test.net
@@ -338,6 +343,7 @@ DOMAIN-SUFFIX,byteacct.com
 DOMAIN-SUFFIX,bytecimg.com
 DOMAIN-SUFFIX,byted-ug.com
 DOMAIN-SUFFIX,bytedance.cn
+DOMAIN-SUFFIX,bytedapm.com
 DOMAIN-SUFFIX,bytedcdn.com
 DOMAIN-SUFFIX,bytedns1.com
 DOMAIN-SUFFIX,bytedns2.com
@@ -395,6 +401,7 @@ DOMAIN-SUFFIX,smartisan.cn
 DOMAIN-SUFFIX,tcwqqdy.guru
 DOMAIN-SUFFIX,temaiapi.com
 DOMAIN-SUFFIX,tiquality.cn
+DOMAIN-SUFFIX,ttcdn-us.com
 DOMAIN-SUFFIX,ulikeapi.com
 DOMAIN-SUFFIX,ulikecam.com
 DOMAIN-SUFFIX,ulikecam.net
@@ -533,7 +540,9 @@ DOMAIN-SUFFIX,toutiaocdn.cn
 DOMAIN-SUFFIX,toutiaohao.cn
 DOMAIN-SUFFIX,toutiaoimg.cn
 DOMAIN-SUFFIX,toutiaowap.cn
+DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttwebview.com
+DOMAIN-SUFFIX,ttwstatic.com
 DOMAIN-SUFFIX,ulikecam.mobi
 DOMAIN-SUFFIX,vcloudapi.com
 DOMAIN-SUFFIX,veicplive.com
@@ -633,6 +642,10 @@ DOMAIN-SUFFIX,qznovelvod.com
 DOMAIN-SUFFIX,shoppingads.cn
 DOMAIN-SUFFIX,smartisanos.cn
 DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,tiktok-row.net
+DOMAIN-SUFFIX,tiktokminis.us
+DOMAIN-SUFFIX,tiktokshop.com
+DOMAIN-SUFFIX,tiktokvapp.com
 DOMAIN-SUFFIX,toutiaoapi.com
 DOMAIN-SUFFIX,toutiaocdn.com
 DOMAIN-SUFFIX,toutiaocdn.net
@@ -744,6 +757,7 @@ DOMAIN-SUFFIX,toutiaolite.com
 DOMAIN-SUFFIX,toutiaopage.com
 DOMAIN-SUFFIX,toutiaoribao.cn
 DOMAIN-SUFFIX,tr-test-ali.net
+DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ugshare-img.com
 DOMAIN-SUFFIX,ulikestatic.com
 DOMAIN-SUFFIX,vcloud-byte.com
@@ -824,7 +838,10 @@ DOMAIN-SUFFIX,qualitycloud.top
 DOMAIN-SUFFIX,searchpstatp.com
 DOMAIN-SUFFIX,searchstatic.com
 DOMAIN-SUFFIX,thelarkcloud.com
+DOMAIN-SUFFIX,tiktok-minis.com
+DOMAIN-SUFFIX,tiktokcdn-eu.com
 DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokeu-cdn.com
 DOMAIN-SUFFIX,tiquality.com.cn
 DOMAIN-SUFFIX,tiquality.中国
 DOMAIN-SUFFIX,toutiaocloud.com
@@ -899,6 +916,8 @@ DOMAIN-SUFFIX,oceancloudapi.com
 DOMAIN-SUFFIX,qznovelstatic.com
 DOMAIN-SUFFIX,securityfeishu.cn
 DOMAIN-SUFFIX,supercachenet.com
+DOMAIN-SUFFIX,tiktokrow-cdn.com
+DOMAIN-SUFFIX,tiktokstaticb.com
 DOMAIN-SUFFIX,toutiaohao.com.cn
 DOMAIN-SUFFIX,toutiaoliving.com
 DOMAIN-SUFFIX,toutiaopanapi.com
@@ -917,6 +936,7 @@ DOMAIN-SUFFIX,volcproxy-boe.net
 DOMAIN-SUFFIX,volcsdns-test.com
 DOMAIN-SUFFIX,volcspaceeduc.com
 DOMAIN-SUFFIX,zijietiaodong.com
+DOMAIN-SUFFIX,b-gold-cdn.xitu.io
 DOMAIN-SUFFIX,byteactivity11.com
 DOMAIN-SUFFIX,byteactivity12.com
 DOMAIN-SUFFIX,byteactivity13.com
@@ -1030,12 +1050,14 @@ DOMAIN-SUFFIX,p7-juejin.byteimg.com
 DOMAIN-SUFFIX,p8-juejin.byteimg.com
 DOMAIN-SUFFIX,p9-juejin.byteimg.com
 DOMAIN-SUFFIX,searchtoutiaolive.com
+DOMAIN-SUFFIX,tiktokglobalshopv.com
 DOMAIN-SUFFIX,volccloudidentity.com
 DOMAIN-SUFFIX,pglstatp-toutiao-b.com
 DOMAIN-SUFFIX,volcengineapi-test.com
 DOMAIN-SUFFIX,bytedancehermestest.com
 DOMAIN-SUFFIX,byteplusapi-test.com.cn
 DOMAIN-SUFFIX,lark-passport-qa-sg.net
+DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
 DOMAIN-SUFFIX,panplayable-toutiao.com
 DOMAIN-SUFFIX,volcengine-api-test.com
 DOMAIN-SUFFIX,byteplus-api-test.com.cn

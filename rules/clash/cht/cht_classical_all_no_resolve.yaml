@@ -7,10 +7,11 @@ payload:
   # DOMAIN (1 rules)
   - 'DOMAIN,litvfreemobile-hichannel.cdn.hinet.net'
 
-  # DOMAIN-SUFFIX (13 rules)
+  # DOMAIN-SUFFIX (14 rules)
   - 'DOMAIN-SUFFIX,litv.tv'
   - 'DOMAIN-SUFFIX,emome.net'
   - 'DOMAIN-SUFFIX,hinet.net'
+  - 'DOMAIN-SUFFIX,ofiii.com'
   - 'DOMAIN-SUFFIX,xuite.net'
   - 'DOMAIN-SUFFIX,cht.com.tw'
   - 'DOMAIN-SUFFIX,chtf.org.tw'

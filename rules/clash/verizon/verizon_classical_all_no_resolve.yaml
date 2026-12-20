@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (199 rules)
+  # DOMAIN-SUFFIX (215 rules)
   - 'DOMAIN-SUFFIX,yahoo'
   - 'DOMAIN-SUFFIX,aol.de'
   - 'DOMAIN-SUFFIX,aol.fr'
@@ -194,12 +194,28 @@ payload:
   - 'DOMAIN-SUFFIX,yahoofinance.com'
   - 'DOMAIN-SUFFIX,yahoosandbox.com'
   - 'DOMAIN-SUFFIX,yusercontent.com'
+  - 'DOMAIN-SUFFIX,huffingtonpost.ca'
+  - 'DOMAIN-SUFFIX,huffingtonpost.de'
+  - 'DOMAIN-SUFFIX,huffingtonpost.es'
+  - 'DOMAIN-SUFFIX,huffingtonpost.fr'
+  - 'DOMAIN-SUFFIX,huffingtonpost.gr'
+  - 'DOMAIN-SUFFIX,huffingtonpost.in'
+  - 'DOMAIN-SUFFIX,huffingtonpost.it'
+  - 'DOMAIN-SUFFIX,huffingtonpost.jp'
+  - 'DOMAIN-SUFFIX,huffingtonpost.kr'
+  - 'DOMAIN-SUFFIX,huffpostarabi.com'
   - 'DOMAIN-SUFFIX,yahoo-news.com.hk'
   - 'DOMAIN-SUFFIX,huffingtonpost.com'
+  - 'DOMAIN-SUFFIX,huffpostbrasil.com'
   - 'DOMAIN-SUFFIX,static-verizon.com'
+  - 'DOMAIN-SUFFIX,huffpostmaghreb.com'
   - 'DOMAIN-SUFFIX,verizonbusiness.com'
   - 'DOMAIN-SUFFIX,verizonwireless.com'
   - 'DOMAIN-SUFFIX,yahoosportsbook.com'
+  - 'DOMAIN-SUFFIX,huffingtonpost.co.uk'
+  - 'DOMAIN-SUFFIX,huffingtonpost.co.za'
+  - 'DOMAIN-SUFFIX,huffingtonpost.com.au'
+  - 'DOMAIN-SUFFIX,huffingtonpost.com.mx'
   - 'DOMAIN-SUFFIX,verizonenterprise.com'
   - 'DOMAIN-SUFFIX,verizonbusinessfios.com'
   - 'DOMAIN-SUFFIX,verizondigitalmedia.com'

@@ -7,7 +7,7 @@ payload:
   # DOMAIN (1 rules)
   - 'DOMAIN,widgets.stripst.com'
 
-  # DOMAIN-SUFFIX (4970 rules)
+  # DOMAIN-SUFFIX (4971 rules)
   - 'DOMAIN-SUFFIX,porn'
   - 'DOMAIN-SUFFIX,adult'
   - 'DOMAIN-SUFFIX,2ch.hk'
@@ -1437,6 +1437,7 @@ payload:
   - 'DOMAIN-SUFFIX,pornhat.one'
   - 'DOMAIN-SUFFIX,pornhd3x.tv'
   - 'DOMAIN-SUFFIX,pornhub.com'
+  - 'DOMAIN-SUFFIX,pornhub.org'
   - 'DOMAIN-SUFFIX,pornjam.com'
   - 'DOMAIN-SUFFIX,pornjav.org'
   - 'DOMAIN-SUFFIX,pornjizz.co'
