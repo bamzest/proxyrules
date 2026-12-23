@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (27288 rules)
+# DOMAIN (27293 rules)
 DOMAIN,4u.pl
 DOMAIN,ad.gt
 DOMAIN,dd.ma
@@ -24390,6 +24390,7 @@ DOMAIN,getdatanetukscan.info
 DOMAIN,gexampletebaptin.info
 DOMAIN,globalinteractive.com
 DOMAIN,globalsuccessclub.com
+DOMAIN,googleoptimize-cn.com
 DOMAIN,gpursultspinessi.info
 DOMAIN,guid.tpns.tencent.com
 DOMAIN,gwashiondevelhig.info
@@ -24792,6 +24793,7 @@ DOMAIN,api.beaconsinspace.com
 DOMAIN,api.cupid.ptqy.gitv.tv
 DOMAIN,api.miner.beeppool.org
 DOMAIN,api.ts.feedback.qy.net
+DOMAIN,app-measurement-cn.com
 DOMAIN,app.cdn.lookbookhq.com
 DOMAIN,atlantisjs.brafton.com
 DOMAIN,aturdaylimityeith.info
@@ -25358,6 +25360,8 @@ DOMAIN,gfxa.sheetmusicplus.com
 DOMAIN,githubbadge.appspot.com
 DOMAIN,global.mgr.consensu.org
 DOMAIN,globalconfig.bluedot.io
+DOMAIN,google-analytics-cn.com
+DOMAIN,googletagmanager-cn.com
 DOMAIN,greatusenetoffer.agency
 DOMAIN,growthpic.weishi.qq.com
 DOMAIN,guiltlessbasketball.com
@@ -25650,6 +25654,7 @@ DOMAIN,free-crochet-pattern.com
 DOMAIN,freesitemapgenerator.com
 DOMAIN,gambling-affiliation.com
 DOMAIN,gdpr.studybreakmedia.com
+DOMAIN,googlesyndication-cn.com
 DOMAIN,gratis-counter-gratis.de
 DOMAIN,hit-counter-download.com
 DOMAIN,hm.baidu.com.zzsdtzb.com

@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (26 rules)
+  # DOMAIN-SUFFIX (28 rules)
   - 'DOMAIN-SUFFIX,bh3.com'
   - 'DOMAIN-SUFFIX,bhsr.com'
   - 'DOMAIN-SUFFIX,hoyo.link'
@@ -31,6 +31,8 @@ payload:
   - 'DOMAIN-SUFFIX,honkaiimpact3.com'
   - 'DOMAIN-SUFFIX,honkaistarrail.com'
   - 'DOMAIN-SUFFIX,zenlesszonezero.com'
+  - 'DOMAIN-SUFFIX,log-upload.mihoyo.com'
+  - 'DOMAIN-SUFFIX,log-upload-os.hoyoverse.com'
 
   # DOMAIN-REGEX (1 rules)
   - 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'

@@ -3,8 +3,11 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (4 rules)
+# DOMAIN-SUFFIX (7 rules)
 DOMAIN-SUFFIX,huya.com
+DOMAIN-SUFFIX,huyaos.com
 DOMAIN-SUFFIX,huyagame.cn
+DOMAIN-SUFFIX,msstatic.com
 DOMAIN-SUFFIX,peiwanlu.com
 DOMAIN-SUFFIX,snapplay.com
+DOMAIN-SUFFIX,wanjiashow.com

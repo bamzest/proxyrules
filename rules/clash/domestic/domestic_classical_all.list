@@ -62,7 +62,7 @@ DOMAIN,0gr5dgmttgha1hcj38yzdncb3.ourdvsss.com
 DOMAIN,hellowebfonts.oss-cn-beijing.aliyuncs.com
 DOMAIN,hellofontpreview.oss-cn-beijing.aliyuncs.com
 
-# DOMAIN-SUFFIX (14247 rules)
+# DOMAIN-SUFFIX (14262 rules)
 DOMAIN-SUFFIX,yun
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
@@ -314,6 +314,7 @@ DOMAIN-SUFFIX,81zw.la
 DOMAIN-SUFFIX,885.com
 DOMAIN-SUFFIX,8jzw.cc
 DOMAIN-SUFFIX,8uri.cn
+DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,95xx.cn
 DOMAIN-SUFFIX,962.net
 DOMAIN-SUFFIX,998.com
@@ -2437,6 +2438,7 @@ DOMAIN-SUFFIX,nunuyy.cc
 DOMAIN-SUFFIX,nuomi.com
 DOMAIN-SUFFIX,nvsip.com
 DOMAIN-SUFFIX,nzbdw.com
+DOMAIN-SUFFIX,nzwgs.com
 DOMAIN-SUFFIX,oaloft.cn
 DOMAIN-SUFFIX,ocwms.com
 DOMAIN-SUFFIX,oedcdn.cn
@@ -2739,6 +2741,7 @@ DOMAIN-SUFFIX,upcdn.net
 DOMAIN-SUFFIX,upyun.com
 DOMAIN-SUFFIX,urlget.cn
 DOMAIN-SUFFIX,usao8.com
+DOMAIN-SUFFIX,useso.com
 DOMAIN-SUFFIX,ustalk.cn
 DOMAIN-SUFFIX,uu234.net
 DOMAIN-SUFFIX,uufund.cn
@@ -3074,6 +3077,7 @@ DOMAIN-SUFFIX,360doc.com
 DOMAIN-SUFFIX,360doc.net
 DOMAIN-SUFFIX,360durl.cn
 DOMAIN-SUFFIX,360gtm.com
+DOMAIN-SUFFIX,360jie.com
 DOMAIN-SUFFIX,360kan.com
 DOMAIN-SUFFIX,360qurl.cn
 DOMAIN-SUFFIX,360sjyh.cn
@@ -5478,6 +5482,7 @@ DOMAIN-SUFFIX,hwastro.com
 DOMAIN-SUFFIX,hwcdnsre.cn
 DOMAIN-SUFFIX,hwclouds.cn
 DOMAIN-SUFFIX,hxfy888.com
+DOMAIN-SUFFIX,hygxbgd.com
 DOMAIN-SUFFIX,ialicdn.com
 DOMAIN-SUFFIX,iaocwbk.com
 DOMAIN-SUFFIX,iappsafe.cn
@@ -5917,6 +5922,8 @@ DOMAIN-SUFFIX,qhimgs1.com
 DOMAIN-SUFFIX,qhimgs2.com
 DOMAIN-SUFFIX,qhimgs3.com
 DOMAIN-SUFFIX,qhimgs4.com
+DOMAIN-SUFFIX,qhimgs5.com
+DOMAIN-SUFFIX,qhimgs6.com
 DOMAIN-SUFFIX,qhsetup.com
 DOMAIN-SUFFIX,qhstatic.cn
 DOMAIN-SUFFIX,qhupdate.cn
@@ -8380,6 +8387,7 @@ DOMAIN-SUFFIX,360panyun.com
 DOMAIN-SUFFIX,360panyun.net
 DOMAIN-SUFFIX,360shouji.com
 DOMAIN-SUFFIX,360sou.com.cn
+DOMAIN-SUFFIX,360taojin.com
 DOMAIN-SUFFIX,360vcloud.com
 DOMAIN-SUFFIX,360vcloud.net
 DOMAIN-SUFFIX,3839video.com
@@ -9421,6 +9429,7 @@ DOMAIN-SUFFIX,spcloudhw.net
 DOMAIN-SUFFIX,speedcdns.com
 DOMAIN-SUFFIX,speedcdns.org
 DOMAIN-SUFFIX,sslibrary.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starschina.cn
 DOMAIN-SUFFIX,static163.net
 DOMAIN-SUFFIX,stockstar.com
@@ -11408,6 +11417,7 @@ DOMAIN-SUFFIX,meituxiuxiu.com
 DOMAIN-SUFFIX,meituyidong.com
 DOMAIN-SUFFIX,meituyun.com.cn
 DOMAIN-SUFFIX,mi-customer.com
+DOMAIN-SUFFIX,mihoyocloud.com
 DOMAIN-SUFFIX,mijiayoupin.com
 DOMAIN-SUFFIX,mingfucloud.com
 DOMAIN-SUFFIX,mingjian365.com
@@ -13126,6 +13136,7 @@ DOMAIN-SUFFIX,xiaobaixitong.com
 DOMAIN-SUFFIX,xiaobaobianli.com
 DOMAIN-SUFFIX,xiaobaobianli.net
 DOMAIN-SUFFIX,xiaoluyouxuan.com
+DOMAIN-SUFFIX,xiaoluzhidian.com
 DOMAIN-SUFFIX,xiaomicorp.com.cn
 DOMAIN-SUFFIX,xiaomingtaiji.com
 DOMAIN-SUFFIX,xiaomingtaiji.net
@@ -13192,6 +13203,7 @@ DOMAIN-SUFFIX,api-vod-qcloud.com
 DOMAIN-SUFFIX,apm3.music.163.com
 DOMAIN-SUFFIX,aqqmusic.tc.qq.com
 DOMAIN-SUFFIX,aqvx8mcr392mv7.com
+DOMAIN-SUFFIX,b-gold-cdn.xitu.io
 DOMAIN-SUFFIX,baiduyangguang.org
 DOMAIN-SUFFIX,bishengcompiler.cn
 DOMAIN-SUFFIX,bj-tencentclb.work
@@ -13897,6 +13909,7 @@ DOMAIN-SUFFIX,kwaie65eu4gvs1943.com
 DOMAIN-SUFFIX,kwaiesovc9xgzfcmt.com
 DOMAIN-SUFFIX,larkofficeapp-boe.com
 DOMAIN-SUFFIX,larkofficeapp-pre.com
+DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN-SUFFIX,micro-game-client.com
 DOMAIN-SUFFIX,miui-fxcse.avlyun.com
 DOMAIN-SUFFIX,multilingual-volc.com
@@ -14118,6 +14131,7 @@ DOMAIN-SUFFIX,interface.music.163.com
 DOMAIN-SUFFIX,kuai666gkq3semv1r34.com
 DOMAIN-SUFFIX,kuai666ogv754urmpb4.com
 DOMAIN-SUFFIX,lark-passport-qa-sg.net
+DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
 DOMAIN-SUFFIX,myhuaweicloud-custom.cn
 DOMAIN-SUFFIX,njxfcft-tencentclb.work
 DOMAIN-SUFFIX,panplayable-toutiao.com
@@ -14253,6 +14267,7 @@ DOMAIN-SUFFIX,kssdata-yz1.kuaipandata.com
 DOMAIN-SUFFIX,kssdata-yz2.kuaipandata.com
 DOMAIN-SUFFIX,kssv-w-yz01.kuaipandata.com
 DOMAIN-SUFFIX,kuai666bjs3gsymi6v4h5pz.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,pglstatp-snssdk-toutiao.com
 DOMAIN-SUFFIX,shhqcftfzhj-tencentclb.work
 DOMAIN-SUFFIX,shhqcftfzhjtencentclb.cloud

@@ -16,7 +16,7 @@ DOMAIN,cloudsync-prod.s3.amazonaws.com
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net
 
-# DOMAIN-SUFFIX (621 rules)
+# DOMAIN-SUFFIX (639 rules)
 DOMAIN-SUFFIX,xbox
 DOMAIN-SUFFIX,op.gg
 DOMAIN-SUFFIX,ea.com
@@ -26,6 +26,7 @@ DOMAIN-SUFFIX,rsg.sc
 DOMAIN-SUFFIX,s.team
 DOMAIN-SUFFIX,uo.com
 DOMAIN-SUFFIX,xbx.lv
+DOMAIN-SUFFIX,bh3.com
 DOMAIN-SUFFIX,dice.se
 DOMAIN-SUFFIX,dkr.com
 DOMAIN-SUFFIX,easy.ac
@@ -34,6 +35,7 @@ DOMAIN-SUFFIX,pvp.net
 DOMAIN-SUFFIX,ubi.com
 DOMAIN-SUFFIX,xbox.co
 DOMAIN-SUFFIX,xbox.eu
+DOMAIN-SUFFIX,bhsr.com
 DOMAIN-SUFFIX,daoc.net
 DOMAIN-SUFFIX,doom.com
 DOMAIN-SUFFIX,pogo.com
@@ -57,6 +59,7 @@ DOMAIN-SUFFIX,garena.tw
 DOMAIN-SUFFIX,garena.vn
 DOMAIN-SUFFIX,hoyo.link
 DOMAIN-SUFFIX,maxis.com
+DOMAIN-SUFFIX,mhyurl.cn
 DOMAIN-SUFFIX,origin.tv
 DOMAIN-SUFFIX,spore.com
 DOMAIN-SUFFIX,swjfo.com
@@ -79,6 +82,8 @@ DOMAIN-SUFFIX,garena.com
 DOMAIN-SUFFIX,kyurem.com
 DOMAIN-SUFFIX,lolpcs.com
 DOMAIN-SUFFIX,lpl.com.cn
+DOMAIN-SUFFIX,mihayo.com
+DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,mojang.com
 DOMAIN-SUFFIX,mysims.com
 DOMAIN-SUFFIX,origin.com
@@ -105,8 +110,10 @@ DOMAIN-SUFFIX,eastore.com
 DOMAIN-SUFFIX,forzarc.com
 DOMAIN-SUFFIX,garena.live
 DOMAIN-SUFFIX,hoyolab.com
+DOMAIN-SUFFIX,hygxbgd.com
 DOMAIN-SUFFIX,kurobbs.com
 DOMAIN-SUFFIX,lolclub.org
+DOMAIN-SUFFIX,mihayou.com
 DOMAIN-SUFFIX,miitomo.com
 DOMAIN-SUFFIX,nintendo.at
 DOMAIN-SUFFIX,nintendo.be
@@ -144,6 +151,7 @@ DOMAIN-SUFFIX,xboxlive.cn
 DOMAIN-SUFFIX,xboxone.com
 DOMAIN-SUFFIX,aki-game.com
 DOMAIN-SUFFIX,aki-game.net
+DOMAIN-SUFFIX,benghuai.com
 DOMAIN-SUFFIX,bethesda.net
 DOMAIN-SUFFIX,bethsoft.com
 DOMAIN-SUFFIX,blizzard.com
@@ -170,7 +178,9 @@ DOMAIN-SUFFIX,kurogame.xyz
 DOMAIN-SUFFIX,lcsmerch.com
 DOMAIN-SUFFIX,lolespor.com
 DOMAIN-SUFFIX,mariokart.cn
+DOMAIN-SUFFIX,mihoyocg.com
 DOMAIN-SUFFIX,miiverse.com
+DOMAIN-SUFFIX,miyoushe.com
 DOMAIN-SUFFIX,nentindo.net
 DOMAIN-SUFFIX,nfsworld.com
 DOMAIN-SUFFIX,nintendo.com
@@ -191,6 +201,7 @@ DOMAIN-SUFFIX,uoherald.com
 DOMAIN-SUFFIX,wowchina.com
 DOMAIN-SUFFIX,xboxlive.com
 DOMAIN-SUFFIX,xdsummit.com
+DOMAIN-SUFFIX,yuanshen.com
 DOMAIN-SUFFIX,aki-game2.com
 DOMAIN-SUFFIX,aki-game2.net
 DOMAIN-SUFFIX,battlelog.com
@@ -217,6 +228,7 @@ DOMAIN-SUFFIX,kurogames.net
 DOMAIN-SUFFIX,lolfanart.net
 DOMAIN-SUFFIX,lolshop.co.kr
 DOMAIN-SUFFIX,lolstatic.com
+DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,minecraft.net
 DOMAIN-SUFFIX,play4free.com
 DOMAIN-SUFFIX,pokedex3d.com
@@ -251,6 +263,8 @@ DOMAIN-SUFFIX,lolesports.com
 DOMAIN-SUFFIX,mariokart7.com
 DOMAIN-SUFFIX,mariokart8.com
 DOMAIN-SUFFIX,masseffect.com
+DOMAIN-SUFFIX,mihoyogift.com
+DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,miitomo.com.cn
 DOMAIN-SUFFIX,mirrorsedge.jp
 DOMAIN-SUFFIX,molesports.com
@@ -283,6 +297,7 @@ DOMAIN-SUFFIX,callersbane.com
 DOMAIN-SUFFIX,easportsmma.com
 DOMAIN-SUFFIX,fifastreet3.com
 DOMAIN-SUFFIX,gog-statics.com
+DOMAIN-SUFFIX,mihoyocloud.com
 DOMAIN-SUFFIX,mirrorsedge.com
 DOMAIN-SUFFIX,mirrorsedge.net
 DOMAIN-SUFFIX,mythicgames.com
@@ -472,6 +487,7 @@ DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,worldofwarcraft.com
 DOMAIN-SUFFIX,xboxgamestudios.com
 DOMAIN-SUFFIX,yoshisnewisland.com
+DOMAIN-SUFFIX,zenlesszonezero.com
 DOMAIN-SUFFIX,blz-contentstack.com
 DOMAIN-SUFFIX,blznav.akamaized.net
 DOMAIN-SUFFIX,darkageofcamelot.com
@@ -501,6 +517,7 @@ DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,diablo3.nosdn.127.net
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,leagueoflegends.co.kr
+DOMAIN-SUFFIX,log-upload.mihoyo.com
 DOMAIN-SUFFIX,minecraftservices.com
 DOMAIN-SUFFIX,needforspeedboost.com
 DOMAIN-SUFFIX,nintendoswitch.com.cn
@@ -606,6 +623,7 @@ DOMAIN-SUFFIX,steampipe-kr.akamaized.net
 DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,cdngarenanow-a.akamaihd.net
 DOMAIN-SUFFIX,forzaracingchampionship.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
 DOMAIN-SUFFIX,menu-static.gog-statics.com
 DOMAIN-SUFFIX,needforspeedstreetkings.com
 DOMAIN-SUFFIX,productcard.gog-statics.com
@@ -644,6 +662,9 @@ DOMAIN-KEYWORD,epicgames
 DOMAIN-KEYWORD,steamstore
 DOMAIN-KEYWORD,steambroadcast
 DOMAIN-KEYWORD,steamuserimages
+
+# DOMAIN-REGEX (1 rules)
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
 
 # IP-CIDR (58 rules)
 IP-CIDR,103.4.114.233/32,no-resolve

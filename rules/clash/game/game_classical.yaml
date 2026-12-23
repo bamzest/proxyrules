@@ -10,3 +10,6 @@ payload:
   - 'DOMAIN-KEYWORD,steamstore'
   - 'DOMAIN-KEYWORD,steambroadcast'
   - 'DOMAIN-KEYWORD,steamuserimages'
+
+  # DOMAIN-REGEX (1 rules)
+  - 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'

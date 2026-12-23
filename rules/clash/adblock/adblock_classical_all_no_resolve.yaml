@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN (27288 rules)
+  # DOMAIN (27293 rules)
   - 'DOMAIN,4u.pl'
   - 'DOMAIN,ad.gt'
   - 'DOMAIN,dd.ma'
@@ -24391,6 +24391,7 @@ payload:
   - 'DOMAIN,gexampletebaptin.info'
   - 'DOMAIN,globalinteractive.com'
   - 'DOMAIN,globalsuccessclub.com'
+  - 'DOMAIN,googleoptimize-cn.com'
   - 'DOMAIN,gpursultspinessi.info'
   - 'DOMAIN,guid.tpns.tencent.com'
   - 'DOMAIN,gwashiondevelhig.info'
@@ -24793,6 +24794,7 @@ payload:
   - 'DOMAIN,api.cupid.ptqy.gitv.tv'
   - 'DOMAIN,api.miner.beeppool.org'
   - 'DOMAIN,api.ts.feedback.qy.net'
+  - 'DOMAIN,app-measurement-cn.com'
   - 'DOMAIN,app.cdn.lookbookhq.com'
   - 'DOMAIN,atlantisjs.brafton.com'
   - 'DOMAIN,aturdaylimityeith.info'
@@ -25359,6 +25361,8 @@ payload:
   - 'DOMAIN,githubbadge.appspot.com'
   - 'DOMAIN,global.mgr.consensu.org'
   - 'DOMAIN,globalconfig.bluedot.io'
+  - 'DOMAIN,google-analytics-cn.com'
+  - 'DOMAIN,googletagmanager-cn.com'
   - 'DOMAIN,greatusenetoffer.agency'
   - 'DOMAIN,growthpic.weishi.qq.com'
   - 'DOMAIN,guiltlessbasketball.com'
@@ -25651,6 +25655,7 @@ payload:
   - 'DOMAIN,freesitemapgenerator.com'
   - 'DOMAIN,gambling-affiliation.com'
   - 'DOMAIN,gdpr.studybreakmedia.com'
+  - 'DOMAIN,googlesyndication-cn.com'
   - 'DOMAIN,gratis-counter-gratis.de'
   - 'DOMAIN,hit-counter-download.com'
   - 'DOMAIN,hm.baidu.com.zzsdtzb.com'

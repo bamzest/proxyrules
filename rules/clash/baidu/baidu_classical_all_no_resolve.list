@@ -3,10 +3,11 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (285 rules)
+# DOMAIN-SUFFIX (289 rules)
 DOMAIN-SUFFIX,baidu
 DOMAIN-SUFFIX,91.com
 DOMAIN-SUFFIX,dwz.cn
+DOMAIN-SUFFIX,91q.com
 DOMAIN-SUFFIX,sg.work
 DOMAIN-SUFFIX,umaz.cn
 DOMAIN-SUFFIX,baidu.cn
@@ -159,6 +160,7 @@ DOMAIN-SUFFIX,popincdn.com
 DOMAIN-SUFFIX,qianqian.com
 DOMAIN-SUFFIX,sanguows.com
 DOMAIN-SUFFIX,smartapps.cn
+DOMAIN-SUFFIX,th-music.com
 DOMAIN-SUFFIX,tiebaimg.com
 DOMAIN-SUFFIX,ttplayer.com
 DOMAIN-SUFFIX,videomind.cn
@@ -202,6 +204,8 @@ DOMAIN-SUFFIX,mipengine.com
 DOMAIN-SUFFIX,mipengine.org
 DOMAIN-SUFFIX,openrasp.info
 DOMAIN-SUFFIX,pubbcsapp.com
+DOMAIN-SUFFIX,showstart.com
+DOMAIN-SUFFIX,taihemusic.cn
 DOMAIN-SUFFIX,tradaquan.com
 DOMAIN-SUFFIX,videomind.net
 DOMAIN-SUFFIX,yjs-cdn10.com

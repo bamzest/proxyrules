@@ -1,2 +1,8 @@
-# 无规则内容，自动生成占位
-payload: []
+payload:
+  - '+.aocde.com'
+  - '+.hydun.com'
+  - '+.funcdn.com'
+  - '+.dfyun.com.cn'
+  - '+.jiashule.com'
+  - '+.chuangcdn.com'
+  - '+.chuangcache.com'

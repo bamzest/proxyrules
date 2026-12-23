@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN (15 rules)
+  # DOMAIN (21 rules)
   - 'DOMAIN,qiao-cn.com'
   - 'DOMAIN,www.pxcc.com'
   - 'DOMAIN,gstatic-cn.com'
@@ -17,11 +17,17 @@ payload:
   - 'DOMAIN,googleflights-cn.net'
   - 'DOMAIN,voice.telephony.goog'
   - 'DOMAIN,www.recaptcha-cn.net'
+  - 'DOMAIN,googleoptimize-cn.com'
   - 'DOMAIN,qpx.googleflights.net'
+  - 'DOMAIN,app-measurement-cn.com'
   - 'DOMAIN,www.destinationurl.com'
   - 'DOMAIN,avail.googleflights.net'
+  - 'DOMAIN,google-analytics-cn.com'
+  - 'DOMAIN,googletagmanager-cn.com'
+  - 'DOMAIN,googlesyndication-cn.com'
+  - 'DOMAIN,app-analytics-services.com'
 
-  # DOMAIN-SUFFIX (1127 rules)
+  # DOMAIN-SUFFIX (1132 rules)
   - 'DOMAIN-SUFFIX,ar'
   - 'DOMAIN-SUFFIX,au'
   - 'DOMAIN-SUFFIX,bo'
@@ -128,6 +134,7 @@ payload:
   - 'DOMAIN-SUFFIX,nest.com'
   - 'DOMAIN-SUFFIX,pki.goog'
   - 'DOMAIN-SUFFIX,waze.com'
+  - 'DOMAIN-SUFFIX,wing.com'
   - 'DOMAIN-SUFFIX,youtu.be'
   - 'DOMAIN-SUFFIX,1e100.net'
   - 'DOMAIN-SUFFIX,1ucrs.com'
@@ -276,6 +283,7 @@ payload:
   - 'DOMAIN-SUFFIX,fflick.com'
   - 'DOMAIN-SUFFIX,fitbit.com'
   - 'DOMAIN-SUFFIX,foofle.com'
+  - 'DOMAIN-SUFFIX,gfiber.com'
   - 'DOMAIN-SUFFIX,gogole.com'
   - 'DOMAIN-SUFFIX,golang.com'
   - 'DOMAIN-SUFFIX,golang.net'
@@ -488,6 +496,7 @@ payload:
   - 'DOMAIN-SUFFIX,r.admob.com'
   - 'DOMAIN-SUFFIX,schemer.com'
   - 'DOMAIN-SUFFIX,txcloud.net'
+  - 'DOMAIN-SUFFIX,webpass.net'
   - 'DOMAIN-SUFFIX,xn--flw351e'
   - 'DOMAIN-SUFFIX,youtube.cat'
   - 'DOMAIN-SUFFIX,youtube.com'
@@ -680,6 +689,7 @@ payload:
   - 'DOMAIN-SUFFIX,blogspot.co.nz'
   - 'DOMAIN-SUFFIX,blogspot.co.uk'
   - 'DOMAIN-SUFFIX,blogspot.co.za'
+  - 'DOMAIN-SUFFIX,calicolabs.com'
   - 'DOMAIN-SUFFIX,chromebook.com'
   - 'DOMAIN-SUFFIX,chromecast.com'
   - 'DOMAIN-SUFFIX,cloudproxy.app'
@@ -926,6 +936,7 @@ payload:
   - 'DOMAIN-SUFFIX,googleoptimize.com'
   - 'DOMAIN-SUFFIX,googleventures.com'
   - 'DOMAIN-SUFFIX,gu-pix.appspot.com'
+  - 'DOMAIN-SUFFIX,isomorphiclabs.com'
   - 'DOMAIN-SUFFIX,metric.gstatic.com'
   - 'DOMAIN-SUFFIX,plusone.google.com'
   - 'DOMAIN-SUFFIX,polymerproject.org'

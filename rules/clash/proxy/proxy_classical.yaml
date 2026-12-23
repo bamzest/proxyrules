@@ -5,7 +5,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-KEYWORD (28 rules)
+  # DOMAIN-KEYWORD (29 rules)
   - 'DOMAIN-KEYWORD,1drv'
   - 'DOMAIN-KEYWORD,avtb'
   - 'DOMAIN-KEYWORD,porn'
@@ -32,6 +32,7 @@ payload:
   - 'DOMAIN-KEYWORD,whatsapp'
   - 'DOMAIN-KEYWORD,avoddashs'
   - 'DOMAIN-KEYWORD,dlercloud'
+  - 'DOMAIN-KEYWORD,googleads'
   - 'DOMAIN-KEYWORD,instagram'
   - 'DOMAIN-KEYWORD,appledaily'
 

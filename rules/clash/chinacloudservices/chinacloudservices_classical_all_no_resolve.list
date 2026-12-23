@@ -3,6 +3,15 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
+# DOMAIN-SUFFIX (7 rules)
+DOMAIN-SUFFIX,aocde.com
+DOMAIN-SUFFIX,hydun.com
+DOMAIN-SUFFIX,funcdn.com
+DOMAIN-SUFFIX,dfyun.com.cn
+DOMAIN-SUFFIX,jiashule.com
+DOMAIN-SUFFIX,chuangcdn.com
+DOMAIN-SUFFIX,chuangcache.com
+
 # IP-CIDR (2731 rules)
 IP-CIDR,101.198.128.0/24,no-resolve
 IP-CIDR,101.198.187.0/24,no-resolve

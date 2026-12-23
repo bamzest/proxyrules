@@ -4,7 +4,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-KEYWORD (28 rules)
+# DOMAIN-KEYWORD (29 rules)
 DOMAIN-KEYWORD,1drv
 DOMAIN-KEYWORD,avtb
 DOMAIN-KEYWORD,porn
@@ -31,6 +31,7 @@ DOMAIN-KEYWORD,telegram
 DOMAIN-KEYWORD,whatsapp
 DOMAIN-KEYWORD,avoddashs
 DOMAIN-KEYWORD,dlercloud
+DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,appledaily
 

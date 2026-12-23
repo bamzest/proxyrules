@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (236 rules)
+# DOMAIN (242 rules)
 DOMAIN,ghcr.io
 DOMAIN,github.com
 DOMAIN,api.github.com
@@ -83,6 +83,7 @@ DOMAIN,productionresultssa46.blob.core.windows.net
 DOMAIN,productionresultssa47.blob.core.windows.net
 DOMAIN,productionresultssa48.blob.core.windows.net
 DOMAIN,productionresultssa49.blob.core.windows.net
+DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,productionresultssa100.blob.core.windows.net
 DOMAIN,productionresultssa101.blob.core.windows.net
 DOMAIN,productionresultssa102.blob.core.windows.net
@@ -227,19 +228,24 @@ DOMAIN,pipelinesproxwus31.actions.githubusercontent.com
 DOMAIN,pipelinesproxwus32.actions.githubusercontent.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
 DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
 DOMAIN,run-actions-1-azure-eastus.actions.githubusercontent.com
 DOMAIN,run-actions-2-azure-eastus.actions.githubusercontent.com
 DOMAIN,run-actions-3-azure-eastus.actions.githubusercontent.com
+DOMAIN,github-production-repository-file-5c1aeb.s3.amazonaws.com
+DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,hosted-compute-request-orchestrator-gccus02-01.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-gccus02-02.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-eus-01.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-eus-02.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-iad-01.githubapp.com
 DOMAIN,hosted-compute-request-orchestrator-prod-iad-02.githubapp.com
+DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 
 # DOMAIN-SUFFIX (47 rules)
 DOMAIN-SUFFIX,gh.io
