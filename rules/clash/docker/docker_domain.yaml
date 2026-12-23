@@ -2,6 +2,8 @@ payload:
   - 'd1q6f0aelx0por.cloudfront.net'
   - 'd2wy8f7a9ursnm.cloudfront.net'
   - 'd36jcksde1wxzq.cloudfront.net'
+  - 'docker-pinata-support.s3.amazonaws.com'
+  - 'docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com'
   - '+.docker.io'
   - '+.docker.com'
   - '+.dockerhub.com'

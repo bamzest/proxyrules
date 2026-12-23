@@ -35,8 +35,9 @@ DOMAIN-KEYWORD,googleads
 DOMAIN-KEYWORD,instagram
 DOMAIN-KEYWORD,appledaily
 
-# DOMAIN-REGEX (6 rules)
+# DOMAIN-REGEX (7 rules)
 DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
+DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
 DOMAIN-REGEX,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
 DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$

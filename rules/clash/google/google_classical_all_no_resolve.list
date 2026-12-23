@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (21 rules)
+# DOMAIN (22 rules)
 DOMAIN,qiao-cn.com
 DOMAIN,www.pxcc.com
 DOMAIN,gstatic-cn.com
@@ -23,6 +23,7 @@ DOMAIN,www.destinationurl.com
 DOMAIN,avail.googleflights.net
 DOMAIN,google-analytics-cn.com
 DOMAIN,googletagmanager-cn.com
+DOMAIN,android.googlesource.com
 DOMAIN,googlesyndication-cn.com
 DOMAIN,app-analytics-services.com
 

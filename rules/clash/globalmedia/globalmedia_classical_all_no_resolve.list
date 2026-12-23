@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (89 rules)
+# DOMAIN (95 rules)
 DOMAIN,sky.com
 DOMAIN,api.okzy.tv
 DOMAIN,api.groq.com
@@ -12,6 +12,7 @@ DOMAIN,ktpx.amazon.com
 DOMAIN,sydney.bing.com
 DOMAIN,api.together.xyz
 DOMAIN,console.groq.com
+DOMAIN,msh.amazon.co.uk
 DOMAIN,ocvideo.apple.com
 DOMAIN,rpg.pic-imges.com
 DOMAIN,hamifans.emome.net
@@ -27,6 +28,7 @@ DOMAIN,apm-misaka.biliapi.net
 DOMAIN,gspe1-ssl.ls.apple.com
 DOMAIN,edge.api.brightcove.com
 DOMAIN,gamer-cds.cdn.hinet.net
+DOMAIN,static.siege-amazon.com
 DOMAIN,trae-api-sg.mchost.guru
 DOMAIN,gamer2-cds.cdn.hinet.net
 DOMAIN,h-dazn.online-metrix.net
@@ -69,6 +71,9 @@ DOMAIN,vod-sub-uk-live.akamaized.net
 DOMAIN,aod-dash-uk-live.akamaized.net
 DOMAIN,vod-dash-uk-live.akamaized.net
 DOMAIN,vod-dash-ww-live.akamaized.net
+DOMAIN,images-eu.ssl-images-amazon.com
+DOMAIN,images-fe.ssl-images-amazon.com
+DOMAIN,images-na.ssl-images-amazon.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
 DOMAIN,rthkradiopth-live.akamaized.net
@@ -84,6 +89,7 @@ DOMAIN,akmcdnoversea-tw.inter.ptqy.gitv.tv
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,vod-dash-ww-live.bbcfmt.s.llnwi.net
 DOMAIN,dca-lm-livedazn.secure.footprint.net
+DOMAIN,prod.service.minerva.devices.a2z.com
 DOMAIN,sonyliveevents-nonssai.akamaized.net
 DOMAIN,vod-dash-uk-live.bbcfmt.hs.llnwd.net
 DOMAIN,vod-thumb-ww-live.bbcfmt.s.llnwi.net

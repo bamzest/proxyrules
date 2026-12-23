@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN (21 rules)
+  # DOMAIN (22 rules)
   - 'DOMAIN,qiao-cn.com'
   - 'DOMAIN,www.pxcc.com'
   - 'DOMAIN,gstatic-cn.com'
@@ -24,6 +24,7 @@ payload:
   - 'DOMAIN,avail.googleflights.net'
   - 'DOMAIN,google-analytics-cn.com'
   - 'DOMAIN,googletagmanager-cn.com'
+  - 'DOMAIN,android.googlesource.com'
   - 'DOMAIN,googlesyndication-cn.com'
   - 'DOMAIN,app-analytics-services.com'
 
