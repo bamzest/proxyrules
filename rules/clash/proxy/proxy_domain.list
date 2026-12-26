@@ -16,6 +16,7 @@ cdn.ampproject.org
 gongyichuangyi.net
 licdn.cn.cdn20.com
 rink.hockeyapp.net
+aida.googleapis.com
 default.exp-tas.com
 developer.apple.com
 l-0005.l-msedge.net
@@ -27,6 +28,7 @@ l-0005.dc-msedge.net
 testflight.apple.com
 voice.telephony.goog
 www.recaptcha-cn.net
+aicode.googleapis.com
 cdn1.apple-mapkit.com
 cdn2.apple-mapkit.com
 cdn3.apple-mapkit.com
@@ -55,16 +57,23 @@ cdn-cn1.apple-mapkit.com
 cdn-cn2.apple-mapkit.com
 cdn-cn3.apple-mapkit.com
 cdn-cn4.apple-mapkit.com
+geller-pa.googleapis.com
 googlesyndication-cn.com
+aicode.clients.google.com
 github-api.arkoselabs.com
 last.us11.list-manage.com
 lastfm-img2.akamaized.net
 login.microsoftonline.com
+notebooklm.googleapis.com
 vscode.search.windows.net
+aicode.clients6.google.com
+antigravity.googleapis.com
 app-analytics-services.com
 c33hcgiwev3.cloudfront.net
 dtlgalleryint.cloudapp.net
+aisandbox-pa.googleapis.com
 builds.dotnet.microsoft.com
+cloudcode-pa.googleapis.com
 e122475.dscg.akamaiedge.net
 psg-int-eastus.cloudapp.net
 rhr7kgmtrq1v.cloudfront.net
@@ -72,10 +81,12 @@ browser-intake-datadoghq.com
 dc.services.visualstudio.com
 dmqdd6hw24ucf.cloudfront.net
 dotnetcli.trafficmanager.net
+notebooklm-pa.googleapis.com
 poshtestgallery.cloudapp.net
 rt.services.visualstudio.com
 vscode.blob.core.windows.net
 vsmarketplacebadge.apphb.com
+antigravity-pa.googleapis.com
 d17lx9ucc6k9fc.cloudfront.net
 d1b183sg0nvnuh.cloudfront.net
 d1c37gjwa26taa.cloudfront.net
@@ -89,18 +100,30 @@ d2wy8f7a9ursnm.cloudfront.net
 d36jcksde1wxzq.cloudfront.net
 d3c7rimkq79yfu.cloudfront.net
 firebaselogging.googleapis.com
+labstailwind.pa.googleapis.com
 psg-int-centralus.cloudapp.net
 vscode-sync.trafficmanager.net
+cloudaicompanion.googleapis.com
 firebaseappcheck.googleapis.com
+geminiweb-pa.clients.google.com
 images-eu.ssl-images-amazon.com
 images-fe.ssl-images-amazon.com
 images-na.ssl-images-amazon.com
 p-events-delivery.akamaized.net
+robinfrontend-pa.googleapis.com
+alkalicore-pa.clients.google.com
+geminiweb-pa.clients6.google.com
+alkalicore-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
 cc-ext-prod-pkgs.s3.amazonaws.com
+daily-cloudcode-pa.googleapis.com
 firebase-settings.crashlytics.com
 firebaseapptesters.googleapis.com
 firebaselogging-pa.googleapis.com
+generativelanguage.googleapis.com
+proactivebackend-pa.googleapis.com
 vscode.download.prss.microsoft.com
+antigravity.static.usercontent.goog
 download.visualstudio.microsoft.com
 firebasedynamiclinks.googleapis.com
 firebaseremoteconfig.googleapis.com
@@ -108,12 +131,16 @@ crashlyticsreports-pa.googleapis.com
 firebaseinstallations.googleapis.com
 prod.service.minerva.devices.a2z.com
 appleworldwidedeveloper.sc.omtrdc.net
+appsgenaiserver-pa.clients.google.com
 bingsettingssearch.trafficmanager.net
 firebaseinappmessaging.googleapis.com
+alkalimakersuite-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
 docker-pinata-support.s3.amazonaws.com
 firebaseappdistribution.googleapis.com
 litvfreemobile-hichannel.cdn.hinet.net
 sundry-star-net-geo.trafficmanager.net
+alkalimakersuite-pa.clients6.google.com
 assets-priconne-redive-us.akamaized.net
 firebaseperusertopics-pa.googleapis.com
 vscode-sync-insiders.trafficmanager.net
@@ -142,8 +169,12 @@ productionresultssa17.blob.core.windows.net
 productionresultssa18.blob.core.windows.net
 productionresultssa19.blob.core.windows.net
 copilotprodattachments.blob.core.windows.net
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 notary-submissions-prod.s3.us-west-2.amazonaws.com
 production-copilot-host-westus.webpubsub.azure.com
+webchannel-alkalimakersuite-pa.clients6.google.com
 notary-submissions-prod.s3-accelerate.amazonaws.com
 github-production-user-asset-6210df.s3.amazonaws.com
 github-production-release-asset-2e65be.s3.amazonaws.com
@@ -6728,6 +6759,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.flexpool.io
 +.flexsig.com
 +.flipfap.com
++.flow.google
 +.flowgpt.com
 +.flutter.dev
 +.flypool.org
@@ -7132,6 +7164,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.kspcoin.com
 +.kubuntu.org
 +.kzaobao.com
++.labs.google
 +.lama.com.tw
 +.lamenhu.com
 +.laowang.vip
@@ -7405,6 +7438,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.onkakao.net
 +.onmypc.info
 +.onstream.cc
++.opal.google
 +.open.com.hk
 +.openamt.com
 +.opendns.com
@@ -9290,6 +9324,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.jtbworld.com
 +.juggsjoy.com
 +.juhuaren.com
++.jules.google
 +.justdied.com
 +.justpaste.it
 +.justporn.com
@@ -10493,6 +10528,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.afreecatv.com
 +.ahegao.online
 +.ahentaitv.com
++.ai.google.dev
 +.aiosearch.com
 +.air-watch.com
 +.airmax360.com
@@ -11100,6 +11136,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.geforce.co.kr
 +.geforce.co.uk
 +.geileomas.com
++.gemini.google
 +.gentoovps.net
 +.geocities.com
 +.getaround.com
@@ -14191,6 +14228,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.bang-movies.com
 +.bangdream.space
 +.bangkokpost.com
++.bard.google.com
 +.baterias-hp.com
 +.bbcpornonly.com
 +.bbs.kimy.com.tw
@@ -14396,6 +14434,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.debianadmin.com
 +.debianguiden.dk
 +.deepfreeze.tech
++.deepmind.google
 +.delldrivers.com
 +.dellprinter.com
 +.deskconnect.com
@@ -14523,6 +14562,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.firebaseapp.com
 +.fixtracking.com
 +.flashtranny.com
++.flow.google.com
 +.fly-metrics.net
 +.fofg-europe.net
 +.fofldfradio.org
@@ -14747,6 +14787,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.kubakuba.global
 +.kubeacademy.com
 +.kwongwah.com.my
++.labs.google.com
 +.ladyboygold.com
 +.lagranepoca.com
 +.landbank.com.tw
@@ -14918,6 +14959,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.noc.syosetu.com
 +.nomadproject.io
 +.norbulingka.org
++.notebook.google
 +.nowtorrents.com
 +.nubilefilms.com
 +.nudevietnam.com
@@ -14936,6 +14978,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.onindiansex.com
 +.oninstagram.com
 +.onlysiterip.com
++.opal.google.com
 +.opendroneid.org
 +.openlibrary.org
 +.openwebster.com
@@ -16044,6 +16087,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.joylovedolls.com
 +.jquerymobile.com
 +.jubushoushen.com
++.jules.google.com
 +.justfullporn.org
 +.justmysocks1.net
 +.justswallows.com
@@ -16952,6 +16996,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.gaypornhdfree.com
 +.gaysitessearch.cc
 +.gdansk-amazon.com
++.gemini.google.com
 +.genkai-hounyo.com
 +.genshinimpact.com
 +.gettyimages.co.jp
@@ -17204,6 +17249,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.nikeshoescity.com
 +.nix-community.org
 +.nordstromrack.com
++.notebooklm.google
 +.notion-static.com
 +.noxinfluencer.com
 +.nudewomenpics.net
@@ -17597,6 +17643,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.anal-pantyhose.com
 +.anime-pictures.net
 +.animehentaihub.com
++.antigravity.google
 +.api.moomoobull.com
 +.apple-cloudkit.com
 +.arcolinuxforum.com
@@ -17855,6 +17902,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.gardennetworks.com
 +.gardennetworks.org
 +.geeksquadcares.com
++.gemini.gstatic.com
 +.gerefoundation.org
 +.getsocialscope.com
 +.gettyimages.com.au
@@ -18290,6 +18338,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.adult-sex-games.com
 +.adultgamingroom.com
 +.airwatchexpress.com
++.aistudio.google.com
 +.akamai-platform.net
 +.akamai-thailand.com
 +.akamai-thailand.net
@@ -18504,6 +18553,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.gayasiantheater.com
 +.geeksquadforums.com
 +.geeksquadonline.com
++.generativeai.google
 +.geoscienceworld.org
 +.gitbook.zendesk.com
 +.githubhackathon.com
@@ -18624,6 +18674,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.nikeoutletstore.com
 +.nikeshoes-store.com
 +.nikeshoesmarket.com
++.notebook.google.com
 +.novinhabucetuda.com
 +.nubiles-casting.com
 +.nudeeroticteens.com
@@ -19467,6 +19518,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.lesbiansubmission.com
 +.mademoisellerobot.com
 +.magazines.sina.com.tw
++.makersuite.google.com
 +.marketing-nirvana.com
 +.microsoftreactor.info
 +.mini-grouparchive.com
@@ -19480,6 +19532,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.nationalawakening.org
 +.naughtygamesource.com
 +.newhighlandvision.com
++.notebooklm.google.com
 +.notepad-plus-plus.org
 +.nubilesunscripted.com
 +.nvda.d2.sc.omtrdc.net
@@ -19548,6 +19601,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.ssl-images-amazon.com
 +.stackoverflowjobs.com
 +.statueofdemocracy.org
++.stitch.withgoogle.com
 +.storageclassmemory.io
 +.storagenewsletter.com
 +.straightpornstuds.com
@@ -19619,6 +19673,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.americanunfinished.com
 +.amsterdamhotescort.com
 +.amsterdamluxescort.com
++.antigravity.google.com
 +.app-measurement-cn.com
 +.asfiovnxocqpcry.com.cn
 +.asiangirlsnextdoor.com
@@ -20019,6 +20074,7 @@ docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 +.amazonauthorinsights.com
 +.amazonwebservices.com.cn
 +.analytics-alv.google.com
++.antigravity-unleash.goog
 +.artofpeacefoundation.org
 +.awsglobalaccelerator.com
 +.awsloft-johannesburg.com

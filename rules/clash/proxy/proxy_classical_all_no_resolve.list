@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (153 rules)
+# DOMAIN (184 rules)
 DOMAIN,qiao-cn.com
 DOMAIN,www.pxcc.com
 DOMAIN,api.waqi.info
@@ -22,6 +22,7 @@ DOMAIN,cdn.ampproject.org
 DOMAIN,gongyichuangyi.net
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,rink.hockeyapp.net
+DOMAIN,aida.googleapis.com
 DOMAIN,default.exp-tas.com
 DOMAIN,developer.apple.com
 DOMAIN,l-0005.l-msedge.net
@@ -33,6 +34,7 @@ DOMAIN,l-0005.dc-msedge.net
 DOMAIN,testflight.apple.com
 DOMAIN,voice.telephony.goog
 DOMAIN,www.recaptcha-cn.net
+DOMAIN,aicode.googleapis.com
 DOMAIN,cdn1.apple-mapkit.com
 DOMAIN,cdn2.apple-mapkit.com
 DOMAIN,cdn3.apple-mapkit.com
@@ -61,16 +63,23 @@ DOMAIN,cdn-cn1.apple-mapkit.com
 DOMAIN,cdn-cn2.apple-mapkit.com
 DOMAIN,cdn-cn3.apple-mapkit.com
 DOMAIN,cdn-cn4.apple-mapkit.com
+DOMAIN,geller-pa.googleapis.com
 DOMAIN,googlesyndication-cn.com
+DOMAIN,aicode.clients.google.com
 DOMAIN,github-api.arkoselabs.com
 DOMAIN,last.us11.list-manage.com
 DOMAIN,lastfm-img2.akamaized.net
 DOMAIN,login.microsoftonline.com
+DOMAIN,notebooklm.googleapis.com
 DOMAIN,vscode.search.windows.net
+DOMAIN,aicode.clients6.google.com
+DOMAIN,antigravity.googleapis.com
 DOMAIN,app-analytics-services.com
 DOMAIN,c33hcgiwev3.cloudfront.net
 DOMAIN,dtlgalleryint.cloudapp.net
+DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,builds.dotnet.microsoft.com
+DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rhr7kgmtrq1v.cloudfront.net
@@ -78,10 +87,12 @@ DOMAIN,browser-intake-datadoghq.com
 DOMAIN,dc.services.visualstudio.com
 DOMAIN,dmqdd6hw24ucf.cloudfront.net
 DOMAIN,dotnetcli.trafficmanager.net
+DOMAIN,notebooklm-pa.googleapis.com
 DOMAIN,poshtestgallery.cloudapp.net
 DOMAIN,rt.services.visualstudio.com
 DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
+DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,d17lx9ucc6k9fc.cloudfront.net
 DOMAIN,d1b183sg0nvnuh.cloudfront.net
 DOMAIN,d1c37gjwa26taa.cloudfront.net
@@ -95,18 +106,30 @@ DOMAIN,d2wy8f7a9ursnm.cloudfront.net
 DOMAIN,d36jcksde1wxzq.cloudfront.net
 DOMAIN,d3c7rimkq79yfu.cloudfront.net
 DOMAIN,firebaselogging.googleapis.com
+DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,vscode-sync.trafficmanager.net
+DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,firebaseappcheck.googleapis.com
+DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN,images-eu.ssl-images-amazon.com
 DOMAIN,images-fe.ssl-images-amazon.com
 DOMAIN,images-na.ssl-images-amazon.com
 DOMAIN,p-events-delivery.akamaized.net
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,appsgenaiserver-pa.googleapis.com
 DOMAIN,cc-ext-prod-pkgs.s3.amazonaws.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firebaseapptesters.googleapis.com
 DOMAIN,firebaselogging-pa.googleapis.com
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,vscode.download.prss.microsoft.com
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,firebasedynamiclinks.googleapis.com
 DOMAIN,firebaseremoteconfig.googleapis.com
@@ -114,12 +137,16 @@ DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,firebaseinstallations.googleapis.com
 DOMAIN,prod.service.minerva.devices.a2z.com
 DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
+DOMAIN,appsgenaiserver-pa.clients.google.com
 DOMAIN,bingsettingssearch.trafficmanager.net
 DOMAIN,firebaseinappmessaging.googleapis.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,appsgenaiserver-pa.clients6.google.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,firebaseappdistribution.googleapis.com
 DOMAIN,litvfreemobile-hichannel.cdn.hinet.net
 DOMAIN,sundry-star-net-geo.trafficmanager.net
+DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,assets-priconne-redive-us.akamaized.net
 DOMAIN,firebaseperusertopics-pa.googleapis.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
@@ -148,8 +175,12 @@ DOMAIN,productionresultssa17.blob.core.windows.net
 DOMAIN,productionresultssa18.blob.core.windows.net
 DOMAIN,productionresultssa19.blob.core.windows.net
 DOMAIN,copilotprodattachments.blob.core.windows.net
+DOMAIN,alkalimakersuiteapplets.pa.clients.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,github-production-release-asset-2e65be.s3.amazonaws.com
@@ -158,7 +189,7 @@ DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 
-# DOMAIN-SUFFIX (20306 rules)
+# DOMAIN-SUFFIX (20331 rules)
 DOMAIN-SUFFIX,ar
 DOMAIN-SUFFIX,au
 DOMAIN-SUFFIX,bo
@@ -6736,6 +6767,7 @@ DOMAIN-SUFFIX,fleeper.com
 DOMAIN-SUFFIX,flexpool.io
 DOMAIN-SUFFIX,flexsig.com
 DOMAIN-SUFFIX,flipfap.com
+DOMAIN-SUFFIX,flow.google
 DOMAIN-SUFFIX,flowgpt.com
 DOMAIN-SUFFIX,flutter.dev
 DOMAIN-SUFFIX,flypool.org
@@ -7140,6 +7172,7 @@ DOMAIN-SUFFIX,kscisco.com
 DOMAIN-SUFFIX,kspcoin.com
 DOMAIN-SUFFIX,kubuntu.org
 DOMAIN-SUFFIX,kzaobao.com
+DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,lama.com.tw
 DOMAIN-SUFFIX,lamenhu.com
 DOMAIN-SUFFIX,laowang.vip
@@ -7413,6 +7446,7 @@ DOMAIN-SUFFIX,onenote.com
 DOMAIN-SUFFIX,onkakao.net
 DOMAIN-SUFFIX,onmypc.info
 DOMAIN-SUFFIX,onstream.cc
+DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,open.com.hk
 DOMAIN-SUFFIX,openamt.com
 DOMAIN-SUFFIX,opendns.com
@@ -9298,6 +9332,7 @@ DOMAIN-SUFFIX,jsdelivr.net
 DOMAIN-SUFFIX,jtbworld.com
 DOMAIN-SUFFIX,juggsjoy.com
 DOMAIN-SUFFIX,juhuaren.com
+DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,justdied.com
 DOMAIN-SUFFIX,justpaste.it
 DOMAIN-SUFFIX,justporn.com
@@ -10501,6 +10536,7 @@ DOMAIN-SUFFIX,aflamporn.com
 DOMAIN-SUFFIX,afreecatv.com
 DOMAIN-SUFFIX,ahegao.online
 DOMAIN-SUFFIX,ahentaitv.com
+DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,aiosearch.com
 DOMAIN-SUFFIX,air-watch.com
 DOMAIN-SUFFIX,airmax360.com
@@ -11108,6 +11144,7 @@ DOMAIN-SUFFIX,geeksquad.net
 DOMAIN-SUFFIX,geforce.co.kr
 DOMAIN-SUFFIX,geforce.co.uk
 DOMAIN-SUFFIX,geileomas.com
+DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gentoovps.net
 DOMAIN-SUFFIX,geocities.com
 DOMAIN-SUFFIX,getaround.com
@@ -14199,6 +14236,7 @@ DOMAIN-SUFFIX,bailandaily.com
 DOMAIN-SUFFIX,bang-movies.com
 DOMAIN-SUFFIX,bangdream.space
 DOMAIN-SUFFIX,bangkokpost.com
+DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,baterias-hp.com
 DOMAIN-SUFFIX,bbcpornonly.com
 DOMAIN-SUFFIX,bbs.kimy.com.tw
@@ -14404,6 +14442,7 @@ DOMAIN-SUFFIX,debian-linux.ro
 DOMAIN-SUFFIX,debianadmin.com
 DOMAIN-SUFFIX,debianguiden.dk
 DOMAIN-SUFFIX,deepfreeze.tech
+DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,delldrivers.com
 DOMAIN-SUFFIX,dellprinter.com
 DOMAIN-SUFFIX,deskconnect.com
@@ -14531,6 +14570,7 @@ DOMAIN-SUFFIX,fingerdaily.com
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,fixtracking.com
 DOMAIN-SUFFIX,flashtranny.com
+DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,fly-metrics.net
 DOMAIN-SUFFIX,fofg-europe.net
 DOMAIN-SUFFIX,fofldfradio.org
@@ -14755,6 +14795,7 @@ DOMAIN-SUFFIX,knightspeak.com
 DOMAIN-SUFFIX,kubakuba.global
 DOMAIN-SUFFIX,kubeacademy.com
 DOMAIN-SUFFIX,kwongwah.com.my
+DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,ladyboygold.com
 DOMAIN-SUFFIX,lagranepoca.com
 DOMAIN-SUFFIX,landbank.com.tw
@@ -14926,6 +14967,7 @@ DOMAIN-SUFFIX,niketrainer.com
 DOMAIN-SUFFIX,noc.syosetu.com
 DOMAIN-SUFFIX,nomadproject.io
 DOMAIN-SUFFIX,norbulingka.org
+DOMAIN-SUFFIX,notebook.google
 DOMAIN-SUFFIX,nowtorrents.com
 DOMAIN-SUFFIX,nubilefilms.com
 DOMAIN-SUFFIX,nudevietnam.com
@@ -14944,6 +14986,7 @@ DOMAIN-SUFFIX,onepornlist.com
 DOMAIN-SUFFIX,onindiansex.com
 DOMAIN-SUFFIX,oninstagram.com
 DOMAIN-SUFFIX,onlysiterip.com
+DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,opendroneid.org
 DOMAIN-SUFFIX,openlibrary.org
 DOMAIN-SUFFIX,openwebster.com
@@ -16052,6 +16095,7 @@ DOMAIN-SUFFIX,joinmastodon.org
 DOMAIN-SUFFIX,joylovedolls.com
 DOMAIN-SUFFIX,jquerymobile.com
 DOMAIN-SUFFIX,jubushoushen.com
+DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,justfullporn.org
 DOMAIN-SUFFIX,justmysocks1.net
 DOMAIN-SUFFIX,justswallows.com
@@ -16960,6 +17004,7 @@ DOMAIN-SUFFIX,gaypornforyou.com
 DOMAIN-SUFFIX,gaypornhdfree.com
 DOMAIN-SUFFIX,gaysitessearch.cc
 DOMAIN-SUFFIX,gdansk-amazon.com
+DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,genkai-hounyo.com
 DOMAIN-SUFFIX,genshinimpact.com
 DOMAIN-SUFFIX,gettyimages.co.jp
@@ -17212,6 +17257,7 @@ DOMAIN-SUFFIX,nikesellorder.com
 DOMAIN-SUFFIX,nikeshoescity.com
 DOMAIN-SUFFIX,nix-community.org
 DOMAIN-SUFFIX,nordstromrack.com
+DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notion-static.com
 DOMAIN-SUFFIX,noxinfluencer.com
 DOMAIN-SUFFIX,nudewomenpics.net
@@ -17605,6 +17651,7 @@ DOMAIN-SUFFIX,amazonworkdocs.com
 DOMAIN-SUFFIX,anal-pantyhose.com
 DOMAIN-SUFFIX,anime-pictures.net
 DOMAIN-SUFFIX,animehentaihub.com
+DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,api.moomoobull.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,arcolinuxforum.com
@@ -17863,6 +17910,7 @@ DOMAIN-SUFFIX,gamingbrowsers.com
 DOMAIN-SUFFIX,gardennetworks.com
 DOMAIN-SUFFIX,gardennetworks.org
 DOMAIN-SUFFIX,geeksquadcares.com
+DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gerefoundation.org
 DOMAIN-SUFFIX,getsocialscope.com
 DOMAIN-SUFFIX,gettyimages.com.au
@@ -18298,6 +18346,7 @@ DOMAIN-SUFFIX,adservice.google.cn
 DOMAIN-SUFFIX,adult-sex-games.com
 DOMAIN-SUFFIX,adultgamingroom.com
 DOMAIN-SUFFIX,airwatchexpress.com
+DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,akamai-platform.net
 DOMAIN-SUFFIX,akamai-thailand.com
 DOMAIN-SUFFIX,akamai-thailand.net
@@ -18512,6 +18561,7 @@ DOMAIN-SUFFIX,furrypornvideos.com
 DOMAIN-SUFFIX,gayasiantheater.com
 DOMAIN-SUFFIX,geeksquadforums.com
 DOMAIN-SUFFIX,geeksquadonline.com
+DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,geoscienceworld.org
 DOMAIN-SUFFIX,gitbook.zendesk.com
 DOMAIN-SUFFIX,githubhackathon.com
@@ -18632,6 +18682,7 @@ DOMAIN-SUFFIX,nikeonlinestore.com
 DOMAIN-SUFFIX,nikeoutletstore.com
 DOMAIN-SUFFIX,nikeshoes-store.com
 DOMAIN-SUFFIX,nikeshoesmarket.com
+DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,novinhabucetuda.com
 DOMAIN-SUFFIX,nubiles-casting.com
 DOMAIN-SUFFIX,nudeeroticteens.com
@@ -19475,6 +19526,7 @@ DOMAIN-SUFFIX,lesbianpornvideos.com
 DOMAIN-SUFFIX,lesbiansubmission.com
 DOMAIN-SUFFIX,mademoisellerobot.com
 DOMAIN-SUFFIX,magazines.sina.com.tw
+DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,marketing-nirvana.com
 DOMAIN-SUFFIX,microsoftreactor.info
 DOMAIN-SUFFIX,mini-grouparchive.com
@@ -19488,6 +19540,7 @@ DOMAIN-SUFFIX,mycartoonsexgames.com
 DOMAIN-SUFFIX,nationalawakening.org
 DOMAIN-SUFFIX,naughtygamesource.com
 DOMAIN-SUFFIX,newhighlandvision.com
+DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,notepad-plus-plus.org
 DOMAIN-SUFFIX,nubilesunscripted.com
 DOMAIN-SUFFIX,nvda.d2.sc.omtrdc.net
@@ -19556,6 +19609,7 @@ DOMAIN-SUFFIX,soulcaliburhentai.net
 DOMAIN-SUFFIX,ssl-images-amazon.com
 DOMAIN-SUFFIX,stackoverflowjobs.com
 DOMAIN-SUFFIX,statueofdemocracy.org
+DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,storageclassmemory.io
 DOMAIN-SUFFIX,storagenewsletter.com
 DOMAIN-SUFFIX,straightpornstuds.com
@@ -19627,6 +19681,7 @@ DOMAIN-SUFFIX,amazonlaunchpad.com.cn
 DOMAIN-SUFFIX,americanunfinished.com
 DOMAIN-SUFFIX,amsterdamhotescort.com
 DOMAIN-SUFFIX,amsterdamluxescort.com
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,app-measurement-cn.com
 DOMAIN-SUFFIX,asfiovnxocqpcry.com.cn
 DOMAIN-SUFFIX,asiangirlsnextdoor.com
@@ -20027,6 +20082,7 @@ DOMAIN-SUFFIX,amazon-jp-recruiting.com
 DOMAIN-SUFFIX,amazonauthorinsights.com
 DOMAIN-SUFFIX,amazonwebservices.com.cn
 DOMAIN-SUFFIX,analytics-alv.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
 DOMAIN-SUFFIX,artofpeacefoundation.org
 DOMAIN-SUFFIX,awsglobalaccelerator.com
 DOMAIN-SUFFIX,awsloft-johannesburg.com
