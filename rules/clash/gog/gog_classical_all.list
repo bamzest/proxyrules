@@ -3,8 +3,7 @@
 # IP-CIDR rules exclude 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN (2 rules)
-DOMAIN,gog.salesmanago.com
+# DOMAIN (1 rules)
 DOMAIN,gog-cdn-lumen.secure2.footprint.net
 
 # DOMAIN-SUFFIX (10 rules)

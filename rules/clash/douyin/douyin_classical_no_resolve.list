@@ -14,10 +14,3 @@ DOMAIN-KEYWORD,douyinpic
 DOMAIN-KEYWORD,douyinvod
 DOMAIN-KEYWORD,ecombdapi
 DOMAIN-KEYWORD,douyinstatic
-
-# IP-CIDR (2 rules)
-IP-CIDR,114.246.10.65/32,no-resolve
-IP-CIDR,58.20.141.67/32,no-resolve # >>新增🆕
-
-# PROCESS-NAME (1 rules)
-PROCESS-NAME,com.zhiliaoapp.musically

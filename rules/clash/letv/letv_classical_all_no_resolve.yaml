@@ -4,9 +4,8 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (17 rules)
+  # DOMAIN-SUFFIX (13 rules)
   - 'DOMAIN-SUFFIX,le.com'
-  - 'DOMAIN-SUFFIX,leso.cn'
   - 'DOMAIN-SUFFIX,letv.com'
   - 'DOMAIN-SUFFIX,letv8.com'
   - 'DOMAIN-SUFFIX,lemall.com'
@@ -18,7 +17,4 @@ payload:
   - 'DOMAIN-SUFFIX,videougc.com'
   - 'DOMAIN-SUFFIX,letvcloud.com'
   - 'DOMAIN-SUFFIX,letvstore.com'
-  - 'DOMAIN-SUFFIX,leautolink.com'
-  - 'DOMAIN-SUFFIX,lecloudapi.com'
   - 'DOMAIN-SUFFIX,sanguowudi.com'
-  - 'DOMAIN-SUFFIX,api.mob.app.letv.com'

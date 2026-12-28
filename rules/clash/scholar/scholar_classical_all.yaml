@@ -4,10 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN (1 rules)
-  - 'DOMAIN,scholar.google.com'
-
-  # DOMAIN-SUFFIX (282 rules)
+  # DOMAIN-SUFFIX (277 rules)
   - 'DOMAIN-SUFFIX,mit'
   - 'DOMAIN-SUFFIX,mpg.de'
   - 'DOMAIN-SUFFIX,un.org'
@@ -80,7 +77,6 @@ payload:
   - 'DOMAIN-SUFFIX,omscr.com'
   - 'DOMAIN-SUFFIX,peerj.com'
   - 'DOMAIN-SUFFIX,umass.edu'
-  - 'DOMAIN-SUFFIX,uq.edu.au'
   - 'DOMAIN-SUFFIX,wiley.com'
   - 'DOMAIN-SUFFIX,z-lib.org'
   - 'DOMAIN-SUFFIX,zlib.life'
@@ -105,7 +101,6 @@ payload:
   - 'DOMAIN-SUFFIX,sci-hub.tw'
   - 'DOMAIN-SUFFIX,scopus.com'
   - 'DOMAIN-SUFFIX,sg1lib.org'
-  - 'DOMAIN-SUFFIX,uq.h5p.com'
   - 'DOMAIN-SUFFIX,zotero.org'
   - 'DOMAIN-SUFFIX,art1lib.com'
   - 'DOMAIN-SUFFIX,b-ok.africa'
@@ -151,7 +146,6 @@ payload:
   - 'DOMAIN-SUFFIX,proquest.com'
   - 'DOMAIN-SUFFIX,readcube.com'
   - 'DOMAIN-SUFFIX,springer.com'
-  - 'DOMAIN-SUFFIX,turnitin.com'
   - 'DOMAIN-SUFFIX,uchicago.edu'
   - 'DOMAIN-SUFFIX,zlibcdn2.com'
   - 'DOMAIN-SUFFIX,altmetric.com'
@@ -189,7 +183,6 @@ payload:
   - 'DOMAIN-SUFFIX,globalspec.com'
   - 'DOMAIN-SUFFIX,imperial.ac.uk'
   - 'DOMAIN-SUFFIX,lawdata.com.tw'
-  - 'DOMAIN-SUFFIX,liebertpub.com'
   - 'DOMAIN-SUFFIX,myilibrary.com'
   - 'DOMAIN-SUFFIX,oxfordaasc.com'
   - 'DOMAIN-SUFFIX,physiology.org'
@@ -241,7 +234,6 @@ payload:
   - 'DOMAIN-SUFFIX,springernature.com'
   - 'DOMAIN-SUFFIX,statsmakemecry.com'
   - 'DOMAIN-SUFFIX,tryengineering.org'
-  - 'DOMAIN-SUFFIX,wanfangdata.com.cn'
   - 'DOMAIN-SUFFIX,webofknowledge.com'
   - 'DOMAIN-SUFFIX,geoscienceworld.org'
   - 'DOMAIN-SUFFIX,ieee-edusociety.org'
