@@ -4,7 +4,17 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (3 rules)
+  # DOMAIN-SUFFIX (13 rules)
+  - 'DOMAIN-SUFFIX,kmf.com'
+  - 'DOMAIN-SUFFIX,tal.com'
+  - 'DOMAIN-SUFFIX,eduu.com'
+  - 'DOMAIN-SUFFIX,aoshu.com'
+  - 'DOMAIN-SUFFIX,eduuu.com'
+  - 'DOMAIN-SUFFIX,100tal.com'
+  - 'DOMAIN-SUFFIX,gaokao.com'
   - 'DOMAIN-SUFFIX,xesimg.com'
+  - 'DOMAIN-SUFFIX,xmcimg.com'
+  - 'DOMAIN-SUFFIX,zuowen.com'
+  - 'DOMAIN-SUFFIX,muchong.com'
   - 'DOMAIN-SUFFIX,speiyou.com'
   - 'DOMAIN-SUFFIX,xueersi.com'

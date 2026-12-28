@@ -5,17 +5,21 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-KEYWORD (37 rules)
+  # DOMAIN-KEYWORD (41 rules)
   - 'DOMAIN-KEYWORD,aria2'
   - 'DOMAIN-KEYWORD,wb_ad'
   - 'DOMAIN-KEYWORD,pkulaw'
+  - 'DOMAIN-KEYWORD,xunlei'
+  - 'DOMAIN-KEYWORD,yunpan'
   - 'DOMAIN-KEYWORD,els-cdn'
+  - 'DOMAIN-KEYWORD,thunder'
   - 'DOMAIN-KEYWORD,ax1x.com'
   - 'DOMAIN-KEYWORD,cnki.net'
   - 'DOMAIN-KEYWORD,deepdyve'
   - 'DOMAIN-KEYWORD,elsevier'
   - 'DOMAIN-KEYWORD,readcube'
   - 'DOMAIN-KEYWORD,trip.com'
+  - 'DOMAIN-KEYWORD,xlliveud'
   - 'DOMAIN-KEYWORD,icloud.com'
   - 'DOMAIN-KEYWORD,vip.lz-cdn'
   - 'DOMAIN-KEYWORD,anti-ad.net'
@@ -44,13 +48,14 @@ payload:
   - 'DOMAIN-KEYWORD,api-adservices.apple.com'
   - 'DOMAIN-KEYWORD,amp-api.podcasts.apple.com'
 
-  # PROCESS-NAME (52 rules)
+  # PROCESS-NAME (56 rules)
   - 'PROCESS-NAME,fdm'
   - 'PROCESS-NAME,Folx'
   - 'PROCESS-NAME,xray'
   - 'PROCESS-NAME,clash'
   - 'PROCESS-NAME,v2ray'
   - 'PROCESS-NAME,ClashX'
+  - 'PROCESS-NAME,Weiyun'
   - 'PROCESS-NAME,amuled'
   - 'PROCESS-NAME,aria2c'
   - 'PROCESS-NAME,trojan'
@@ -76,6 +81,7 @@ payload:
   - 'PROCESS-NAME,cloudflared'
   - 'PROCESS-NAME,qBittorrent'
   - 'PROCESS-NAME,qbittorrent'
+  - 'PROCESS-NAME,BitComet.exe'
   - 'PROCESS-NAME,NetTransport'
   - 'PROCESS-NAME,Transmission'
   - 'PROCESS-NAME,qbittorrent*'
@@ -86,6 +92,7 @@ payload:
   - 'PROCESS-NAME,qbittorrent.exe'
   - 'PROCESS-NAME,transmission-qt'
   - 'PROCESS-NAME,BaiduNetdisk_mac'
+  - 'PROCESS-NAME,BitComet_x64.exe'
   - 'PROCESS-NAME,NetTransport.exe'
   - 'PROCESS-NAME,Transmission.exe'
   - 'PROCESS-NAME,WebTorrentHelper'
@@ -94,6 +101,7 @@ payload:
   - 'PROCESS-NAME,WebTorrent Helper'
   - 'PROCESS-NAME,DownloadService.exe'
   - 'PROCESS-NAME,transmission-daemon'
+  - 'PROCESS-NAME,WebTorrentHelper.exe'
   - 'PROCESS-NAME,SunloginClient_Helper'
   - 'PROCESS-NAME,WebTorrent Helper.exe'
   - 'PROCESS-NAME,SunloginClient_Desktop'

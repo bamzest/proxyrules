@@ -1,6 +1,12 @@
 payload:
+  - '+.jira.com'
+  - '+.ss-inf.net'
   - '+.trello.com'
+  - '+.atl-paas.net'
+  - '+.bitbucket.io'
   - '+.atlassian.com'
+  - '+.atlassian.net'
   - '+.bitbucket.org'
   - '+.statuspage.io'
   - '+.trellocdn.com'
+  - '+.atlassian-dev.net'

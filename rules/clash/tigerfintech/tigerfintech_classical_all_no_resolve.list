@@ -3,7 +3,7 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (19 rules)
+# DOMAIN-SUFFIX (20 rules)
 DOMAIN-SUFFIX,tigr.link
 DOMAIN-SUFFIX,ftfast.com
 DOMAIN-SUFFIX,itiger.com
@@ -17,6 +17,7 @@ DOMAIN-SUFFIX,itigerup.com
 DOMAIN-SUFFIX,skytigris.cn
 DOMAIN-SUFFIX,tigerbbs.com
 DOMAIN-SUFFIX,iotaskyty.com
+DOMAIN-SUFFIX,itigergrowth.com
 DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,tigerfintech.com
 DOMAIN-SUFFIX,zhijianfengyi.cn

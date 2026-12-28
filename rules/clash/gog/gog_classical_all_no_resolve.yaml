@@ -4,7 +4,8 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN (1 rules)
+  # DOMAIN (2 rules)
+  - 'DOMAIN,gog.salesmanago.com'
   - 'DOMAIN,gog-cdn-lumen.secure2.footprint.net'
 
   # DOMAIN-SUFFIX (10 rules)

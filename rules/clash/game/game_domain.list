@@ -1,8 +1,14 @@
+login.live.com
 lv.queniujq.cn
+gog.salesmanago.com
+logincdn.msauth.net
+xz.pphimalayanrt.com
 eaasserts-a.akamaihd.net
 originasserts.akamaized.net
+store-images.s-microsoft.com
 cloudsync-prod.s3.amazonaws.com
 gog-cdn-lumen.secure2.footprint.net
+img-prod-cms-rt-microsoft-com.akamaized.net
 +.xbox
 +.op.gg
 +.ea.com
@@ -28,6 +34,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.rgpub.io
 +.riot.com
 +.riot.net
++.sony.com
 +.ssx3.com
 +.steam.tv
 +.ulol.com
@@ -81,6 +88,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.xbox360.co
 +.xbox360.eu
 +.xboxab.com
++.xboxab.net
 +.xboxone.co
 +.xboxone.eu
 +.yogify.com
@@ -109,6 +117,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.nintendo.fi
 +.nintendo.fr
 +.nintendo.it
++.nintendo.jp
 +.nintendo.nl
 +.nintendo.no
 +.nintendo.pt
@@ -233,6 +242,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.xenoblade.com
 +.anthemgame.com
 +.bandletale.com
++.brawlstars.com
 +.competetft.com
 +.eablackbox.com
 +.eacashcard.com
@@ -284,6 +294,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.mirrorsedge.net
 +.mythicgames.com
 +.n0vadesktop.com
++.nintendo.com.au
 +.nintendo.com.hk
 +.nintendo.com.pt
 +.nintendo3ds.com
@@ -306,6 +317,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.steamstatic.com
 +.themisweeps.com
 +.wiiugamepad.com
++.xboxservice.com
 +.xboxstudios.com
 +.神奇宝贝.cn
 +.battlefield3.com
@@ -333,6 +345,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.mirrorsedge2.com
 +.mysimsracing.com
 +.needforspeed.com
++.nintendowifi.net
 +.playartifact.com
 +.playnintendo.com
 +.playvalorant.com
@@ -365,6 +378,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.easportsworld.com
 +.easyanticheat.net
 +.electronicarts.fr
++.game.maj-soul.com
 +.genshinimpact.com
 +.hextechmayhem.com
 +.historyofdota.com
@@ -402,6 +416,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.battlebreakers.com
 +.bejeweledstars.com
 +.bejewled-stars.com
++.brawlstarsgame.com
 +.camelot-europe.com
 +.convrgencegame.com
 +.darkness-risen.com
@@ -416,6 +431,9 @@ gog-cdn-lumen.secure2.footprint.net
 +.industrialtoys.com
 +.instituteofwar.org
 +.kirbysepicyarn.com
++.lb-hw.maj-soul.com
++.lb-sy.maj-soul.com
++.lb-v2.maj-soul.com
 +.leagueoflegends.ca
 +.leagueoflegends.cn
 +.leagueoflegends.kr
@@ -439,6 +457,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.forzamotorsport.net
 +.gloryofheracles.com
 +.hackyourconsole.com
++.lb-cdn.maj-soul.com
 +.leagueoflegends.com
 +.leagueoflegends.net
 +.leagueoflegends.org
@@ -498,6 +517,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.origin-a.akamaihd.net
 +.pokemonblackwhite.com
 +.pokemongoldsilver.com
++.riotgames.zendesk.com
 +.st.dl.pinyuncloud.com
 +.steam.apac.qtlglb.com
 +.steam.naeu.qtlglb.com
@@ -535,6 +555,9 @@ gog-cdn-lumen.secure2.footprint.net
 +.eaassets-a.akamaihd.net
 +.emea-competitiveops.com
 +.fireemblemawakening.com
++.gateway-hw.maj-soul.com
++.gateway-sy.maj-soul.com
++.gateway-v2.maj-soul.com
 +.kirbysuperstarultra.com
 +.mythicentertainment.com
 +.mythicentertainment.net
@@ -554,6 +577,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.conquerwithcharacter.com
 +.easportsactiveonline.com
 +.easportsfootballclub.com
++.gateway-cdn.maj-soul.com
 +.gogalaxy.gog-statics.com
 +.lolstatic-a.akamaihd.net
 +.needforspeedshowdown.com
@@ -579,6 +603,7 @@ gog-cdn-lumen.secure2.footprint.net
 +.blzddistkr1-a.akamaihd.net
 +.bnetproduct-a.akamaihd.net
 +.client-update.queniuqe.com
++.gateway-sy.catmjstudio.com
 +.leagueoflegendsscripts.com
 +.marioandluigidreamteam.com
 +.needforspeeddriftkings.com
@@ -622,3 +647,4 @@ gog-cdn-lumen.secure2.footprint.net
 +.ubisoft-orbit-savegames.s3.amazonaws.com
 +.ubisoft-uplay-savegames.s3.amazonaws.com
 +.gamedownloads-rockstargames-com.akamaized.net
++.majsoul-hk-client.cn-hongkong.log.aliyuncs.com

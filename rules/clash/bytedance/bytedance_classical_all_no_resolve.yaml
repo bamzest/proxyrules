@@ -10,7 +10,7 @@ payload:
   - 'DOMAIN,p16-tiktokcdn-com.akamaized.net'
   - 'DOMAIN,lf16-effectcdn.byteeffecttos-g.com'
 
-  # DOMAIN-SUFFIX (1065 rules)
+  # DOMAIN-SUFFIX (1067 rules)
   - 'DOMAIN-SUFFIX,okr.cn'
   - 'DOMAIN-SUFFIX,bcy.net'
   - 'DOMAIN-SUFFIX,coze.cn'
@@ -80,6 +80,7 @@ payload:
   - 'DOMAIN-SUFFIX,jstti.com'
   - 'DOMAIN-SUFFIX,juejin.cn'
   - 'DOMAIN-SUFFIX,juejin.im'
+  - 'DOMAIN-SUFFIX,kspkg.com'
   - 'DOMAIN-SUFFIX,kych5.com'
   - 'DOMAIN-SUFFIX,lackvc.cn'
   - 'DOMAIN-SUFFIX,mcprev.cn'
@@ -251,6 +252,7 @@ payload:
   - 'DOMAIN-SUFFIX,feishuvc.cn'
   - 'DOMAIN-SUFFIX,fqnovel.com'
   - 'DOMAIN-SUFFIX,getsays.com'
+  - 'DOMAIN-SUFFIX,gifshow.com'
   - 'DOMAIN-SUFFIX,gogokid.com'
   - 'DOMAIN-SUFFIX,gslbdns.com'
   - 'DOMAIN-SUFFIX,gslbdns.net'

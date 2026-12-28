@@ -1,0 +1,15 @@
+# emby - Classical Format (Other Rules)
+# Excludes rules that can use domain.list (DOMAIN/DOMAIN-SUFFIX)
+# and ipcidr.list (IP-CIDR/IP-CIDR6)
+# IP-CIDR rules exclude 'no-resolve' parameter
+# Rules are optimized and sorted for best performance
+payload:
+
+  # DOMAIN-KEYWORD (4 rules)
+  - 'DOMAIN-KEYWORD,jmsooo'
+  - 'DOMAIN-KEYWORD,emby.wtf'
+  - 'DOMAIN-KEYWORD,jmsooo.com'
+  - 'DOMAIN-KEYWORD,odysseyplus'
+
+  # PROCESS-NAME (1 rules)
+  - 'PROCESS-NAME,com.mb.android'

@@ -4,7 +4,7 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (714 rules)
+  # DOMAIN-SUFFIX (715 rules)
   - 'DOMAIN-SUFFIX,ubnw.net'
   - 'DOMAIN-SUFFIX,beats1.cc'
   - 'DOMAIN-SUFFIX,beats1.cn'
@@ -189,6 +189,7 @@ payload:
   - 'DOMAIN-SUFFIX,beats4outlets.com'
   - 'DOMAIN-SUFFIX,beatsbydrdres.com'
   - 'DOMAIN-SUFFIX,beatsbydre-us.com'
+  - 'DOMAIN-SUFFIX,beatsbydre.com.cn'
   - 'DOMAIN-SUFFIX,beatsbydre411.com'
   - 'DOMAIN-SUFFIX,beatsbydregot.com'
   - 'DOMAIN-SUFFIX,beatsbydrehut.com'

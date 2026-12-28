@@ -1,0 +1,23 @@
+# pornhub - Classical Format (All Rules)
+# Includes all rule types
+# IP-CIDR rules exclude 'no-resolve' parameter
+# Rules are optimized and sorted for best performance
+payload:
+
+  # DOMAIN-SUFFIX (10 rules)
+  - 'DOMAIN-SUFFIX,phncdn.com'
+  - 'DOMAIN-SUFFIX,porhub.com'
+  - 'DOMAIN-SUFFIX,phprcdn.com'
+  - 'DOMAIN-SUFFIX,porngub.com'
+  - 'DOMAIN-SUFFIX,pornhub.com'
+  - 'DOMAIN-SUFFIX,pornhub.org'
+  - 'DOMAIN-SUFFIX,pronstore.com'
+  - 'DOMAIN-SUFFIX,pornhubapparel.com'
+  - 'DOMAIN-SUFFIX,pornhubpremium.com'
+  - 'DOMAIN-SUFFIX,pornhub-deutsch.net'
+
+  # DOMAIN-KEYWORD (1 rules)
+  - 'DOMAIN-KEYWORD,pornhub'
+
+  # PROCESS-NAME (1 rules)
+  - 'PROCESS-NAME,com.app.pornhub'

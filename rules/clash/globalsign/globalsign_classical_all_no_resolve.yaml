@@ -4,17 +4,22 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (13 rules)
+  # DOMAIN-SUFFIX (18 rules)
+  - 'DOMAIN-SUFFIX,alphassl.com'
   - 'DOMAIN-SUFFIX,globalsign.be'
   - 'DOMAIN-SUFFIX,globalsign.ch'
+  - 'DOMAIN-SUFFIX,globalsign.cn'
   - 'DOMAIN-SUFFIX,globalsign.es'
   - 'DOMAIN-SUFFIX,globalsign.eu'
   - 'DOMAIN-SUFFIX,globalsign.fr'
   - 'DOMAIN-SUFFIX,globalsign.nl'
   - 'DOMAIN-SUFFIX,globalsign.com'
   - 'DOMAIN-SUFFIX,globalsign.net'
+  - 'DOMAIN-SUFFIX,easy-signing.com'
+  - 'DOMAIN-SUFFIX,globalsign.cloud'
   - 'DOMAIN-SUFFIX,globalsign.co.uk'
   - 'DOMAIN-SUFFIX,globalsign.com.au'
   - 'DOMAIN-SUFFIX,globalsign.com.hk'
   - 'DOMAIN-SUFFIX,globalsign.com.sg'
+  - 'DOMAIN-SUFFIX,globalsigncdn.com'
   - 'DOMAIN-SUFFIX,globalsign-media.com'

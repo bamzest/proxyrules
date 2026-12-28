@@ -15,3 +15,6 @@ payload:
   - 'DOMAIN-KEYWORD,douyinvod'
   - 'DOMAIN-KEYWORD,ecombdapi'
   - 'DOMAIN-KEYWORD,douyinstatic'
+
+  # PROCESS-NAME (1 rules)
+  - 'PROCESS-NAME,com.zhiliaoapp.musically'

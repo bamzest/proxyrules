@@ -4,8 +4,9 @@
 # Rules are optimized and sorted for best performance
 payload:
 
-  # DOMAIN-SUFFIX (189 rules)
+  # DOMAIN-SUFFIX (193 rules)
   - 'DOMAIN-SUFFIX,cdn90.cn'
+  - 'DOMAIN-SUFFIX,lxdns.cn'
   - 'DOMAIN-SUFFIX,tl88.net'
   - 'DOMAIN-SUFFIX,wbahw.cn'
   - 'DOMAIN-SUFFIX,51cdn.com'
@@ -21,6 +22,7 @@ payload:
   - 'DOMAIN-SUFFIX,cdn90.net'
   - 'DOMAIN-SUFFIX,cdn90.org'
   - 'DOMAIN-SUFFIX,cdngtm.cn'
+  - 'DOMAIN-SUFFIX,cdnmg.com'
   - 'DOMAIN-SUFFIX,lxdas.com'
   - 'DOMAIN-SUFFIX,lxdfs.com'
   - 'DOMAIN-SUFFIX,lxdms.com'
@@ -31,6 +33,7 @@ payload:
   - 'DOMAIN-SUFFIX,lxdvs.com'
   - 'DOMAIN-SUFFIX,lxdvs.org'
   - 'DOMAIN-SUFFIX,lxdws.com'
+  - 'DOMAIN-SUFFIX,npsv6.com'
   - 'DOMAIN-SUFFIX,ourglb.cn'
   - 'DOMAIN-SUFFIX,ovdlb.com'
   - 'DOMAIN-SUFFIX,ovhlb.com'
@@ -44,6 +47,7 @@ payload:
   - 'DOMAIN-SUFFIX,wsdvs.com'
   - 'DOMAIN-SUFFIX,wsdvs.net'
   - 'DOMAIN-SUFFIX,wsfdn.com'
+  - 'DOMAIN-SUFFIX,wsglb.com'
   - 'DOMAIN-SUFFIX,wsglb.net'
   - 'DOMAIN-SUFFIX,wsngb.com'
   - 'DOMAIN-SUFFIX,wsoss.com'
