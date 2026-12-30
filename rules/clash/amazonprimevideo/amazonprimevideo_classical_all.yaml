@@ -21,7 +21,8 @@ payload:
   - 'DOMAIN,images-na.ssl-images-amazon.com'
   - 'DOMAIN,prod.service.minerva.devices.a2z.com'
 
-  # DOMAIN-SUFFIX (18 rules)
+  # DOMAIN-SUFFIX (19 rules)
+  - 'DOMAIN-SUFFIX,llnwd.net'
   - 'DOMAIN-SUFFIX,pv-cdn.net'
   - 'DOMAIN-SUFFIX,aiv-cdn.net'
   - 'DOMAIN-SUFFIX,primevideo.cc'

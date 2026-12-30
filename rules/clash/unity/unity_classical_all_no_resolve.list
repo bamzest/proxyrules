@@ -22,3 +22,6 @@ DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
 DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
 DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
+
+# PROCESS-NAME (1 rules)
+PROCESS-NAME,UnityHub.exe

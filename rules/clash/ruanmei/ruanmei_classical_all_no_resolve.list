@@ -3,13 +3,14 @@
 # IP-CIDR rules include 'no-resolve' parameter
 # Rules are optimized and sorted for best performance
 
-# DOMAIN-SUFFIX (21 rules)
+# DOMAIN-SUFFIX (22 rules)
 DOMAIN-SUFFIX,cike.cn
 DOMAIN-SUFFIX,6655.com
 DOMAIN-SUFFIX,henku.com
 DOMAIN-SUFFIX,dnsnut.com
 DOMAIN-SUFFIX,ithome.com
 DOMAIN-SUFFIX,ithome.net
+DOMAIN-SUFFIX,jimeng.com
 DOMAIN-SUFFIX,loogoo.com
 DOMAIN-SUFFIX,ruanmei.cn
 DOMAIN-SUFFIX,saayaa.com

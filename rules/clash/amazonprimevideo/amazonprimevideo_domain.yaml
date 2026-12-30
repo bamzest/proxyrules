@@ -14,6 +14,7 @@ payload:
   - 'images-fe.ssl-images-amazon.com'
   - 'images-na.ssl-images-amazon.com'
   - 'prod.service.minerva.devices.a2z.com'
+  - '+.llnwd.net'
   - '+.pv-cdn.net'
   - '+.aiv-cdn.net'
   - '+.primevideo.cc'
